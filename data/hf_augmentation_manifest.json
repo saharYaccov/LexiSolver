@@ -1,0 +1,18 @@
+{
+  "dataset": "roni5604/hebrew-words",
+  "license": "CC0-1.0 (dataset card)",
+  "raw_sha256": "e39cb632126b622af4e2c79968a84beb5d2153584194bc7d66dd7a25d4433d20",
+  "original_sha256": "ae03a98953140f284449b4dbc582c2b892f158ac81dc2c0a255f606c32ac833f",
+  "seed": 42,
+  "requested_per_class": 400,
+  "generated_counts": {
+    "length_eq": 400,
+    "length_ge": 400,
+    "length_le": 400,
+    "starts_with": 400,
+    "ends_with": 400,
+    "contains": 400,
+    "not_contains": 400
+  },
+  "method": "Synthetic Hebrew templates with HF words as contexts; training only. Original validation and test unchanged. No semantic category labels inferred."
+}

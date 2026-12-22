@@ -1,0 +1,506 @@
+[
+  {
+    "operator": "length_eq",
+    "template": "אורך המילה הוא בדיוק {n}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה מורכבת מבדיוק {n} אותיות",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה חייבת להכיל {n} אותיות",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_eq",
+    "template": "מספר האותיות במילה הוא {n}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה חייבת להיות באורך של {n} אותיות",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה חייבת להכיל בדיוק {n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_eq",
+    "template": "האורך של המילה שווה ל {n}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה מחייבת בדיוק {n} אותיות",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה חייבת להיות באורך {n} אותיות",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה חייבת להכיל בדיוק {n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_eq",
+    "template": "האורך של המילה חייב להיות {n}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_eq",
+    "template": "המילה חייבת להיות באורך של {n} אותיות",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_ge",
+    "template": "אורך מילה לפחות {n}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_ge",
+    "template": "לפחות {n} אותיות במלבן",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "length_ge",
+    "template": "אורך מינימלי של {n} אותיות",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_ge",
+    "template": "בכל מילה יש לפחות {n} אותיות",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_ge",
+    "template": "לא פחות מ-{n} אותיות במלבן",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "length_ge",
+    "template": "האורך חייב להיות לפחות {n}",
+    "accepted": false,
+    "reason": "missing_context"
+  },
+  {
+    "operator": "length_ge",
+    "template": "המילה חייבת להכיל לפחות {n} אותיות",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_ge",
+    "template": "לפחות {n} תווים במלבן",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "length_ge",
+    "template": "אורך מינימום של {n} תווים",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_ge",
+    "template": "האורך חייב להיות גדול או שווה ל-{n}",
+    "accepted": false,
+    "reason": "missing_context"
+  },
+  {
+    "operator": "length_ge",
+    "template": "לפחות {n} תווים בביטוי",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "length_ge",
+    "template": "המילה חייבת להיות באורך של לפחות {n}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_le",
+    "template": "אורך מילה לא יותר מ-{n} אותיות",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_le",
+    "template": "אורך המילה חייב להיות קטן או שווה ל-{n}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_le",
+    "template": "לכל מילה מותר עד {n} אותיות",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_le",
+    "template": "אורך המילה מוגבל ל-{n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_le",
+    "template": "המילה חייבת להכיל פחות מ-{n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_le",
+    "template": "אורך מילה לא יכול לעלות על {n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_le",
+    "template": "האורך המרבי של מילה הוא {n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_le",
+    "template": "לكل מילה מותר עד ל-{n} תווים",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "length_le",
+    "template": "אורך מילה מוגבל ל-{n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_le",
+    "template": "המילה חייבת להיות קצרה מ-{n} תווים",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "length_le",
+    "template": "אורך מילה מקסימלי הוא {n} תווים",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "length_le",
+    "template": "לכל מילה מותר עד {n} תווים",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "starts_with",
+    "template": "המילה מתחילה באักษרא {l}",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הראשונה היא {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הפתיחה של המילה היא {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "starts_with",
+    "template": "המילה חייבת להתחיל עם {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הראשונה בביטוי היא {l}",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הראשונה חייבת להיות {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "starts_with",
+    "template": "המילה תתחיל תמיד באักษרא {l}",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הראשונה בביטוי חייבת להיות {l}",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הפותחת של המילה היא {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "starts_with",
+    "template": "המילה חייבת להתחיל עם האักษרא {l}",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הראשונה בביטוי היא תמיד {l}",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "starts_with",
+    "template": "האות הראשונה בביטוי חייבת להיות האักษרא {l}",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "ends_with",
+    "template": "האות האחרונה במילה היא {l}",
+    "accepted": false,
+    "reason": "heldout_phrase"
+  },
+  {
+    "operator": "ends_with",
+    "template": "המילה מתרמינית באות {l}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "ends_with",
+    "template": "האות {l} היא האות האחרונה במילה",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "ends_with",
+    "template": "הסיום של המילה הוא {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "ends_with",
+    "template": "האות הסופית במילה היא {l}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "ends_with",
+    "template": "המילה תסתיים תמיד באות {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "ends_with",
+    "template": "האות {l} מציינת את סיום המילה",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "ends_with",
+    "template": "המילה מסתיימת באות {l}",
+    "accepted": false,
+    "reason": "heldout_phrase"
+  },
+  {
+    "operator": "ends_with",
+    "template": "האות האחרונה בכל מילה היא {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "ends_with",
+    "template": "הסימן הסופי של המילה הוא {l}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "ends_with",
+    "template": "המילה תסתיים באות {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "ends_with",
+    "template": "האות {l} מציינת את הסיום",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "contains",
+    "template": "האות {l} חייבת להופיע במילה",
+    "accepted": false,
+    "reason": "heldout_phrase"
+  },
+  {
+    "operator": "contains",
+    "template": "המילה חייבת содержות את האות {l}",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "contains",
+    "template": "האות {l} חייבת להיות חלק מהמילה",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "contains",
+    "template": "לكل מילה חייבת להיות בה האות {l}",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "contains",
+    "template": "האות {l} חייבת להופיע בכל מילה",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "contains",
+    "template": "לكل מילה חייבת להופיע בה האות {l}",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "contains",
+    "template": "האות {l} חייבת להופיע במילה שנבחרה",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "contains",
+    "template": "המילה חייבת להכיל את האות {l}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "contains",
+    "template": "האות {l} חייבת להיות חלק מהكلمة",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "contains",
+    "template": "המילה חייבת содержות את האות {l} לפחות פעם אחת",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "contains",
+    "template": "האות {l} חייבת להופיע במילה שהוקלדה",
+    "accepted": false,
+    "reason": "semantic_guard"
+  },
+  {
+    "operator": "contains",
+    "template": "לكل מילה חייבת להופיע בה האות {l} לפחות פעם אחת",
+    "accepted": false,
+    "reason": "non_hebrew"
+  },
+  {
+    "operator": "not_contains",
+    "template": "האות {l} לא תופיע במילה",
+    "accepted": false,
+    "reason": "heldout_phrase"
+  },
+  {
+    "operator": "not_contains",
+    "template": "המילה לא תכיל את האות {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "not_contains",
+    "template": "האות {l} אסורה להופיע במילה",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "not_contains",
+    "template": "המילה חייבת להימנע מהאות {l}",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "not_contains",
+    "template": "האות {l} אינה מותירה מקום במילה",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "not_contains",
+    "template": "המילה לא תכיל אף אחת מהאותות {n}",
+    "accepted": false,
+    "reason": "placeholder"
+  },
+  {
+    "operator": "not_contains",
+    "template": "האות {l} אסורה במילה",
+    "accepted": false,
+    "reason": "heldout_phrase"
+  },
+  {
+    "operator": "not_contains",
+    "template": "המילה חייבת להימנע מהאות {l}",
+    "accepted": false,
+    "reason": "duplicate"
+  },
+  {
+    "operator": "not_contains",
+    "template": "האות {l} לא תמצא במילה",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "not_contains",
+    "template": "המילה לא תכיל את האות {l} כלל",
+    "accepted": true,
+    "reason": ""
+  },
+  {
+    "operator": "not_contains",
+    "template": "האות {l} אינה מותירה מקום במילה",
+    "accepted": false,
+    "reason": "wrong_context"
+  },
+  {
+    "operator": "not_contains",
+    "template": "המילה חייבת להיות חסרת את האות {l}",
+    "accepted": false,
+    "reason": "semantic_guard"
+  }
+]

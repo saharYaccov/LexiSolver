@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-22T09:56:24.078270+00:00",
+  "source": "final_model/data/lexicon.sqlite (read only), Hebrew Wikipedia API and Wikidata claims",
+  "sampling": "Initial up to 50 candidates per mapped category, extended up to 150 per category, seed 42; bounded entity request budget 1200",
+  "checks": "Exact Hebrew article title, not disambiguation; bounded P31/P279 type or P171 taxon path in cached claims. Exclusions in verify_db_cache.py.",
+  "warning": "Evidence is not independent human verification. No probability of correctness is available. No claim of full database coverage.",
+  "sha256": {
+    "wiki_raw.json": "a74dfb0185944e3084c6f8ebf2acde7bc4610f317e0ed27f8228d55fd96878c8",
+    "entity_cache.json": "dbd27f5683962368b303aae5143611c7a78b359638e3d2a35cb92ffa2879942e",
+    "verified_db_words.json": "b92066de2065b49462b2ebaeed2587bcf19c73f7fe7f36891c61b4c5b3ee0fd8"
+  }
+}

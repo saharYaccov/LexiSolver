@@ -1,0 +1,297 @@
+{
+  "scope": "Three shared questions; author-provided external answers. No external APIs called.",
+  "metric": "Valid requested words / requested words; exact question requires all distinct words valid.",
+  "category_review": "Manual review of this small set only; no independent annotation.",
+  "local_evaluation_seconds": 0.3747698329971172,
+  "torch_threads": 8,
+  "models": {
+    "without_db": {
+      "valid_words": 6,
+      "requested_words": 6,
+      "valid_per_requested": 1.0,
+      "exact_questions": 3,
+      "questions": 3,
+      "exact_rate": 1.0,
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "valid": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "requested": 2
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "words": [
+            "כבשה",
+            "כלב"
+          ],
+          "valid": [
+            "כבשה",
+            "כלב"
+          ],
+          "requested": 2
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "words": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "valid": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "requested": 2
+        }
+      ]
+    },
+    "with_db": {
+      "valid_words": 6,
+      "requested_words": 6,
+      "valid_per_requested": 1.0,
+      "exact_questions": 3,
+      "questions": 3,
+      "exact_rate": 1.0,
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "valid": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "requested": 2
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "words": [
+            "כבשה",
+            "כלב"
+          ],
+          "valid": [
+            "כבשה",
+            "כלב"
+          ],
+          "requested": 2
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "words": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "valid": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "requested": 2
+        }
+      ]
+    },
+    "Gemini": {
+      "valid_words": 6,
+      "requested_words": 6,
+      "valid_per_requested": 1.0,
+      "exact_questions": 3,
+      "questions": 3,
+      "exact_rate": 1.0,
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "words": [
+            "אפרסק",
+            "אפרסמון"
+          ],
+          "valid": [
+            "אפרסק",
+            "אפרסמון"
+          ],
+          "requested": 2,
+          "changed": false
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "words": [
+            "כלב",
+            "כבשה"
+          ],
+          "valid": [
+            "כלב",
+            "כבשה"
+          ],
+          "requested": 2,
+          "changed": false
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "words": [
+            "מהנדסת",
+            "מיילדת"
+          ],
+          "valid": [
+            "מהנדסת",
+            "מיילדת"
+          ],
+          "requested": 2,
+          "changed": false
+        }
+      ]
+    },
+    "Gemini / verified": {
+      "valid_words": 6,
+      "requested_words": 6,
+      "valid_per_requested": 1.0,
+      "exact_questions": 3,
+      "questions": 3,
+      "exact_rate": 1.0,
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "valid": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "requested": 2,
+          "changed": true
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "words": [
+            "כלב",
+            "כבשה"
+          ],
+          "valid": [
+            "כלב",
+            "כבשה"
+          ],
+          "requested": 2,
+          "changed": false
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "words": [
+            "מהנדסת",
+            "אדריכלית"
+          ],
+          "valid": [
+            "מהנדסת",
+            "אדריכלית"
+          ],
+          "requested": 2,
+          "changed": true
+        }
+      ]
+    },
+    "Google AI": {
+      "valid_words": 6,
+      "requested_words": 6,
+      "valid_per_requested": 1.0,
+      "exact_questions": 3,
+      "questions": 3,
+      "exact_rate": 1.0,
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "words": [
+            "אפרסק",
+            "אפרסמון"
+          ],
+          "valid": [
+            "אפרסק",
+            "אפרסמון"
+          ],
+          "requested": 2,
+          "changed": false
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "words": [
+            "כלב",
+            "כבשה"
+          ],
+          "valid": [
+            "כלב",
+            "כבשה"
+          ],
+          "requested": 2,
+          "changed": false
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "words": [
+            "מיילדת",
+            "מדענית"
+          ],
+          "valid": [
+            "מיילדת",
+            "מדענית"
+          ],
+          "requested": 2,
+          "changed": false
+        }
+      ]
+    },
+    "Google AI / verified": {
+      "valid_words": 6,
+      "requested_words": 6,
+      "valid_per_requested": 1.0,
+      "exact_questions": 3,
+      "questions": 3,
+      "exact_rate": 1.0,
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "valid": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "requested": 2,
+          "changed": true
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "words": [
+            "כלב",
+            "כבשה"
+          ],
+          "valid": [
+            "כלב",
+            "כבשה"
+          ],
+          "requested": 2,
+          "changed": false
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "words": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "valid": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "requested": 2,
+          "changed": true
+        }
+      ]
+    }
+  }
+}

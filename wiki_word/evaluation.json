@@ -1,0 +1,26 @@
+{
+  "index_build_seconds": 0.001739541010465473,
+  "splits": {
+    "validation": {
+      "n": 783,
+      "old_rules_exact": 693,
+      "v2_exact": 783,
+      "wiki_full_count": 141,
+      "old_rules_error": 90,
+      "sample_errors": []
+    },
+    "test": {
+      "n": 1020,
+      "old_rules_exact": 892,
+      "v2_exact": 1020,
+      "wiki_full_count": 189,
+      "old_rules_error": 128,
+      "sample_errors": []
+    }
+  },
+  "indexed_seconds": 0.0026817090110853314,
+  "scan_seconds": 0.004550167010165751,
+  "exact_hash_50000_seconds": 0.0023011669982224703,
+  "exact_list_50000_seconds": 0.0031798750278539956,
+  "timing_note": "Warm in-memory microbenchmarks, same category and predicate. Contains includes sorting; exact tests membership only."
+}

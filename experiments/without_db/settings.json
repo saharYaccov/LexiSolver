@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "trials": 6,
+  "epochs": 4,
+  "patience": 2,
+  "timeout_seconds": 600,
+  "threads": 8,
+  "wiki_words": {
+    "train": 94,
+    "validation": 12,
+    "test": 11
+  },
+  "train_examples": 4326,
+  "wiki_sha256": "c4e407b0c5d13edd82603af0934bc59d5d790c9f4462574f61108b6fb10e8bec",
+  "base_sha256": "0416d63a239a65d7d57f8fd40bf5433b05d9c03fd988d72889753ec40c534f82",
+  "original_sha256": "ae03a98953140f284449b4dbc582c2b892f158ac81dc2c0a255f606c32ac833f",
+  "hf_sha256": "46dd483a4c3cd19498cab11d1d65843e266ed377d3f55f6258dc80a706e1cf84",
+  "selection": "0.5 original validation macro F1 + 0.5 wiki validation macro F1 - 0.001 mean validation loss",
+  "initialization": "Each trial starts from the same previous Optuna 12-layer checkpoint",
+  "architecture": "Fixed 12 layers / 10 heads; dropout is tuned"
+}

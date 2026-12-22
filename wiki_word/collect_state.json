@@ -1,0 +1,58 @@
+{
+  "domain_animals|יונקים": {
+    "seen": 4,
+    "kept": 2
+  },
+  "domain_animals|עופות": {
+    "seen": 12,
+    "kept": 5
+  },
+  "domain_animals|דגים": {
+    "seen": 9,
+    "kept": 5
+  },
+  "domain_animals|חרקים": {
+    "seen": 38,
+    "kept": 17
+  },
+  "domain_animals|זוחלים": {
+    "seen": 1,
+    "kept": 1
+  },
+  "domain_animals|דו-חיים": {
+    "seen": 5,
+    "kept": 2
+  },
+  "domain_food|מאכלים": {
+    "seen": 59,
+    "kept": 42
+  },
+  "domain_food|מזון": {
+    "seen": 78,
+    "kept": 28
+  },
+  "domain_food_cakes|עוגות": {
+    "seen": 108,
+    "kept": 30
+  },
+  "domain_food_fruit|פירות": {
+    "seen": 4,
+    "kept": 2
+  },
+  "domain_food_spices|תבלינים": {
+    "seen": 96,
+    "kept": 38
+  },
+  "domain_gentilics|לאומים": {
+    "seen": 0,
+    "kept": 0
+  },
+  "domain_home|רהיטים": {
+    "seen": 0,
+    "kept": 0
+  },
+  "domain_home|כלי בית": {
+    "seen": 12,
+    "kept": 5
+  }
+}

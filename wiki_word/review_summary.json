@@ -1,0 +1,8 @@
+{
+  "word_category_pairs": 605,
+  "type_path_pairs": 260,
+  "type_path_coverage": 0.4297520661157025,
+  "accepted_pairs": 118,
+  "accepted_topic_only_pairs": 12,
+  "warning": "Accepted = assistant-proposed category plus type path or direct whitelisted Wikipedia topic. Topic membership is weaker than a type path. No independent human validation. Coverage is not accuracy."
+}

@@ -1,0 +1,5 @@
+﻿model,test,n,accuracy,macro_f1,loss,exact_question_rate,valid_per_requested
+without_db,original_test,112,0.8571428656578064,0.8571428656578064,1.041590690612793,,
+without_db,three_questions,9,1.0,1.0,0.00043656551861204207,1.0,1.0
+with_db,original_test,112,0.8571428656578064,0.8571428656578064,0.472381055355072,,
+with_db,three_questions,9,1.0,1.0,0.0011945023434236646,1.0,1.0

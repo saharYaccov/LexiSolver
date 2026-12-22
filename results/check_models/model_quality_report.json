@@ -1,0 +1,656 @@
+{
+  "notes": [
+    "Both models use the same categories, word index and explicit value extraction.",
+    "Question answers here use predicted operators; production chat uses explicit rules.",
+    "Word satisfaction checks spelling constraints only. Category labels are source evidence, not human gold.",
+    "Original test is a reused project test set. The hand-written questions are a small diagnostic sample.",
+    "Macro F1 on original test uses all seven operators; question F1 uses gold operators present in the supplied clauses."
+  ],
+  "operators": [
+    "length_eq",
+    "length_ge",
+    "length_le",
+    "starts_with",
+    "ends_with",
+    "contains",
+    "not_contains"
+  ],
+  "models": {
+    "without_db": {
+      "checkpoint": "/Users/shryqb/Desktop/LexiSolver/models/without_db/best.pt",
+      "original_test": {
+        "n": 112,
+        "accuracy": 0.8571428656578064,
+        "macro_f1": 0.8571428656578064,
+        "loss": 1.041590690612793,
+        "labels_in_macro_f1": [
+          "length_eq",
+          "length_ge",
+          "length_le",
+          "starts_with",
+          "ends_with",
+          "contains",
+          "not_contains"
+        ],
+        "support": {
+          "length_eq": 16,
+          "length_ge": 16,
+          "length_le": 16,
+          "starts_with": 16,
+          "ends_with": 16,
+          "contains": 16,
+          "not_contains": 16
+        },
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16
+          ]
+        ]
+      },
+      "questions": {
+        "n": 9,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "loss": 0.00043656551861204207,
+        "labels_in_macro_f1": [
+          "length_ge",
+          "length_le",
+          "starts_with",
+          "ends_with",
+          "contains",
+          "not_contains"
+        ],
+        "support": {
+          "length_eq": 0,
+          "length_ge": 2,
+          "length_le": 1,
+          "starts_with": 1,
+          "ends_with": 1,
+          "contains": 2,
+          "not_contains": 2
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "questions": 3,
+        "exact_question_rate": 1.0,
+        "requested_words": 6,
+        "returned_words": 6,
+        "valid_words": 6,
+        "valid_per_requested": 1.0,
+        "valid_per_returned": 1.0
+      },
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "category": "פירות",
+          "requested": 2,
+          "interpretations": [
+            {
+              "clause": "כל מילה באורך של לפחות 5 אותיות",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "confidence": 0.999468982219696,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה מכילה את האות ר",
+              "gold_operator": "contains",
+              "gold_value": "ר",
+              "predicted_operator": "contains",
+              "predicted_value": "ר",
+              "confidence": 0.9997567534446716,
+              "correct": true
+            },
+            {
+              "clause": "אסור למילה להכיל את האות י",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "confidence": 0.9993293285369873,
+              "correct": true
+            }
+          ],
+          "words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "valid_words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "exact_interpretation": true
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "category": "בעלי חיים",
+          "requested": 2,
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות כ",
+              "gold_operator": "starts_with",
+              "gold_value": "כ",
+              "predicted_operator": "starts_with",
+              "predicted_value": "כ",
+              "confidence": 0.9997732043266296,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה באורך של לכל היותר 5 אותיות",
+              "gold_operator": "length_le",
+              "gold_value": 5,
+              "predicted_operator": "length_le",
+              "predicted_value": 5,
+              "confidence": 0.999453604221344,
+              "correct": true
+            },
+            {
+              "clause": "אסור למילה להכיל את האות ר",
+              "gold_operator": "not_contains",
+              "gold_value": "ר",
+              "predicted_operator": "not_contains",
+              "predicted_value": "ר",
+              "confidence": 0.9993293285369873,
+              "correct": true
+            }
+          ],
+          "words": [
+            "כבשה",
+            "כלב"
+          ],
+          "valid_words": [
+            "כבשה",
+            "כלב"
+          ],
+          "exact_interpretation": true
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "category": "מקצועות",
+          "requested": 2,
+          "interpretations": [
+            {
+              "clause": "כל מילה מסתיימת באות ת",
+              "gold_operator": "ends_with",
+              "gold_value": "ת",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ת",
+              "confidence": 0.9997350573539734,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה באורך של לפחות 5 אותיות",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "confidence": 0.999468982219696,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה מכילה את האות ד",
+              "gold_operator": "contains",
+              "gold_value": "ד",
+              "predicted_operator": "contains",
+              "predicted_value": "ד",
+              "confidence": 0.9997567534446716,
+              "correct": true
+            }
+          ],
+          "words": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "valid_words": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "exact_interpretation": true
+        }
+      ]
+    },
+    "with_db": {
+      "checkpoint": "/Users/shryqb/Desktop/LexiSolver/models/with_db/best.pt",
+      "original_test": {
+        "n": 112,
+        "accuracy": 0.8571428656578064,
+        "macro_f1": 0.8571428656578064,
+        "loss": 0.472381055355072,
+        "labels_in_macro_f1": [
+          "length_eq",
+          "length_ge",
+          "length_le",
+          "starts_with",
+          "ends_with",
+          "contains",
+          "not_contains"
+        ],
+        "support": {
+          "length_eq": 16,
+          "length_ge": 16,
+          "length_le": 16,
+          "starts_with": 16,
+          "ends_with": 16,
+          "contains": 16,
+          "not_contains": 16
+        },
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16
+          ]
+        ]
+      },
+      "questions": {
+        "n": 9,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "loss": 0.0011945023434236646,
+        "labels_in_macro_f1": [
+          "length_ge",
+          "length_le",
+          "starts_with",
+          "ends_with",
+          "contains",
+          "not_contains"
+        ],
+        "support": {
+          "length_eq": 0,
+          "length_ge": 2,
+          "length_le": 1,
+          "starts_with": 1,
+          "ends_with": 1,
+          "contains": 2,
+          "not_contains": 2
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "questions": 3,
+        "exact_question_rate": 1.0,
+        "requested_words": 6,
+        "returned_words": 6,
+        "valid_words": 6,
+        "valid_per_requested": 1.0,
+        "valid_per_returned": 1.0
+      },
+      "details": [
+        {
+          "question": "כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.",
+          "category": "פירות",
+          "requested": 2,
+          "interpretations": [
+            {
+              "clause": "כל מילה באורך של לפחות 5 אותיות",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "confidence": 0.9994274377822876,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה מכילה את האות ר",
+              "gold_operator": "contains",
+              "gold_value": "ר",
+              "predicted_operator": "contains",
+              "predicted_value": "ר",
+              "confidence": 0.9991636276245117,
+              "correct": true
+            },
+            {
+              "clause": "אסור למילה להכיל את האות י",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "confidence": 0.9979052543640137,
+              "correct": true
+            }
+          ],
+          "words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "valid_words": [
+            "אפרסק",
+            "קרמבולה"
+          ],
+          "exact_interpretation": true
+        },
+        {
+          "question": "כתוב 2 חיות. כל מילה מתחילה באות כ. כל מילה באורך של לכל היותר 5 אותיות. אסור למילה להכיל את האות ר.",
+          "category": "בעלי חיים",
+          "requested": 2,
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות כ",
+              "gold_operator": "starts_with",
+              "gold_value": "כ",
+              "predicted_operator": "starts_with",
+              "predicted_value": "כ",
+              "confidence": 0.9987307190895081,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה באורך של לכל היותר 5 אותיות",
+              "gold_operator": "length_le",
+              "gold_value": 5,
+              "predicted_operator": "length_le",
+              "predicted_value": 5,
+              "confidence": 0.9987345337867737,
+              "correct": true
+            },
+            {
+              "clause": "אסור למילה להכיל את האות ר",
+              "gold_operator": "not_contains",
+              "gold_value": "ר",
+              "predicted_operator": "not_contains",
+              "predicted_value": "ר",
+              "confidence": 0.9979052543640137,
+              "correct": true
+            }
+          ],
+          "words": [
+            "כבשה",
+            "כלב"
+          ],
+          "valid_words": [
+            "כבשה",
+            "כלב"
+          ],
+          "exact_interpretation": true
+        },
+        {
+          "question": "כתוב 2 מקצועות. כל מילה מסתיימת באות ת. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ד.",
+          "category": "מקצועות",
+          "requested": 2,
+          "interpretations": [
+            {
+              "clause": "כל מילה מסתיימת באות ת",
+              "gold_operator": "ends_with",
+              "gold_value": "ת",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ת",
+              "confidence": 0.9987994432449341,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה באורך של לפחות 5 אותיות",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "confidence": 0.9994274377822876,
+              "correct": true
+            },
+            {
+              "clause": "כל מילה מכילה את האות ד",
+              "gold_operator": "contains",
+              "gold_value": "ד",
+              "predicted_operator": "contains",
+              "predicted_value": "ד",
+              "confidence": 0.9991636276245117,
+              "correct": true
+            }
+          ],
+          "words": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "valid_words": [
+            "אדריכלית",
+            "מהנדסת"
+          ],
+          "exact_interpretation": true
+        }
+      ]
+    }
+  }
+}

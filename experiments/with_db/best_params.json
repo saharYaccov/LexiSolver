@@ -1,0 +1,12 @@
+{
+  "trial": 3,
+  "score": 0.9999890692706686,
+  "params": {
+    "lr": 1.878542639921061e-05,
+    "weight_decay": 0.0009163741808778788,
+    "dropout": 0.061612603179999434,
+    "batch_size": 16,
+    "balance": "weighted_loss"
+  },
+  "best_epoch": 4
+}

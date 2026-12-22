@@ -1,0 +1,24 @@
+{
+  "created_utc": "20261220T203853483335Z",
+  "source": "snapshot",
+  "database": null,
+  "snapshot_path": "/Users/shryqb/PycharmProjects/Msc/y1_semester_2/rotem/project/mission_modle_4/data_runs/run_20261220T192738100203Z_f5aeb4f7/words_categories.csv",
+  "seed": 42,
+  "requested_specs": 3000,
+  "specs": 3000,
+  "lexicon_sha256": "f5aeb4f7e42dae09484144008693a48a9fbdd7f40b6c179e976debaea8564009",
+  "categories": 19,
+  "counts": {
+    "train_parse": 7197,
+    "train_solve": 7197,
+    "train_repair": 7197,
+    "test_parse": 1020,
+    "test_solve": 1020,
+    "test_repair": 1020,
+    "validation_parse": 783,
+    "validation_solve": 783,
+    "validation_repair": 783
+  },
+  "split": "hash of canonical spec, 80/10/10; words may overlap",
+  "qwen_model": null
+}

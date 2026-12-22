@@ -1,0 +1,17 @@
+{
+  "baseline_8l_6h_training.json": "a9d94da82f7e319d12c1e473d148892758903e56995ec3b2fc070ef436383f16",
+  "categories.json": "26805e25d206dfe094851b1235701b7fb15b007731b4dcc1a7515f62823d144d",
+  "clauses.csv": "ae03a98953140f284449b4dbc582c2b892f158ac81dc2c0a255f606c32ac833f",
+  "examples/test.jsonl": "680ee3989580abe4b977d7c82d66fa71d3dbcad809237b841caaefd6c1a30bc1",
+  "examples/train.jsonl": "148146a70e4f2dc19f40a20f86078305645232858112595987077ec95bf89806",
+  "examples/validation.jsonl": "f7fe15dc016a58cb6bbb993c12cf49551030c6d23e459a08da7da22c8102daab",
+  "lexicon.sqlite": "debbf04d51e9c4e6878e74be258333fb2dd699e48e051e43e8d03645992a9954",
+  "lexicon_features.csv": "ba0c5c4591578d4c0eeba60954fca8977c79b90513c0bf46cda05ec7acf17b4a",
+  "manifest.json": "234c26e11b3f860e4f46c3109b2c4c5950c0bf346b0f9e0fd82d6fb996820f65",
+  "mission3_README.md": "8bd6a4932762b02423b434e07ae40c68850df8cbd7f79ae4d86c771f852f9869",
+  "quality.json": "3fba3a36fc7fb664e7148f5571ea153dfa040ff144abee9c7cab8a8055ca5f6b",
+  "qwen_audit.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "qwen_filter_audit.json": "46b0a2c64e5a796b77315af1a51478027b2589be4ba86fd29623d65d46bab746",
+  "sql_snapshot.json": "3cf5a7fb4055a0ec0d02c2e91835c6583fdbd4a171ecb8527b7ac1b26797eb2a",
+  "words_categories.csv": "42b02ecaa71487d7d9398f15f95c85904f290f8972279f36cbaf54f0c25e36ff"
+}

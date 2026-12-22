@@ -1,0 +1,60 @@
+{
+  "retrieved_utc": "2026-12-22T09:05:06.636698+00:00",
+  "source": "Hebrew Wikipedia categorymembers and Wikidata claims",
+  "unique_words": 585,
+  "word_category_pairs": 605,
+  "type_path_pairs": 260,
+  "type_path_coverage": 0.4297520661157025,
+  "targets": {
+    "domain_animals": [
+      "Q729"
+    ],
+    "domain_plants": [
+      "Q756"
+    ],
+    "domain_food_fruit": [
+      "Q3314483",
+      "Q1364"
+    ],
+    "domain_food": [
+      "Q2095"
+    ],
+    "domain_food_cakes": [
+      "Q13276"
+    ],
+    "domain_food_spices": [
+      "Q42527"
+    ],
+    "domain_home": [
+      "Q14745",
+      "Q369594"
+    ],
+    "domain_law_econ": [
+      "Q7748"
+    ],
+    "domain_mil_sport_arts": [
+      "Q349",
+      "Q2312410"
+    ],
+    "domain_nature": [
+      "Q1322005"
+    ],
+    "domain_science": [
+      "Q2465832"
+    ],
+    "domain_tech": [
+      "Q11016"
+    ],
+    "domain_medicine": [
+      "Q930752",
+      "Q11190"
+    ],
+    "verbal_nouns_professions": [
+      "Q12737077",
+      "Q28640"
+    ]
+  },
+  "warning": "Type paths are evidence, not calibrated probabilities. Category-only rows are unverified. P171 follows taxonomic parent; P279 follows subclass. No independent human audit.",
+  "sort": "Hebrew alphabet, final forms folded for sorting only",
+  "attribution": "Wikipedia page URLs and revisions in each record; Wikidata structured data CC0."
+}

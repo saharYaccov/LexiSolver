@@ -1,0 +1,20 @@
+{
+  "candidate_pairs": 481,
+  "verified_pairs": 77,
+  "verified_words": 77,
+  "pairs_by_category": {
+    "domain_medicine": 2,
+    "verbal_nouns_professions": 6,
+    "domain_tech": 2,
+    "domain_science": 4,
+    "domain_plants": 17,
+    "domain_food_spices": 1,
+    "domain_mil_sport_arts": 4,
+    "domain_food": 31,
+    "domain_food_fruit": 3,
+    "domain_animals": 4,
+    "domain_nature": 2,
+    "domain_food_cakes": 1
+  },
+  "warning": "Exact Hebrew title and recorded Wikidata type path, without human verification. Missing paths are excluded. Database category labels are hypotheses."
+}

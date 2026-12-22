@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "original_pdf_copies_identical": true,
+    "sqlite_lexicon.sqlite": true,
+    "sqlite_wikidata_cache.sqlite": true,
+    "executed_01_evaluate_and_compare.ipynb": true,
+    "executed_02_model_demonstration.ipynb": true,
+    "executed_03_reproduce_training.ipynb": true,
+    "executed_check_models.ipynb": true,
+    "checkpoint_without_db": true,
+    "original_hash_without_db": true,
+    "wiki_hash_without_db": true,
+    "hf_hash_without_db": true,
+    "checkpoint_with_db": true,
+    "original_hash_with_db": true,
+    "wiki_hash_with_db": true,
+    "hf_hash_with_db": true,
+    "database_hash": true,
+    "document_EN": true,
+    "document_HE": true,
+    "hebrew_rtl": true
+  },
+  "checkpoint_sha256": {
+    "without_db": "bb3af4ce32271800eeef23e944e8083f7285d56a779c518c34b4440294481a0f",
+    "with_db": "9525c09dd4b89d08dd8fc1885e390038a6a8942021ed5a369f14cccd0bddc5a4"
+  },
+  "all_passed": true
+}

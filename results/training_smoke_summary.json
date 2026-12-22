@@ -1,0 +1,20 @@
+{
+  "without": {
+    "purpose": "Local smoke test only, not the released model",
+    "trials": 1,
+    "epochs": 1,
+    "threads": 8,
+    "elapsed_seconds": 31.483374250005,
+    "best_score": 0.9939899702686816,
+    "original_test_accuracy": 0.8571428656578064
+  },
+  "with": {
+    "purpose": "Local smoke test only, not the released model",
+    "trials": 1,
+    "epochs": 1,
+    "threads": 8,
+    "elapsed_seconds": 33.50453025003662,
+    "best_score": 0.9939895451590419,
+    "original_test_accuracy": 0.8571428656578064
+  }
+}
