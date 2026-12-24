@@ -1,81 +1,106 @@
-# LexiSolver
+# 🧩 LexiSolver
 
-LexiSolver answers Hebrew word puzzles by finding words that match a category and spelling constraints. For example, it can return two fruits containing ר, with at least five letters and no י.
+**A Hebrew lexical constraint solver** that finds words from a requested category while enforcing exact spelling rules.
 
-## Start here
+> 🎓 **Course:** NLP Final Project<br>
+> 👩‍🏫 **Lecturer:** Dr. Rotem Dror<br>
+> 👥 **Submitted by:** Sahar and Lior
 
-The project was prepared locally at /Users/shryqb/Desktop/LexiSolver. The absolute paths below describe the original local environment. The code resolves paths from the project root, so the folder can also be moved. Set NLP_PROJECT_ROOT to an absolute path if needed.
+## 🔎 Project overview
 
-| Folder | Purpose |
+A request can specify a category, a number of words, and rules about letters or word length. LexiSolver combines a character-level Transformer operator classifier with a Hebrew word index and explicit checks.
+
+For a category (c), requested count (k), and constraints Φ, the search aims to return a set (W) such that
+
+\[
+|W| = k,\qquad W \subseteq L_c,\qquad
+\forall w \in W,\ \forall \phi \in \Phi:\ \phi(w)=\mathrm{true}.
+\]
+
+Here, (L_c) is the local lexicon for category (c). The Transformer predicts the type of each constraint; the word index supplies candidates and the rule checker verifies their spelling. The system is designed for inspectable, rule-based answers rather than free-form text generation.
+
+## 🧠 Models
+
+The two final checkpoints use the same character Transformer architecture: **12 layers, 10 attention heads, width 160, feed-forward width 320, and maximum sequence length 64**. They differ in training data:
+
+| Checkpoint | Training data | Original 112-clause test accuracy | Macro F1 | Test cross-entropy |
+|---|---|---:|---:|---:|
+| [Without database expansion](models/without_db/README.md) | Original clauses, shared Hugging Face word data, and Wikipedia-derived synthetic clauses | 85.71% | 0.8571 | 1.0416 |
+| [With database expansion](models/with_db/README.md) | Same shared data plus filtered examples derived from the project SQL word database | 85.71% | 0.8571 | 0.4724 |
+
+Both report 100% on the retained synthetic Wikipedia test. The database-augmented model also reports 100% on its synthetic database test. Those examples share template families with training, so these values do not establish generalization to new linguistic patterns.
+
+## 📊 Answer comparisons
+
+The repository contains two separate answer sets; they use different prompts and must not be compared as one benchmark.
+
+- Six external systems were reviewed on the same 20 questions (55 requested answer slots). The manual audit records: Gemini **50/55**, Claude **53/55**, DeepSeek **52/55**, Qwen **50/55**, Meta AI **53/55**, and Google AI **51/55** valid answer slots. Exact versions and decoding settings were not supplied. Gemini and Google AI are retained as separate labels, but the records do not establish that they are independent model families.
+- LexiSolver v3 without database expansion and v4 with expansion were supplied answers to a different set of 20 questions. Both sets passed the manual spelling and category review at **40/40 answer slots** and returned the same answers. This does not show a direct advantage over the external systems because the prompts differ.
+
+Category membership and rare Hebrew words can be ambiguous. These are manual reviews of the supplied responses, not an independently annotated gold-standard benchmark. See the [full bilingual answer analysis](documentation/model_answer_analysis/README.md).
+
+## 🚀 Quick start
+
+Run these commands from the repository root:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python code/demo.py
+```
+
+Enter a Hebrew request, for example:
+
+```text
+כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.
+```
+
+The optional desktop interface is `code/tk_compare.py` and requires Tkinter and a graphical display. Model checkpoints load from the repository structure; no API key is needed for the local demonstration.
+
+## 📓 Notebooks and reproduction
+
+| Notebook | Purpose |
 |---|---|
-| code | Model, search, training and evaluation code |
-| data | Original SQL snapshot, clause splits and shared training data |
-| wiki_word | Wikipedia and Wikidata evidence and search index |
-| verified_db | Evidence-filtered words from the project database |
-| models | Two final checkpoints, initialization and paired comparison checkpoint |
-| experiments | Original Optuna reports, settings, trial histories and study databases |
-| notebooks | Maintained notebooks with successful local execution outputs |
-| results | Recomputed local evaluation and recorded external comparison |
-| documentation | Academic reports, comparison, figures and user guidance |
-| scripts | Notebook, figure and report generation tools |
-| archive | Historical notebooks and retired code |
+| [01 — Evaluate and compare](notebooks/01_evaluate_and_compare.ipynb) | Re-evaluate the saved checkpoints and recreate local metrics and figures |
+| [02 — Model demonstration](notebooks/02_model_demonstration.ipynb) | Walk through example questions and model outputs |
+| [03 — Reproduce training](notebooks/03_reproduce_training.ipynb) | Review training settings and optionally start a new Optuna search |
+| [Check models](notebooks/check_models.ipynb) | Inspect the local model comparison and Tkinter demonstration cell |
+| [Answer analysis plots](documentation/model_answer_analysis/answer_analysis_plots.ipynb) | Recreate plots for the supplied 20-question answer sets |
 
-See paths.md for absolute local paths. Each folder has its own README.
+Training is not required to run the saved checkpoints. Notebook 03 leaves expensive retraining disabled by default. See [notebook instructions](notebooks/README.md) and [reproduction scripts](scripts/README.md).
 
-## Install and run
+## 🗂️ Repository map
 
-Use a Python environment compatible with the versions in requirements.txt. The local verification used CPU inference. From a terminal on the prepared machine
+| Folder | Contents |
+|---|---|
+| [`code/`](code/README.md) | Transformer, parser, search, training, and evaluation source |
+| [`data/`](data/README.md) | SQL snapshot, clauses, and shared training examples |
+| [`wiki_word/`](wiki_word/README.md) | Wikipedia and Wikidata word evidence and search index |
+| [`verified_db/`](verified_db/README.md) | Evidence-filtered subset of project database words |
+| [`models/`](models/README.md) | Two final checkpoints and documented initialization/ablation checkpoints |
+| [`experiments/`](experiments/README.md) | Optuna settings, trial histories, and selected parameters |
+| [`notebooks/`](notebooks/README.md) | Maintained executable notebooks |
+| [`results/`](results/README.md) | Evaluation reports and per-question results |
+| [`documentation/`](documentation/README.md) | Academic reports, figures, answer comparison, and sources |
+| [`archive/`](archive/README.md) | Retired notebooks and code retained for project history |
 
-    cd /Users/shryqb/Desktop/LexiSolver
-    python3 -m venv /Users/shryqb/Desktop/LexiSolver/.venv
-    /Users/shryqb/Desktop/LexiSolver/.venv/bin/python -m pip install -r /Users/shryqb/Desktop/LexiSolver/requirements.txt
-    /Users/shryqb/Desktop/LexiSolver/.venv/bin/python /Users/shryqb/Desktop/LexiSolver/code/demo.py
+A root-relative path index is available in [`paths.md`](paths.md). Each folder README explains its files and role.
 
-Type a Hebrew request and enter exit to stop. Use explicit sentences for each constraint. A supported example is
+## 🧾 Data sources and attribution
 
-    כתוב 2 פירות. כל מילה באורך של לפחות 5 אותיות. כל מילה מכילה את האות ר. אסור למילה להכיל את האות י.
+The project SQL snapshot contains **16,820 Hebrew word rows in 19 project categories**. Its labels are project labels, not independently confirmed facts. Project notes describe a local Ollama Qwen3:14b-assisted update; the original prompts and complete verification trail are unavailable.
 
-Open notebooks with JupyterLab from the same environment. Run the maintained notebooks in numerical order. Notebook 01 evaluates both checkpoints and builds figures. Notebook 02 demonstrates the models. Notebook 03 shows training settings and leaves expensive retraining disabled by default.
+The shared public word snapshot is [roni5604/hebrew-words on Hugging Face](https://huggingface.co/datasets/roni5604/hebrew-words). The original Hebrew word database is credited to [roni5604/hebrew-words-db](https://github.com/roni5604/hebrew-words-db). Wikipedia and Wikidata evidence is retained with the word records. See [sources and data notes](documentation/sources.md), [SQL data notes](data/README.md), and [word-index documentation](wiki_word/README.md).
 
-## What the models learned
+## ⚠️ Scope and limitations
 
-Both models are 12-layer, 10-head character Transformers that classify constraint operators. Both use original Hebrew clauses, a shared Hebrew word snapshot from Hugging Face, and synthetic examples based on Wikipedia words. The with_db model additionally uses a filtered subset of the project SQL corpus. The without_db model excludes that additional subset. The GitHub source credited by the project author is roni5604/hebrew-words-db, maintained by roni5604. The shared Hugging Face source is roni5604/hebrew-words. The available records do not prove that the SQL snapshot is identical to the GitHub repository.
+- Operator classification accuracy is not the same as end-to-end answer accuracy.
+- The category labels and automated evidence checks do not replace independent human review.
+- Synthetic evaluation examples reuse template families and may overstate performance on unseen phrasing.
+- External model versions and prompt settings are not fully recorded; the manual answer sets are small.
+- The repository has no top-level license. Confirm redistribution terms for data and model files before public release.
 
-| Held-out measure | Without DB | With DB |
-|---|---:|---:|
-| Original clause accuracy | 85.71% | 85.71% |
-| Original clause macro F1 | 0.8571 | 0.8571 |
-| Original clause cross-entropy | 1.0416 | 0.4724 |
-| Synthetic Wikipedia accuracy | 100% | 100% |
-| Three shared questions | 3/3 | 3/3 |
-| Valid requested words on shared questions | 6/6 | 6/6 |
+## 📄 Academic documents
 
-The original test contains 112 clauses. The three-question comparison is a small manual review, and the external systems were not tested on the 112 clause labels. The lower loss does not establish a general accuracy improvement. See documentation/comparison.md and the experiment reports for details.
-
-## How to present the system
-
-1. Show the question and explain its category, requested count and constraints.
-2. Run the demonstration notebook or chat command and show both answers.
-3. Explain that the production parser uses explicit rules and the Transformer reports diagnostic operator predictions. The separate evaluation path uses predicted operators to search.
-4. Show the original test results and the three-question comparison with their different scopes.
-5. Explain the evidence limits, especially category labels and the small external sample.
-
-The returned words are checked against stored spelling and category evidence. Evidence is not a calibrated probability or independent human validation. The report explains remaining limitations and the assignment requirements that still need additional experiments.
-
-## Reproduce
-
-    /Users/shryqb/Desktop/LexiSolver/.venv/bin/python /Users/shryqb/Desktop/LexiSolver/scripts/execute_notebooks.py
-    /Users/shryqb/Desktop/LexiSolver/.venv/bin/python /Users/shryqb/Desktop/LexiSolver/scripts/build_reports.py
-
-The first command overwrites maintained notebook outputs and local evaluation figures. The second rebuilds the Word documents from the retained results. For a new training run, use notebook 03 and select a new output directory. Training is not required to load the saved checkpoints.
-
-## Attribution and publication checks
-
-Credit to roni5604 for the original Hebrew words repository identified by the author at https://github.com/roni5604/hebrew-words-db and the shared dataset at https://huggingface.co/datasets/roni5604/hebrew-words. The local dataset manifest records CC0 for the Hugging Face card. Wikipedia and Wikidata references are stored with evidence records. The SQL snapshot has project labels and a documented local Ollama Qwen3:14b update. The original prompts and full verification history are unavailable.
-
-Before any future public release, confirm redistribution rights for the SQL snapshot and project-created data, check source attribution and review the reports. No license for the entire repository is asserted here. Historical notebook outputs retain their original paths for provenance.
-
-
-Additional guides are at /Users/shryqb/Desktop/LexiSolver/documentation/presentation.md and /Users/shryqb/Desktop/LexiSolver/documentation/sources.md. Run scripts/verify_project.py to repeat the integrity checks. Both training pipelines also passed a one-trial, one-epoch CPU smoke test.
-
-The updated check notebook is /Users/shryqb/Desktop/LexiSolver/notebooks/check_models.ipynb. Its optional Tkinter interface can also be opened with python3 /Users/shryqb/Desktop/LexiSolver/code/tk_compare.py. The expanded comparison is at /Users/shryqb/Desktop/LexiSolver/documentation/expanded_comparison.md.
+The [original assignment](documentation/project_document/original/מסמך%20הפרויקט.pdf) is preserved under its original filename. Completed reports are available in [English](documentation/project_document/english/README.md) and [Hebrew](documentation/project_document/hebrew/README.md), in Word and PDF formats. The lecturer and submitter details above follow the project information supplied for this repository.

@@ -1,8 +1,29 @@
-# Reproduction helpers
+# 🛠️ Reproduction helpers
 
-create_notebooks.py recreates the maintained notebook sources. execute_notebooks.py runs them locally and saves outputs. build_figures.py generates both languages of figures from retained metrics. build_reports.py builds both Word reports. Run notebook execution before rebuilding the reports.
+Run commands from the repository root with the project Python environment.
 
+| Script | Purpose |
+|---|---|
+| `execute_notebooks.py` | Execute the maintained notebooks and save their outputs |
+| `build_figures.py` | Rebuild English and Hebrew evaluation figures from recorded metrics |
+| `build_reports.py` | Build the bilingual Word project reports |
+| `verify_project.py` | Check key model, data, result, and notebook artifacts |
+| `build_inventory.py` | Generate `documentation/file_inventory.md` with repository-relative paths and SHA-256 values |
+| `create_notebooks.py` | Recreate maintained notebook sources from the project definitions |
+| `render_pdfs.py` | Render the Word project reports to PDF with local LibreOffice |
+| `update_check_notebook.py` | Adapt the archived check notebook to the maintained project layout |
 
-verify_project.py checks artifacts and notebook outputs. build_inventory.py writes the absolute file inventory. render_pdfs.py renders the Word reports with local LibreOffice.
+To regenerate the inventory:
 
-update_check_notebook.py adapts the archived author notebook to the current paths. The interface is implemented in code/tk_compare.py.
+```bash
+python scripts/build_inventory.py
+```
+
+To execute the maintained notebooks before rebuilding the main project reports:
+
+```bash
+python scripts/execute_notebooks.py
+python scripts/build_reports.py
+```
+
+The training notebook keeps expensive retraining disabled by default. Running the evaluation and report workflows does not require a new Optuna search.

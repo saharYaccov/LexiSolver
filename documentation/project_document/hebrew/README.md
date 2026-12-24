@@ -1,6 +1,6 @@
-# Hebrew report
+# 🇮🇱 Hebrew project report
 
-Project_Document_Completed_HE.docx contains the matching Hebrew report with right-to-left formatting, translated figure labels and the same measurements and references.
+- [`Project_Document_Completed_HE.docx`](Project_Document_Completed_HE.docx) — editable Hebrew report with right-to-left paragraph and table formatting.
+- [`Project_Document_Completed_HE.pdf`](Project_Document_Completed_HE.pdf) — PDF rendering for reading and submission.
 
-
-A PDF rendering is also included for reading and submission.
+The report matches the English version in project scope, datasets, model settings, results, and limitations.

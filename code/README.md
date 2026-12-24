@@ -7,4 +7,4 @@ evaluate_models.py evaluates the saved classifiers using predicted operators. be
 The collection and review scripts document how the evidence was gathered. They may contact external services if run. They were not run during local preparation.
 
 
-tk_compare.py provides the optional Tkinter interface. It accepts a typed question or an example and shows both model answers. The question-mark buttons display operator predictions and confidence scores. Tkinter and a desktop display are required. Launch /Users/shryqb/Desktop/LexiSolver/code/tk_compare.py with Python.
+tk_compare.py provides the optional Tkinter interface. It accepts a typed question or an example and shows both model answers. The question-mark buttons display operator predictions and confidence scores. Tkinter and a desktop display are required. From the repository root, launch it with `python code/tk_compare.py`.

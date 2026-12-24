@@ -1,13 +1,20 @@
-# Presenting LexiSolver
+# 🎤 Presenting LexiSolver
 
-A 15-minute presentation can follow this sequence.
+**Course:** NLP Final Project · **Lecturer:** Dr. Rotem Dror · **Submitted by:** Sahar and Lior
 
-1. **2 minutes** — Introduce the Hebrew word-puzzle task. Show the fruit question in the demonstration notebook and explain the three constraints.
-2. **3 minutes** — Show the original SQL categories, Wikipedia evidence and shared word snapshot. Explain which extra words were used only by the with-DB model.
-3. **3 minutes** — Explain the character Transformer in plain language. It predicts the type of each constraint. The search index retrieves words and checks their spelling. The demo abstains when the model and explicit parser disagree.
-4. **3 minutes** — Show the comparison table and original operator metrics. Both local models achieve 85.71% accuracy. The with-DB selected checkpoint has lower cross-entropy.
-5. **2 minutes** — Show the three shared questions and the recorded Gemini and Google AI answers. All four systems passed this small sample. Explain why the sample cannot establish broad superiority.
-6. **2 minutes** — Discuss error types, missing evidence, synthetic templates and future evaluation. Explain the difference between a model confidence score and verified category membership.
+This outline fits a 15-minute presentation. It separates what was measured from what remains uncertain.
 
-Use the notebook at /Users/shryqb/Desktop/LexiSolver/notebooks/02_model_demonstration.ipynb for the live example. Use /Users/shryqb/Desktop/LexiSolver/documentation/comparison.md for the comparison table. No internet or API key is needed for the demonstration.
+1. **Task and definition (2 min):** Show a Hebrew request and define the formal goal. A result is correct only if it contains (k) words in the requested category and each word satisfies every character rule.
+2. **Data and evidence (3 min):** Explain the 16,820-row SQL snapshot, shared Hebrew word data, Wikipedia/Wikidata evidence, and the filtered database subset. Clarify that project category labels and automated evidence are not independent human truth labels.
+3. **Model and solver (3 min):** Describe the 12-layer, 10-head character Transformer as an operator classifier. Explain that the lexicon supplies candidate words and explicit checks verify spelling constraints.
+4. **Held-out clause results (2 min):** Both checkpoints achieve 85.71% accuracy and macro F1 0.8571 on 112 original test clauses. The with-database model has lower cross-entropy (0.4724 vs 1.0416), while accuracy is tied.
+5. **Answer comparisons (3 min):** Use [`model_answer_analysis/`](model_answer_analysis/README.md). External systems share one new 20-question set. LexiSolver v3/v4 answers use a different 20-question set, so these scores are separate and not a direct ranking.
+6. **Limits and next steps (2 min):** Discuss template overlap in synthetic tests, rare-word/category ambiguity, small manually reviewed answer sets, and the need for a fixed common benchmark with exact model versions and repeated runs.
 
+## Suggested live demo
+
+Open [`../notebooks/02_model_demonstration.ipynb`](../notebooks/02_model_demonstration.ipynb) or run `python code/demo.py` from the repository root. No internet connection or API key is required for local inference once the dependencies and checkpoints are present.
+
+## Core evaluation distinction
+
+The original clause test measures operator classification. The answer review measures whether returned words satisfy category, count, and spelling constraints. These metrics answer different questions; do not merge them into one score.
