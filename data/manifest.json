@@ -2,7 +2,7 @@
   "created_utc": "20261220T203853483335Z",
   "source": "snapshot",
   "database": null,
-  "snapshot_path": "/Users/shryqb/PycharmProjects/Msc/y1_semester_2/rotem/project/mission_modle_4/data_runs/run_20261220T192738100203Z_f5aeb4f7/words_categories.csv",
+  "snapshot_path": null,
   "seed": 42,
   "requested_specs": 3000,
   "specs": 3000,
@@ -20,5 +20,6 @@
     "validation_repair": 783
   },
   "split": "hash of canonical spec, 80/10/10; words may overlap",
-  "qwen_model": null
+  "qwen_model": null,
+  "snapshot_path_note": "Machine-specific source path omitted; upstream snapshot file is not included."
 }
