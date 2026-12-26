@@ -21,14 +21,15 @@ Here, (L_c) is the local lexicon for category (c). The Transformer predicts the 
 
 ## 🧠 Models
 
-The two final checkpoints use the same character Transformer architecture: **12 layers, 10 attention heads, width 160, feed-forward width 320, and maximum sequence length 64**. They differ in training data:
+The selected checkpoints use the same character Transformer architecture: **12 layers, 10 attention heads, width 160, feed-forward width 320, and maximum sequence length 64**. They differ in training data:
 
 | Checkpoint | Training data | Original 112-clause test accuracy | Macro F1 | Test cross-entropy |
 |---|---|---:|---:|---:|
 | [Without database expansion](models/without_db/README.md) | Original clauses, shared Hugging Face word data, and Wikipedia-derived synthetic clauses | 85.71% | 0.8571 | 1.0416 |
 | [With database expansion](models/with_db/README.md) | Same shared data plus filtered examples derived from the project SQL word database | 85.71% | 0.8571 | 0.4724 |
+| [Targeted checkpoint](models/targeted/README.md) | Targeted Optuna run for the reported failure cases | 85.71% | 0.8571 | 0.7660 |
 
-Both report 100% on the retained synthetic Wikipedia test. The database-augmented model also reports 100% on its synthetic database test. Those examples share template families with training, so these values do not establish generalization to new linguistic patterns.
+The targeted checkpoint's exact end-to-end accuracy on its eight-question CSP evaluation was 25% (CSS 31.37%, partial rate 25%, failure rate 50%). The formal explicit solver returned complete rule-valid solutions for 8/8, but category evidence with a Wikidata type path was complete for 3/8. These are distinct pipeline measurements. The earlier checkpoints report 100% on the retained synthetic Wikipedia test. The database-augmented model also reports 100% on its synthetic database test. Those examples share template families with training, so these values do not establish generalization to new linguistic patterns.
 
 ## 📊 Answer comparisons
 
@@ -38,6 +39,8 @@ The repository contains two separate answer sets; they use different prompts and
 - LexiSolver v3 without database expansion and v4 with expansion were supplied answers to a different set of 20 questions. Both sets passed the manual spelling and category review at **40/40 answer slots** and returned the same answers. This does not show a direct advantage over the external systems because the prompts differ.
 
 Category membership and rare Hebrew words can be ambiguous. These are manual reviews of the supplied responses, not an independently annotated gold-standard benchmark. See the [full bilingual answer analysis](documentation/model_answer_analysis/README.md).
+
+A newer, separate five-prompt benchmark contains user-labeled responses from Gemini, Qwen, DeepSeek, and Meta AI: **17/20 responses (85.0%)** were labeled correct. Per-model results are Gemini 2/5 (40%), Qwen 5/5, DeepSeek 5/5, and Meta AI 5/5. These labels are the user's manual judgments, and provider versions/settings were not recorded. This small benchmark is not directly comparable with the older 20-question answer sets. See [the exact records](data/annotations/large_model_manual_review.csv), [metric definitions](check/evaluation_metrics.md), and the [bilingual final reports](reports/README.md).
 
 ## 🚀 Quick start
 
@@ -78,11 +81,14 @@ Training is not required to run the saved checkpoints. Notebook 03 leaves expens
 | [`data/`](data/README.md) | SQL snapshot, clauses, and shared training examples |
 | [`wiki_word/`](wiki_word/README.md) | Wikipedia and Wikidata word evidence and search index |
 | [`verified_db/`](verified_db/README.md) | Evidence-filtered subset of project database words |
-| [`models/`](models/README.md) | Two final checkpoints and documented initialization/ablation checkpoints |
+| [`models/`](models/README.md) | Three selected checkpoints and documented initialization/ablation checkpoints |
 | [`experiments/`](experiments/README.md) | Optuna settings, trial histories, and selected parameters |
 | [`notebooks/`](notebooks/README.md) | Maintained executable notebooks |
 | [`results/`](results/README.md) | Evaluation reports and per-question results |
-| [`documentation/`](documentation/README.md) | Academic reports, figures, answer comparison, and sources |
+| [`reports/`](reports/README.md) | Current bilingual Word reports and generated figures |
+| [`check/`](check/README.md) | Reproducible model evaluation, manual benchmark records, and review notebooks |
+| [`docs/`](docs/data_sources.md) | Data provenance and literature review |
+| [`documentation/`](documentation/README.md) | Historical academic reports, figures, answer comparison, and sources |
 | [`archive/`](archive/README.md) | Retired notebooks and code retained for project history |
 
 A root-relative path index is available in [`paths.md`](paths.md). Each folder README explains its files and role.
@@ -91,7 +97,11 @@ A root-relative path index is available in [`paths.md`](paths.md). Each folder R
 
 The project SQL snapshot contains **16,820 Hebrew word rows in 19 project categories**. Its labels are project labels, not independently confirmed facts. Project notes describe a local Ollama Qwen3:14b-assisted update; the original prompts and complete verification trail are unavailable.
 
-The shared public word snapshot is [roni5604/hebrew-words on Hugging Face](https://huggingface.co/datasets/roni5604/hebrew-words). The original Hebrew word database is credited to [roni5604/hebrew-words-db](https://github.com/roni5604/hebrew-words-db). Wikipedia and Wikidata evidence is retained with the word records. See [sources and data notes](documentation/sources.md), [SQL data notes](data/README.md), and [word-index documentation](wiki_word/README.md).
+The shared public word snapshot is [roni5604/hebrew-words on Hugging Face](https://huggingface.co/datasets/roni5604/hebrew-words). The original Hebrew word database is credited to [roni5604/hebrew-words-db](https://github.com/roni5604/hebrew-words-db). Wikipedia and Wikidata evidence is retained with the word records. See [sources and data notes](docs/data_sources.md), [SQL data notes](data/README.md), [literature review](docs/literature_review.md), and [word-index documentation](wiki_word/README.md).
+
+## 🧰 AI tools used
+
+OpenAI Codex (GPT-6) assisted with code review and organization, analysis of local data and evaluation outputs, documentation and report drafting, and chart generation. OpenAI web search was used to locate and check literature sources and data-resource documentation. Gemini, Qwen, DeepSeek, and Meta AI responses are benchmarked outputs; they were not used as automatic labels. The benchmark labels are the user's manual judgments recorded in the included CSV.
 
 ## ⚠️ Scope and limitations
 
@@ -103,4 +113,4 @@ The shared public word snapshot is [roni5604/hebrew-words on Hugging Face](https
 
 ## 📄 Academic documents
 
-The [original assignment](documentation/project_document/original/מסמך%20הפרויקט.pdf) is preserved under its original filename. Completed reports are available in [English](documentation/project_document/english/README.md) and [Hebrew](documentation/project_document/hebrew/README.md), in Word and PDF formats. The lecturer and submitter details above follow the project information supplied for this repository.
+The current bilingual Word reports are [English](reports/English_Report.docx) and [Hebrew](reports/Hebrew_Report.docx), with charts in [`reports/figures/`](reports/figures/). Earlier academic documents and the [original assignment](documentation/project_document/original/מסמך%20הפרויקט.pdf) remain preserved under `documentation/`. The lecturer and submitter details above follow the project information supplied for this repository.

@@ -1,6 +1,6 @@
 # 📚 Documentation
 
-This folder brings together the academic project reports, evaluation visuals, data references, and the latest supplied model-answer comparison. Paths in this README are relative to this folder or the repository root as indicated by each link; no machine-specific paths are used.
+This folder preserves the earlier academic project reports, evaluation visuals, data references, and prior supplied model-answer comparison. The current bilingual Word reports and latest five-prompt benchmark are in the repository-root `reports/`, `check/`, and `data/annotations/` folders. Paths in this README are relative to this folder or the repository root as indicated by each link; no machine-specific paths are used.
 
 ## 🎞️ Shared report images
 

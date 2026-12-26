@@ -1,6 +1,6 @@
 # 📄 Project documents
 
-This folder contains the original assignment and the completed academic reports in both languages.
+This folder preserves the original assignment and the earlier completed academic reports in both languages. The current final bilingual Word reports are in the repository-root `reports/` folder.
 
 | Folder | Contents |
 |---|---|
