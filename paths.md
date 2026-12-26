@@ -1,26 +1,21 @@
-# 🧭 Repository path index
+# Repository path index
 
-All paths below are **relative to the repository root** (`LexiSolver_github/`). Use them in scripts, documentation, and GitHub links so the project works after cloning to another folder.
+All paths are relative to the repository root.
 
-| Resource | Repository-relative path |
+| Resource | Path |
 |---|---|
-| Shared bilingual report figures | `assets/report_images/` |
 | Main demo | `code/demo.py` |
-| Project path resolver | `code/project_paths.py` |
-| SQL word database | `data/lexicon.sqlite` |
-| Original clauses | `data/clauses.csv` |
-| Shared Hugging Face training data | `data/hf_generated_train.csv` |
+| Training and comparison notebook | `code/train_and_compare.ipynb` |
+| Model checking notebook | `check/check_models.ipynb` |
+| Project lexicon | `data/lexicon.sqlite` |
+| Clause dataset | `data/clauses.csv` |
+| Hugging Face word snapshot | `data/hf_hebrew_words.csv` |
 | Wikipedia/Wikidata index | `wiki_word/wiki_word.json` |
-| Filtered SQL-word evidence | `verified_db/verified_db_words.json` |
-| Model without database expansion | `models/without_db/best.pt` |
-| Model with database expansion | `models/with_db/best.pt` |
-| Evaluation notebook | `notebooks/01_evaluate_and_compare.ipynb` |
-| Demonstration notebook | `notebooks/02_model_demonstration.ipynb` |
-| Training notebook | `notebooks/03_reproduce_training.ipynb` |
-| Latest bilingual answer analysis | `documentation/model_answer_analysis/` |
-| Original assignment | `documentation/project_document/original/מסמך הפרויקט.pdf` |
-| English completed report | `documentation/project_document/english/Project_Document_Completed_EN.docx` |
-| Hebrew completed report | `documentation/project_document/hebrew/Project_Document_Completed_HE.docx` |
-| File inventory | `documentation/file_inventory.md` |
-
-The maintained code resolves its root from the repository structure. Historical notebook outputs and archived records may retain references to earlier runs and are not runtime paths.
+| External-model manual labels | `data/annotations/large_model_manual_review.csv` |
+| without_db checkpoint | `models/without_db/best.pt` |
+| with_db checkpoint | `models/with_db/best.pt` |
+| Targeted checkpoint | `models/targeted/best.pt` |
+| English report | `reports/English_Report.docx` |
+| Hebrew report | `reports/Hebrew_Report.docx` |
+| Data sources | `docs/data_sources.md` |
+| Literature review | `docs/literature_review.md` |
