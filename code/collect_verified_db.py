@@ -8,6 +8,7 @@ import sqlite3
 import sys
 from collections import defaultdict
 from pathlib import Path
+from tqdm.auto import tqdm
 
 
 def main():
@@ -52,7 +53,7 @@ def main():
         for w in pool[:a.per_category]:
             wanted[w].append(cat)
     titles = sorted(wanted, key=key)
-    for i in range(0, len(titles), 40):
+    for i in tqdm(range(0, len(titles), 40), desc="Collecting exact Wikipedia titles", unit="batch"):
         batch = titles[i:i+40]
         response = query("https://he.wikipedia.org/w/api.php", action="query", titles="|".join(batch),
                          prop="pageprops|info", ppprop="disambiguation|wikibase_item", redirects=1)

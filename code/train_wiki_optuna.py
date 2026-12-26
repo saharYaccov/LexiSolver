@@ -10,6 +10,7 @@ from pathlib import Path
 
 import optuna
 import torch
+from tqdm.auto import tqdm
 from torch.nn import functional as F
 from torch.utils.data import DataLoader, TensorDataset, WeightedRandomSampler
 
@@ -102,6 +103,28 @@ def main():
         if norm(text) not in seen:
             base.append((text, label))
             seen.add(norm(text))
+
+    targeted_templates = {
+        "starts_with": ["כל מילה מתחילה באות {c}.", "כל מילה צריכה להתחיל באות {c}."],
+        "ends_with": ["כל מילה מסתיימת באות {c}.", "כל מילה צריכה להסתיים באות {c}."],
+        "contains": ["כל מילה מכילה את האות {c}.", "בכל מילה מופיעה האות {c}."],
+        "not_contains": ["כל מילה אינה מכילה את האות {c}.", "אסור למילה להכיל את האות {c}."],
+        "length_eq": ["כל מילה באורך בדיוק {n} אותיות.", "אורך כל מילה בדיוק {n} אותיות."],
+        "length_ge": ["כל מילה באורך לפחות {n} אותיות.", "אורך כל מילה לפחות {n} אותיות."],
+        "length_le": ["כל מילה באורך לכל היותר {n} אותיות.", "אורך כל מילה לכל היותר {n} אותיות."],
+    }
+    alphabet = "אבגדהוזחטיכלמנסעפצקרשת"
+    targeted_rows = []
+    for op, templates in targeted_templates.items():
+        values = [{"c": letter} for letter in alphabet] if op in {"starts_with", "ends_with", "contains", "not_contains"} else [{"n": n} for n in range(2, 10)]
+        for template in templates:
+            for value in values:
+                text = template.format(**value)
+                key = norm(text)
+                if key not in seen:
+                    targeted_rows.append((text, OPS.index(op)))
+                    seen.add(key)
+    base.extend(targeted_rows)
     # Word groups are disjoint; keep generated evaluation text out of training.
     for split in ("validation", "test"):
         generated[split] = [(t, y) for t, y in generated[split] if norm(t) not in seen]
@@ -110,8 +133,8 @@ def main():
     if any(not group[s] for group in (generated, db_generated) for s in ("validation", "test")):
         raise ValueError("No held-out generated examples")
 
-    base_ck = project / "models/base/transformer_parser.pt"
-    prior_ck = project / "models/base/prior_wiki.pt"
+    base_ck = project / "code/runs/optuna_earlystop_v1/12l_10h/transformer_parser.pt"
+    prior_ck = project / "code/runs/wiki_finetune_v2/selected.pt"
     initial = torch.load(base_ck, map_location="cpu", weights_only=True)
     codec = CharacterCodec(initial["chars"], initial["config"]["max_len"])
 
@@ -133,6 +156,8 @@ def main():
         "patience": args.patience, "timeout_seconds": args.timeout, "threads": args.threads,
         "wiki_words": {s: len(v) for s, v in pools.items()},
         "verified_db_words": {s: len(v) for s, v in db_pools.items()}, "train_examples": len(base),
+        "targeted_hebrew_clause_examples": len(targeted_rows),
+        "targeted_examples_split": "train only; original validation/test and generated held-out splits unchanged",
         "verified_db_sha256": hashlib.sha256(db_path.read_bytes()).hexdigest(),
         "wiki_sha256": hashlib.sha256(wiki_path.read_bytes()).hexdigest(),
         "base_sha256": hashlib.sha256(base_ck.read_bytes()).hexdigest(),
@@ -179,7 +204,7 @@ def main():
             if time.monotonic() >= deadline:
                 raise optuna.TrialPruned("Study time limit")
             net.train()
-            for x, y in loader:
+            for x, y in tqdm(loader, desc=f"trial {trial.number} epoch {epoch}/{args.epochs}", leave=False):
                 optimizer.zero_grad(set_to_none=True)
                 loss = F.cross_entropy(net.classify(x), y, weight=loss_weights)
                 loss.backward()
@@ -223,12 +248,12 @@ def main():
         storage="sqlite:///" + str(out / "study.sqlite3"),
         sampler=optuna.samplers.TPESampler(seed=args.seed),
         pruner=optuna.pruners.MedianPruner(n_startup_trials=2, n_warmup_steps=2))
-    reference = args.reference_report or project / "experiments/without_db/report.json"
+    reference = args.reference_report or project / "code/runs/wiki_optuna_v3/report.json"
     reference_trials = json.loads(reference.read_text(encoding="utf8"))["trials"]
     for trial in reference_trials:
         study.enqueue_trial(trial["params"])
     study.optimize(objective, n_trials=min(args.trials, len(reference_trials)),
-                   timeout=args.timeout, callbacks=[save_best])
+                   timeout=args.timeout, callbacks=[save_best], show_progress_bar=True)
     completed = study.get_trials(deepcopy=False, states=(optuna.trial.TrialState.COMPLETE,))
     if not completed:
         raise RuntimeError("No completed trial; increase timeout")
@@ -244,7 +269,7 @@ def main():
                           "params": t.params} for t in study.trials],
               "test_previous_wiki_model": test_checkpoint(prior_ck),
               "test_optuna": test_checkpoint(out / "best.pt"),
-              "test_wiki_only_optuna": test_checkpoint(args.previous_search or project / "models/without_db/best.pt"),
+              "test_wiki_only_optuna": test_checkpoint(args.previous_search or project / "code/runs/wiki_optuna_v3/best.pt"),
               "elapsed_seconds": time.monotonic() - start,
               "note": "Wiki test uses synthetic templates, not independent natural-language evaluation."}
     write_json(out / "report.json", report)

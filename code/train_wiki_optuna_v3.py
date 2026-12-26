@@ -10,6 +10,7 @@ from pathlib import Path
 
 import optuna
 import torch
+from tqdm.auto import tqdm
 from torch.nn import functional as F
 from torch.utils.data import DataLoader, TensorDataset, WeightedRandomSampler
 
@@ -91,8 +92,8 @@ def main():
     if any(not generated[s] for s in ("validation", "test")):
         raise ValueError("No held-out generated examples")
 
-    base_ck = project / "models/base/transformer_parser.pt"
-    prior_ck = project / "models/base/prior_wiki.pt"
+    base_ck = project / "code/runs/optuna_earlystop_v1/12l_10h/transformer_parser.pt"
+    prior_ck = project / "code/runs/wiki_finetune_v2/selected.pt"
     initial = torch.load(base_ck, map_location="cpu", weights_only=True)
     codec = CharacterCodec(initial["chars"], initial["config"]["max_len"])
 
@@ -159,7 +160,7 @@ def main():
             if time.monotonic() >= deadline:
                 raise optuna.TrialPruned("Study time limit")
             net.train()
-            for x, y in loader:
+            for x, y in tqdm(loader, desc=f"trial {trial.number} epoch {epoch}/{args.epochs}", leave=False):
                 optimizer.zero_grad(set_to_none=True)
                 loss = F.cross_entropy(net.classify(x), y, weight=loss_weights)
                 loss.backward()
@@ -203,7 +204,8 @@ def main():
         storage="sqlite:///" + str(out / "study.sqlite3"),
         sampler=optuna.samplers.TPESampler(seed=args.seed),
         pruner=optuna.pruners.MedianPruner(n_startup_trials=2, n_warmup_steps=2))
-    study.optimize(objective, n_trials=args.trials, timeout=args.timeout, callbacks=[save_best])
+    study.optimize(objective, n_trials=args.trials, timeout=args.timeout, callbacks=[save_best],
+                   show_progress_bar=True)
     completed = study.get_trials(deepcopy=False, states=(optuna.trial.TrialState.COMPLETE,))
     if not completed:
         raise RuntimeError("No completed trial; increase timeout")

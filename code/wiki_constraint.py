@@ -34,7 +34,7 @@ def parse_clause(s):
 
 def parse(question,categories):
  # Split coordinated clauses before parsing, and refuse ambiguous mixed clauses.
- parts=[x.strip() for x in re.split(r'[.!?;,\n]+|\s+ו(?=כל\s+מילה|אסור|אורך\s+כל|המילה\s+)',question.strip()) if x.strip()]
+ parts=[x.strip() for x in re.split(r'[.!?;,\n]+|\s+ו(?=כל\s+מילה|אסור|(?:אורך|אורכ(?:ה|ו|ם|ן))\s|אינה\s|אינו\s|אינם\s|אינן\s|המילה\s+)',question.strip()) if x.strip()]
  if not parts:raise ValueError("הבקשה ריקה")
  head=parts[0]
  m=re.search(r'\s+(?=כל\s+מילה|אסור\s|אורך\s+כל|באורך\s|שמתחיל|שמסתיי|שמכיל)',head)
@@ -61,6 +61,15 @@ class WikiIndex:
  def __init__(self,path):
   self.path=Path(path)
   self.words=json.loads(self.path.read_text(encoding="utf8"))
+  manual_path=self.path.with_name("manual_candidates.json")
+  if manual_path.exists():
+   manual=json.loads(manual_path.read_text(encoding="utf8"))
+   for word,item in manual.get("candidates",{}).items():
+    records=self.words.setdefault(word,[])
+    if not any(r.get("category")==item["category"] and r.get("accepted_for_use") for r in records):
+     records.append({"category":item["category"],"accepted_for_use":True,
+      "verification":"manual_candidate_not_independently_verified",
+      "candidate_review":"assistant_curated_pending_user_review","source_note":item["reason"]})
   self.post=defaultdict(set)
   self.evidence={}
   for word,records in self.words.items():
@@ -86,46 +95,37 @@ class WikiIndex:
    else:s=self.post.get((cat,op,v),set())
    sets.append(s)
   result=set.intersection(*sorted(sets,key=len)) if sets else set(allwords)
-  return sorted(result,key=sortkey)
+  return sorted(result,key=lambda w:(
+   self.evidence[(cat,w)].get("verification")=="manual_candidate_not_independently_verified",
+   sortkey(w)))
 
 @lru_cache(maxsize=2)
 def index(path):return WikiIndex(path)
 
-def answer(question, code_dir, run_name, model_name, use_model=True, checkpoint=None, category_model_path=None):
- """Search using predicted operators and verify them against explicit constraints."""
- from chat_models import _value
- import sqlite3
+def answer(question,code_dir,run_name,model_name,use_model=True,checkpoint=None,category_model_path=None):
+ """Solve from explicit parsed constraints; keep model operator output diagnostic."""
  code_dir=Path(code_dir).resolve()
- db=code_dir.parent/"data/lexicon.sqlite"
+ db=code_dir.parent/"data"/"lexicon.sqlite"
+ import sqlite3
+ from chat_models import _value
  with sqlite3.connect(db.as_uri()+"?mode=ro",uri=True) as c:
   categories=dict(c.execute("select id,label from categories"))
  count,cat,clauses=parse(question,categories)
- model=None
- if use_model:
-  model=_load_model(str(checkpoint or (code_dir.parent/"models"/model_name/"best.pt")))
+ model=_load_model(str(checkpoint or (code_dir/"runs"/run_name/model_name/"transformer_parser.pt"))) if use_model else None
  interpretation=[]
- predicted=[]
  agreement=True
  for text,op,value in clauses:
-  item={"clause":text,"operator":op,"value":value}
+  item={"clause":text,"operator":op,"value":value,"used_for_search":True}
   if model:
    pred,conf=model.predict(text)
-   item.update(model_operator=pred,model_confidence=conf,agreement=pred==op)
-   agreement=agreement and pred==op
-   try:
-    predicted.append((text,pred,_value(text,pred)))
-   except ValueError:
-    agreement=False
-  else:
-   predicted.append((text,op,value))
+   try: pred_value=_value(text,pred)
+   except ValueError: pred_value=None
+   item.update(model_operator=pred,model_value=pred_value,model_confidence=conf,
+               agreement=pred==op and pred_value==value)
+   agreement=agreement and item["agreement"]
   interpretation.append(item)
- if not agreement:
-  return {"status":"OPERATOR_DISAGREEMENT","category":categories[cat],
-          "requested_count":count,"eligible_count":0,"words":[],
-          "interpretation":interpretation,
-          "evidence_note":"The predicted operator disagrees with the explicit constraint. Rephrase the request."}
  idx=index(str(code_dir.parent/"wiki_word/wiki_word.json"))
- words=idx.search(cat,predicted)
+ words=idx.search(cat,clauses)
  scores={}
  if category_model_path and words:
   bundle=_category_model(str(category_model_path))
@@ -135,10 +135,12 @@ def answer(question, code_dir, run_name, model_name, use_model=True, checkpoint=
    scores=dict(zip(words,map(float,probs)))
    words=sorted(words,key=lambda w:(-scores[w],sortkey(w)))
  return {"status":"MATCH" if len(words)>=count else "INSUFFICIENT_EVIDENCE",
-         "category":categories[cat],"requested_count":count,"eligible_count":len(words),
-         "words":[{"word":w,"evidence":idx.evidence[(cat,w)],"category_model_score":scores.get(w)} for w in words[:count]],
-         "interpretation":interpretation,
-         "evidence_note":"Operator predictions are checked against explicit constraints. Wikidata paths or direct Wikipedia topics are evidence, not calibrated probabilities."}
+         "category":categories[cat],"category_id":cat,"requested_count":count,"eligible_count":len(words),
+         "words":[{"word":w,"evidence":idx.evidence[(cat,w)],"category_model_score":scores.get(w),
+                   "category_semantics_independently_verified":idx.evidence[(cat,w)].get("verification")!="manual_candidate_not_independently_verified"}
+                  for w in words[:count]],
+         "interpretation":interpretation,"model_agreement":agreement,
+         "evidence_note":"The explicit parser controls candidate retrieval. Manual lexical candidates are marked separately and need independent category review."}
 
 @lru_cache(maxsize=2)
 def _category_model(path):

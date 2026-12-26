@@ -1,0 +1,6 @@
+torch>=2.2
+optuna>=3.5
+huggingface_hub>=0.23
+matplotlib>=3.7
+jupyter
+tqdm>=4.66

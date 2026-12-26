@@ -9,6 +9,7 @@ from pathlib import Path
 
 import optuna
 import torch
+from tqdm.auto import tqdm
 from torch.nn import functional as F
 from torch.utils.data import TensorDataset, DataLoader, WeightedRandomSampler
 from lexical_csp.transformer import CausalTransformer, CharacterCodec, OPS, PAD
@@ -214,7 +215,7 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
         top, state, hist, stale, best_epoch = -1.0, None, [], 0, 0
         for epoch in range(1, epochs+1):
             net.train()
-            for x, target in loader:
+            for x, target in tqdm(loader, desc=f"trial {trial.number} epoch {epoch}/{epochs}", leave=False):
                 opt.zero_grad(set_to_none=True)
                 loss = F.cross_entropy(net.classify(x.to(device)), target.to(device), weight=weight)
                 loss.backward()
@@ -257,7 +258,7 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
         sampler=optuna.samplers.TPESampler(seed=seed),
         pruner=optuna.pruners.MedianPruner(n_startup_trials=2, n_warmup_steps=2),
         storage="sqlite:///" + str((out_dir / "study.sqlite3").resolve()))
-    study.optimize(objective, n_trials=trials, timeout=timeout)
+    study.optimize(objective, n_trials=trials, timeout=timeout, show_progress_bar=True)
     if "state" not in best: raise RuntimeError("No completed trial")
     net = CausalTransformer(len(chars)+4, **best["config"]).to(device)
     net.load_state_dict(best["state"])
@@ -279,3 +280,23 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
         "training": "supervised from scratch; no next-character pretraining"}
     write_json(out_dir / "training.json", report)
     return report
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description="Tune the Hebrew clause classifier with Optuna.")
+    parser.add_argument("--data-dir", type=Path, default=Path(__file__).resolve().parents[1] / "data")
+    parser.add_argument("--out-dir", type=Path, required=True, help="New output directory for this run.")
+    parser.add_argument("--model", choices=sorted(ARCH), default="12l_10h")
+    parser.add_argument("--trials", type=int, default=20)
+    parser.add_argument("--epochs", type=int, default=12)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--threads", type=int, default=6)
+    parser.add_argument("--device", choices=("cpu", "mps"), default="cpu")
+    parser.add_argument("--timeout", type=int, default=None)
+    args = parser.parse_args()
+    report = tune_model(args.data_dir, args.out_dir, model_name=args.model, trials=args.trials,
+                        epochs=args.epochs, seed=args.seed, threads=args.threads, device=args.device,
+                        timeout=args.timeout)
+    print(json.dumps({k: report[k] for k in ("best_params", "best_validation_macro_f1", "metrics")},
+                     ensure_ascii=False, indent=2))

@@ -1,0 +1,1882 @@
+{
+  "metric_definitions": {
+    "exact_solution_accuracy": "Exact requested count, distinct words, all explicit constraints, and accepted type_path semantic evidence.",
+    "constraint_satisfaction_score": "Satisfied gold constraints divided by requested_count times constraint_count; missing slots score zero; excess answers are excluded.",
+    "partial_solution_rate": "Non-exact questions with at least one satisfied formal constraint.",
+    "failure_rate": "Questions with zero satisfied formal constraints.",
+    "semantic_evidence": "Only accepted_for_use entries with verification=type_path count as category-verified."
+  },
+  "notes": [
+    "v3 and v4 are loaded from relative project paths and use the same category index.",
+    "The 8 targeted questions are manually decomposed into isolated constraint clauses; count and category are read from each original question.",
+    "The operator Transformer predicts each clause type. Constraint values are read from the gold annotation because the classifier predicts operator type, not values.",
+    "The solver only proposes words with accepted Wikidata type_path evidence. This is structured evidence, not human annotation.",
+    "not_starts_with and not_ends_with are gold constraints unsupported by the current seven-class model; they remain in end-to-end answer scoring and are reported as unsupported classifier labels.",
+    "The 8 questions are a diagnostic test set supplied for this project, not a broad independent benchmark."
+  ],
+  "operators": [
+    "length_eq",
+    "length_ge",
+    "length_le",
+    "starts_with",
+    "ends_with",
+    "contains",
+    "not_contains"
+  ],
+  "models": {
+    "without_db": {
+      "checkpoint": "code/runs/wiki_optuna_v3/best.pt",
+      "original_test": {
+        "n": 112,
+        "accuracy": 0.8571428656578064,
+        "macro_f1": 0.8571428656578064,
+        "loss": 1.041590690612793,
+        "labels_in_macro_f1": [
+          "length_eq",
+          "length_ge",
+          "length_le",
+          "starts_with",
+          "ends_with",
+          "contains",
+          "not_contains"
+        ],
+        "support": {
+          "length_eq": 16,
+          "length_ge": 16,
+          "length_le": 16,
+          "starts_with": 16,
+          "ends_with": 16,
+          "contains": 16,
+          "not_contains": 16
+        },
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16
+          ]
+        ]
+      },
+      "questions": {
+        "questions": 8,
+        "exact_solution_accuracy": 0.25,
+        "constraint_satisfaction_score": 0.3137254901960784,
+        "partial_solution_rate": 0.25,
+        "failure_rate": 0.5,
+        "completion_rate": 0.25,
+        "semantic_type_path_accuracy": 1.0,
+        "semantic_type_path_words": 9,
+        "returned_words": 9,
+        "requested_words": 24,
+        "supported_operator_clause_count": 17,
+        "unsupported_operator_clause_count": 0,
+        "supported_operator_accuracy": 1.0,
+        "operator_macro_f1": 1.0
+      },
+      "details": [
+        {
+          "question": "כתוב 3 פירות. כל מילה מתחילה באות א.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 1,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "א"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות א.",
+              "gold_operator": "starts_with",
+              "gold_value": "א",
+              "predicted_operator": "starts_with",
+              "predicted_value": "א",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997264742851257
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 3,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 חיות. כל מילה מכילה את האות נ.",
+          "category": "בעלי חיים",
+          "category_id": "domain_animals",
+          "requested": 3,
+          "constraint_count": 1,
+          "gold_constraints": [
+            [
+              "contains",
+              "נ"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות נ.",
+              "gold_operator": "contains",
+              "gold_value": "נ",
+              "predicted_operator": "contains",
+              "predicted_value": "נ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996157884597778
+            }
+          ],
+          "words": [
+            "ארנב",
+            "נחש"
+          ],
+          "valid_words": [
+            "ארנב",
+            "נחש"
+          ],
+          "per_word": [
+            {
+              "word": "ארנב",
+              "satisfied_constraints": 1,
+              "constraint_count": 1,
+              "checks": [
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "נחש",
+              "satisfied_constraints": 1,
+              "constraint_count": 1,
+              "checks": [
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 2,
+          "possible_constraints": 3,
+          "constraint_score": 0.6666666666666666,
+          "exact_solution": false,
+          "status": "PARTIAL"
+        },
+        {
+          "question": "כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.",
+          "category": "מקצועות",
+          "category_id": "verbal_nouns_professions",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "מ"
+            ],
+            [
+              "length_eq",
+              4
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות מ.",
+              "gold_operator": "starts_with",
+              "gold_value": "מ",
+              "predicted_operator": "starts_with",
+              "predicted_value": "מ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997264742851257
+            },
+            {
+              "clause": "אורך כל מילה בדיוק 4 אותיות.",
+              "gold_operator": "length_eq",
+              "gold_value": 4,
+              "predicted_operator": "length_eq",
+              "predicted_value": 4,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9993630051612854
+            }
+          ],
+          "words": [
+            "מורה"
+          ],
+          "valid_words": [
+            "מורה"
+          ],
+          "per_word": [
+            {
+              "word": "מורה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 2,
+          "possible_constraints": 6,
+          "constraint_score": 0.3333333333333333,
+          "exact_solution": false,
+          "status": "PARTIAL"
+        },
+        {
+          "question": "כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.",
+          "category": "צמחים",
+          "category_id": "domain_plants",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "contains",
+              "ר"
+            ],
+            [
+              "not_contains",
+              "י"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות ר.",
+              "gold_operator": "contains",
+              "gold_value": "ר",
+              "predicted_operator": "contains",
+              "predicted_value": "ר",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996157884597778
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות י.",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997426867485046
+            }
+          ],
+          "words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "valid_words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "per_word": [
+            {
+              "word": "אורן",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "אלוורה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "תורמוס",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 6,
+          "possible_constraints": 6,
+          "constraint_score": 1.0,
+          "exact_solution": true,
+          "status": "EXACT"
+        },
+        {
+          "question": "כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "ends_with",
+              "ה"
+            ],
+            [
+              "length_ge",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מסתיימת באות ה.",
+              "gold_operator": "ends_with",
+              "gold_value": "ה",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ה",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997252821922302
+            },
+            {
+              "clause": "אורך כל מילה לפחות 5 אותיות.",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997784495353699
+            }
+          ],
+          "words": [
+            "נקטרינה",
+            "פיטאיה",
+            "קלמנטינה"
+          ],
+          "valid_words": [
+            "נקטרינה",
+            "פיטאיה",
+            "קלמנטינה"
+          ],
+          "per_word": [
+            {
+              "word": "נקטרינה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "פיטאיה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "קלמנטינה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 6,
+          "possible_constraints": 6,
+          "constraint_score": 1.0,
+          "exact_solution": true,
+          "status": "EXACT"
+        },
+        {
+          "question": "כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",
+          "category": "בעלי חיים",
+          "category_id": "domain_animals",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "ז"
+            ],
+            [
+              "not_contains",
+              "י"
+            ],
+            [
+              "length_le",
+              4
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות ז.",
+              "gold_operator": "starts_with",
+              "gold_value": "ז",
+              "predicted_operator": "starts_with",
+              "predicted_value": "ז",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997264742851257
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות י.",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997426867485046
+            },
+            {
+              "clause": "אורך כל מילה לכל היותר 4 אותיות.",
+              "gold_operator": "length_le",
+              "gold_value": 4,
+              "predicted_operator": "length_le",
+              "predicted_value": 4,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9998995065689087
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",
+          "category": "מקצועות",
+          "category_id": "verbal_nouns_professions",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "contains",
+              "ד"
+            ],
+            [
+              "ends_with",
+              "ר"
+            ],
+            [
+              "length_ge",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות ד.",
+              "gold_operator": "contains",
+              "gold_value": "ד",
+              "predicted_operator": "contains",
+              "predicted_value": "ד",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996157884597778
+            },
+            {
+              "clause": "כל מילה מסתיימת באות ר.",
+              "gold_operator": "ends_with",
+              "gold_value": "ר",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ר",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997252821922302
+            },
+            {
+              "clause": "אורך כל מילה לפחות 5 אותיות.",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997784495353699
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "contains",
+              "מ"
+            ],
+            [
+              "not_contains",
+              "נ"
+            ],
+            [
+              "length_eq",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות מ.",
+              "gold_operator": "contains",
+              "gold_value": "מ",
+              "predicted_operator": "contains",
+              "predicted_value": "מ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996157884597778
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות נ.",
+              "gold_operator": "not_contains",
+              "gold_value": "נ",
+              "predicted_operator": "not_contains",
+              "predicted_value": "נ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997426867485046
+            },
+            {
+              "clause": "אורך כל מילה בדיוק 5 אותיות.",
+              "gold_operator": "length_eq",
+              "gold_value": 5,
+              "predicted_operator": "length_eq",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9993630051612854
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        }
+      ]
+    },
+    "with_db": {
+      "checkpoint": "code/runs/wiki_optuna_v4/best.pt",
+      "original_test": {
+        "n": 112,
+        "accuracy": 0.8571428656578064,
+        "macro_f1": 0.8571428656578064,
+        "loss": 0.472381055355072,
+        "labels_in_macro_f1": [
+          "length_eq",
+          "length_ge",
+          "length_le",
+          "starts_with",
+          "ends_with",
+          "contains",
+          "not_contains"
+        ],
+        "support": {
+          "length_eq": 16,
+          "length_ge": 16,
+          "length_le": 16,
+          "starts_with": 16,
+          "ends_with": 16,
+          "contains": 16,
+          "not_contains": 16
+        },
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16
+          ]
+        ]
+      },
+      "questions": {
+        "questions": 8,
+        "exact_solution_accuracy": 0.25,
+        "constraint_satisfaction_score": 0.3137254901960784,
+        "partial_solution_rate": 0.25,
+        "failure_rate": 0.5,
+        "completion_rate": 0.25,
+        "semantic_type_path_accuracy": 1.0,
+        "semantic_type_path_words": 9,
+        "returned_words": 9,
+        "requested_words": 24,
+        "supported_operator_clause_count": 17,
+        "unsupported_operator_clause_count": 0,
+        "supported_operator_accuracy": 1.0,
+        "operator_macro_f1": 1.0
+      },
+      "details": [
+        {
+          "question": "כתוב 3 פירות. כל מילה מתחילה באות א.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 1,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "א"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות א.",
+              "gold_operator": "starts_with",
+              "gold_value": "א",
+              "predicted_operator": "starts_with",
+              "predicted_value": "א",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9984134435653687
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 3,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 חיות. כל מילה מכילה את האות נ.",
+          "category": "בעלי חיים",
+          "category_id": "domain_animals",
+          "requested": 3,
+          "constraint_count": 1,
+          "gold_constraints": [
+            [
+              "contains",
+              "נ"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות נ.",
+              "gold_operator": "contains",
+              "gold_value": "נ",
+              "predicted_operator": "contains",
+              "predicted_value": "נ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9973621964454651
+            }
+          ],
+          "words": [
+            "ארנב",
+            "נחש"
+          ],
+          "valid_words": [
+            "ארנב",
+            "נחש"
+          ],
+          "per_word": [
+            {
+              "word": "ארנב",
+              "satisfied_constraints": 1,
+              "constraint_count": 1,
+              "checks": [
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "נחש",
+              "satisfied_constraints": 1,
+              "constraint_count": 1,
+              "checks": [
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 2,
+          "possible_constraints": 3,
+          "constraint_score": 0.6666666666666666,
+          "exact_solution": false,
+          "status": "PARTIAL"
+        },
+        {
+          "question": "כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.",
+          "category": "מקצועות",
+          "category_id": "verbal_nouns_professions",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "מ"
+            ],
+            [
+              "length_eq",
+              4
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות מ.",
+              "gold_operator": "starts_with",
+              "gold_value": "מ",
+              "predicted_operator": "starts_with",
+              "predicted_value": "מ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9984134435653687
+            },
+            {
+              "clause": "אורך כל מילה בדיוק 4 אותיות.",
+              "gold_operator": "length_eq",
+              "gold_value": 4,
+              "predicted_operator": "length_eq",
+              "predicted_value": 4,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9986446499824524
+            }
+          ],
+          "words": [
+            "מורה"
+          ],
+          "valid_words": [
+            "מורה"
+          ],
+          "per_word": [
+            {
+              "word": "מורה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 2,
+          "possible_constraints": 6,
+          "constraint_score": 0.3333333333333333,
+          "exact_solution": false,
+          "status": "PARTIAL"
+        },
+        {
+          "question": "כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.",
+          "category": "צמחים",
+          "category_id": "domain_plants",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "contains",
+              "ר"
+            ],
+            [
+              "not_contains",
+              "י"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות ר.",
+              "gold_operator": "contains",
+              "gold_value": "ר",
+              "predicted_operator": "contains",
+              "predicted_value": "ר",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9973621964454651
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות י.",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9988498687744141
+            }
+          ],
+          "words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "valid_words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "per_word": [
+            {
+              "word": "אורן",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "אלוורה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "תורמוס",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 6,
+          "possible_constraints": 6,
+          "constraint_score": 1.0,
+          "exact_solution": true,
+          "status": "EXACT"
+        },
+        {
+          "question": "כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "ends_with",
+              "ה"
+            ],
+            [
+              "length_ge",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מסתיימת באות ה.",
+              "gold_operator": "ends_with",
+              "gold_value": "ה",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ה",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.998873770236969
+            },
+            {
+              "clause": "אורך כל מילה לפחות 5 אותיות.",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.999496340751648
+            }
+          ],
+          "words": [
+            "נקטרינה",
+            "פיטאיה",
+            "קלמנטינה"
+          ],
+          "valid_words": [
+            "נקטרינה",
+            "פיטאיה",
+            "קלמנטינה"
+          ],
+          "per_word": [
+            {
+              "word": "נקטרינה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "פיטאיה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "קלמנטינה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 6,
+          "possible_constraints": 6,
+          "constraint_score": 1.0,
+          "exact_solution": true,
+          "status": "EXACT"
+        },
+        {
+          "question": "כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",
+          "category": "בעלי חיים",
+          "category_id": "domain_animals",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "ז"
+            ],
+            [
+              "not_contains",
+              "י"
+            ],
+            [
+              "length_le",
+              4
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות ז.",
+              "gold_operator": "starts_with",
+              "gold_value": "ז",
+              "predicted_operator": "starts_with",
+              "predicted_value": "ז",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9984134435653687
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות י.",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9988498687744141
+            },
+            {
+              "clause": "אורך כל מילה לכל היותר 4 אותיות.",
+              "gold_operator": "length_le",
+              "gold_value": 4,
+              "predicted_operator": "length_le",
+              "predicted_value": 4,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996203184127808
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",
+          "category": "מקצועות",
+          "category_id": "verbal_nouns_professions",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "contains",
+              "ד"
+            ],
+            [
+              "ends_with",
+              "ר"
+            ],
+            [
+              "length_ge",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות ד.",
+              "gold_operator": "contains",
+              "gold_value": "ד",
+              "predicted_operator": "contains",
+              "predicted_value": "ד",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9973621964454651
+            },
+            {
+              "clause": "כל מילה מסתיימת באות ר.",
+              "gold_operator": "ends_with",
+              "gold_value": "ר",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ר",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.998873770236969
+            },
+            {
+              "clause": "אורך כל מילה לפחות 5 אותיות.",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.999496340751648
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "contains",
+              "מ"
+            ],
+            [
+              "not_contains",
+              "נ"
+            ],
+            [
+              "length_eq",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות מ.",
+              "gold_operator": "contains",
+              "gold_value": "מ",
+              "predicted_operator": "contains",
+              "predicted_value": "מ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9973621964454651
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות נ.",
+              "gold_operator": "not_contains",
+              "gold_value": "נ",
+              "predicted_operator": "not_contains",
+              "predicted_value": "נ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9988498687744141
+            },
+            {
+              "clause": "אורך כל מילה בדיוק 5 אותיות.",
+              "gold_operator": "length_eq",
+              "gold_value": 5,
+              "predicted_operator": "length_eq",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9986446499824524
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        }
+      ]
+    },
+    "new_targeted": {
+      "checkpoint": "code/runs/targeted_optuna_20261226_020900/best.pt",
+      "original_test": {
+        "n": 112,
+        "accuracy": 0.8571428656578064,
+        "macro_f1": 0.8571428656578064,
+        "loss": 0.7659845948219299,
+        "labels_in_macro_f1": [
+          "length_eq",
+          "length_ge",
+          "length_le",
+          "starts_with",
+          "ends_with",
+          "contains",
+          "not_contains"
+        ],
+        "support": {
+          "length_eq": 16,
+          "length_ge": 16,
+          "length_le": 16,
+          "starts_with": 16,
+          "ends_with": 16,
+          "contains": 16,
+          "not_contains": 16
+        },
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16
+          ]
+        ]
+      },
+      "questions": {
+        "questions": 8,
+        "exact_solution_accuracy": 0.25,
+        "constraint_satisfaction_score": 0.3137254901960784,
+        "partial_solution_rate": 0.25,
+        "failure_rate": 0.5,
+        "completion_rate": 0.25,
+        "semantic_type_path_accuracy": 1.0,
+        "semantic_type_path_words": 9,
+        "returned_words": 9,
+        "requested_words": 24,
+        "supported_operator_clause_count": 17,
+        "unsupported_operator_clause_count": 0,
+        "supported_operator_accuracy": 1.0,
+        "operator_macro_f1": 1.0
+      },
+      "details": [
+        {
+          "question": "כתוב 3 פירות. כל מילה מתחילה באות א.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 1,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "א"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות א.",
+              "gold_operator": "starts_with",
+              "gold_value": "א",
+              "predicted_operator": "starts_with",
+              "predicted_value": "א",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997005462646484
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 3,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 חיות. כל מילה מכילה את האות נ.",
+          "category": "בעלי חיים",
+          "category_id": "domain_animals",
+          "requested": 3,
+          "constraint_count": 1,
+          "gold_constraints": [
+            [
+              "contains",
+              "נ"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות נ.",
+              "gold_operator": "contains",
+              "gold_value": "נ",
+              "predicted_operator": "contains",
+              "predicted_value": "נ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996964931488037
+            }
+          ],
+          "words": [
+            "ארנב",
+            "נחש"
+          ],
+          "valid_words": [
+            "ארנב",
+            "נחש"
+          ],
+          "per_word": [
+            {
+              "word": "ארנב",
+              "satisfied_constraints": 1,
+              "constraint_count": 1,
+              "checks": [
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "נחש",
+              "satisfied_constraints": 1,
+              "constraint_count": 1,
+              "checks": [
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 2,
+          "possible_constraints": 3,
+          "constraint_score": 0.6666666666666666,
+          "exact_solution": false,
+          "status": "PARTIAL"
+        },
+        {
+          "question": "כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.",
+          "category": "מקצועות",
+          "category_id": "verbal_nouns_professions",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "מ"
+            ],
+            [
+              "length_eq",
+              4
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות מ.",
+              "gold_operator": "starts_with",
+              "gold_value": "מ",
+              "predicted_operator": "starts_with",
+              "predicted_value": "מ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997005462646484
+            },
+            {
+              "clause": "אורך כל מילה בדיוק 4 אותיות.",
+              "gold_operator": "length_eq",
+              "gold_value": 4,
+              "predicted_operator": "length_eq",
+              "predicted_value": 4,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9995180368423462
+            }
+          ],
+          "words": [
+            "מורה"
+          ],
+          "valid_words": [
+            "מורה"
+          ],
+          "per_word": [
+            {
+              "word": "מורה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 2,
+          "possible_constraints": 6,
+          "constraint_score": 0.3333333333333333,
+          "exact_solution": false,
+          "status": "PARTIAL"
+        },
+        {
+          "question": "כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.",
+          "category": "צמחים",
+          "category_id": "domain_plants",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "contains",
+              "ר"
+            ],
+            [
+              "not_contains",
+              "י"
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות ר.",
+              "gold_operator": "contains",
+              "gold_value": "ר",
+              "predicted_operator": "contains",
+              "predicted_value": "ר",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996964931488037
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות י.",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997726082801819
+            }
+          ],
+          "words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "valid_words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "per_word": [
+            {
+              "word": "אורן",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "אלוורה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "תורמוס",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 6,
+          "possible_constraints": 6,
+          "constraint_score": 1.0,
+          "exact_solution": true,
+          "status": "EXACT"
+        },
+        {
+          "question": "כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 2,
+          "gold_constraints": [
+            [
+              "ends_with",
+              "ה"
+            ],
+            [
+              "length_ge",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מסתיימת באות ה.",
+              "gold_operator": "ends_with",
+              "gold_value": "ה",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ה",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9992254972457886
+            },
+            {
+              "clause": "אורך כל מילה לפחות 5 אותיות.",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997137188911438
+            }
+          ],
+          "words": [
+            "נקטרינה",
+            "פיטאיה",
+            "קלמנטינה"
+          ],
+          "valid_words": [
+            "נקטרינה",
+            "פיטאיה",
+            "קלמנטינה"
+          ],
+          "per_word": [
+            {
+              "word": "נקטרינה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "פיטאיה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            },
+            {
+              "word": "קלמנטינה",
+              "satisfied_constraints": 2,
+              "constraint_count": 2,
+              "checks": [
+                true,
+                true
+              ],
+              "semantic_type_path_verified": true
+            }
+          ],
+          "satisfied_constraints": 6,
+          "possible_constraints": 6,
+          "constraint_score": 1.0,
+          "exact_solution": true,
+          "status": "EXACT"
+        },
+        {
+          "question": "כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",
+          "category": "בעלי חיים",
+          "category_id": "domain_animals",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "starts_with",
+              "ז"
+            ],
+            [
+              "not_contains",
+              "י"
+            ],
+            [
+              "length_le",
+              4
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מתחילה באות ז.",
+              "gold_operator": "starts_with",
+              "gold_value": "ז",
+              "predicted_operator": "starts_with",
+              "predicted_value": "ז",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997005462646484
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות י.",
+              "gold_operator": "not_contains",
+              "gold_value": "י",
+              "predicted_operator": "not_contains",
+              "predicted_value": "י",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997726082801819
+            },
+            {
+              "clause": "אורך כל מילה לכל היותר 4 אותיות.",
+              "gold_operator": "length_le",
+              "gold_value": 4,
+              "predicted_operator": "length_le",
+              "predicted_value": 4,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9998946189880371
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",
+          "category": "מקצועות",
+          "category_id": "verbal_nouns_professions",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "contains",
+              "ד"
+            ],
+            [
+              "ends_with",
+              "ר"
+            ],
+            [
+              "length_ge",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות ד.",
+              "gold_operator": "contains",
+              "gold_value": "ד",
+              "predicted_operator": "contains",
+              "predicted_value": "ד",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996964931488037
+            },
+            {
+              "clause": "כל מילה מסתיימת באות ר.",
+              "gold_operator": "ends_with",
+              "gold_value": "ר",
+              "predicted_operator": "ends_with",
+              "predicted_value": "ר",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9992254972457886
+            },
+            {
+              "clause": "אורך כל מילה לפחות 5 אותיות.",
+              "gold_operator": "length_ge",
+              "gold_value": 5,
+              "predicted_operator": "length_ge",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997137188911438
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        },
+        {
+          "question": "כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",
+          "category": "פירות",
+          "category_id": "domain_food_fruit",
+          "requested": 3,
+          "constraint_count": 3,
+          "gold_constraints": [
+            [
+              "contains",
+              "מ"
+            ],
+            [
+              "not_contains",
+              "נ"
+            ],
+            [
+              "length_eq",
+              5
+            ]
+          ],
+          "interpretations": [
+            {
+              "clause": "כל מילה מכילה את האות מ.",
+              "gold_operator": "contains",
+              "gold_value": "מ",
+              "predicted_operator": "contains",
+              "predicted_value": "מ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9996964931488037
+            },
+            {
+              "clause": "כל מילה אינה מכילה את האות נ.",
+              "gold_operator": "not_contains",
+              "gold_value": "נ",
+              "predicted_operator": "not_contains",
+              "predicted_value": "נ",
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9997726082801819
+            },
+            {
+              "clause": "אורך כל מילה בדיוק 5 אותיות.",
+              "gold_operator": "length_eq",
+              "gold_value": 5,
+              "predicted_operator": "length_eq",
+              "predicted_value": 5,
+              "operator_supported_by_model": true,
+              "correct": true,
+              "confidence": 0.9995180368423462
+            }
+          ],
+          "words": [],
+          "valid_words": [],
+          "per_word": [],
+          "satisfied_constraints": 0,
+          "possible_constraints": 9,
+          "constraint_score": 0.0,
+          "exact_solution": false,
+          "status": "FAILURE"
+        }
+      ]
+    }
+  }
+}

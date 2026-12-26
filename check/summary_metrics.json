@@ -1,0 +1,78 @@
+{
+  "llm_manual": {
+    "n": 20,
+    "correct": 17,
+    "accuracy": 0.85,
+    "per_model": {
+      "Gemini": {
+        "n": 5,
+        "correct": 2,
+        "accuracy": 0.4
+      },
+      "Qwen": {
+        "n": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      },
+      "DeepSeek": {
+        "n": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      },
+      "Meta AI": {
+        "n": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      }
+    },
+    "per_question": {
+      "1": {
+        "n": 4,
+        "correct": 4,
+        "accuracy": 1.0
+      },
+      "2": {
+        "n": 4,
+        "correct": 4,
+        "accuracy": 1.0
+      },
+      "3": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      },
+      "4": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      },
+      "5": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      }
+    }
+  },
+  "custom_transformer_operator_test": {
+    "n": 112,
+    "accuracy": 0.8571428656578064,
+    "macro_f1": 0.8571428656578064,
+    "loss": {
+      "without_db": 1.041590690612793,
+      "with_db": 0.472381055355072,
+      "new_targeted": 0.7659845948219299
+    }
+  },
+  "custom_transformer_end_to_end": {
+    "questions": 8,
+    "exact_accuracy": 0.25,
+    "css": 0.3137254901960784,
+    "partial_rate": 0.25,
+    "failure_rate": 0.5
+  },
+  "explicit_solver": {
+    "formal_solutions": 8,
+    "questions": 8,
+    "type_path_complete": 3
+  }
+}

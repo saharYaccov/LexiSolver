@@ -1,0 +1,374 @@
+{
+  "questions": [
+    "כתוב 3 פירות. כל מילה מתחילה באות א.",
+    "כתוב 3 חיות. כל מילה מכילה את האות נ.",
+    "כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.",
+    "כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.",
+    "כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.",
+    "כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",
+    "כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",
+    "כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות."
+  ],
+  "models": {
+    "without_db": {
+      "exact_formal": 8,
+      "total": 8,
+      "formal_percent": 100.0,
+      "semantic_verified_questions": 3,
+      "details": [
+        {
+          "question_number": 1,
+          "question": "כתוב 3 פירות. כל מילה מתחילה באות א.",
+          "words": [
+            "אבטיח",
+            "אפרסק",
+            "אשכולית"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 2,
+          "question": "כתוב 3 חיות. כל מילה מכילה את האות נ.",
+          "words": [
+            "ארנב",
+            "נחש",
+            "נמלה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 3,
+          "question": "כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.",
+          "words": [
+            "מורה",
+            "מלצר",
+            "מנהל"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 4,
+          "question": "כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.",
+          "words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 5,
+          "question": "כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.",
+          "words": [
+            "מנדרינה",
+            "נקטרינה",
+            "פיטאיה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 6,
+          "question": "כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",
+          "words": [
+            "זאב",
+            "זבוב",
+            "זברה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 7,
+          "question": "כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",
+          "words": [
+            "דוקטור",
+            "מדביר",
+            "סנדלר"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 8,
+          "question": "כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",
+          "words": [
+            "מישמש",
+            "מרולה",
+            "פומלה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        }
+      ]
+    },
+    "with_db": {
+      "exact_formal": 8,
+      "total": 8,
+      "formal_percent": 100.0,
+      "semantic_verified_questions": 3,
+      "details": [
+        {
+          "question_number": 1,
+          "question": "כתוב 3 פירות. כל מילה מתחילה באות א.",
+          "words": [
+            "אבטיח",
+            "אפרסק",
+            "אשכולית"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 2,
+          "question": "כתוב 3 חיות. כל מילה מכילה את האות נ.",
+          "words": [
+            "ארנב",
+            "נחש",
+            "נמלה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 3,
+          "question": "כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.",
+          "words": [
+            "מורה",
+            "מלצר",
+            "מנהל"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 4,
+          "question": "כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.",
+          "words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 5,
+          "question": "כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.",
+          "words": [
+            "מנדרינה",
+            "נקטרינה",
+            "פיטאיה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 6,
+          "question": "כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",
+          "words": [
+            "זאב",
+            "זבוב",
+            "זברה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 7,
+          "question": "כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",
+          "words": [
+            "דוקטור",
+            "מדביר",
+            "סנדלר"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 8,
+          "question": "כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",
+          "words": [
+            "מישמש",
+            "מרולה",
+            "פומלה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        }
+      ]
+    },
+    "new_targeted": {
+      "exact_formal": 8,
+      "total": 8,
+      "formal_percent": 100.0,
+      "semantic_verified_questions": 3,
+      "details": [
+        {
+          "question_number": 1,
+          "question": "כתוב 3 פירות. כל מילה מתחילה באות א.",
+          "words": [
+            "אבטיח",
+            "אפרסק",
+            "אשכולית"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 2,
+          "question": "כתוב 3 חיות. כל מילה מכילה את האות נ.",
+          "words": [
+            "ארנב",
+            "נחש",
+            "נמלה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 3,
+          "question": "כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.",
+          "words": [
+            "מורה",
+            "מלצר",
+            "מנהל"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 4,
+          "question": "כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.",
+          "words": [
+            "אורן",
+            "אלוורה",
+            "תורמוס"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 5,
+          "question": "כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.",
+          "words": [
+            "מנדרינה",
+            "נקטרינה",
+            "פיטאיה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": true,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 6,
+          "question": "כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",
+          "words": [
+            "זאב",
+            "זבוב",
+            "זברה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 7,
+          "question": "כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",
+          "words": [
+            "דוקטור",
+            "מדביר",
+            "סנדלר"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        },
+        {
+          "question_number": 8,
+          "question": "כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",
+          "words": [
+            "מישמש",
+            "מרולה",
+            "פומלה"
+          ],
+          "requested": 3,
+          "exact_formal_solution": true,
+          "semantic_verified": false,
+          "model_agreement": true,
+          "status": "MATCH"
+        }
+      ]
+    }
+  }
+}

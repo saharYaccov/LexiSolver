@@ -7,7 +7,7 @@ import torch
 
 CODE_DIR = Path(__file__).resolve().parent
 ALIASES = {
-    "domain_animals": ["בעלי חיים", "חיות", "חיה"],
+    "domain_animals": ["בעלי חיים", "שמות של בעלי חיים", "חיות", "חיה"],
     "domain_food": ["מזון", "אוכל", "מאכלים"],
     "domain_food_fruit": ["פירות", "פרי"],
     "domain_food_cakes": ["עוגות", "עוגה"],
@@ -27,7 +27,7 @@ def _match_phrase(text, phrase):
 def _request(question, categories):
     if not question.strip():
         raise ValueError("יש להזין שאלה.")
-    parts = [p.strip() for p in re.split(r"[.!?;,\n]+|\s+ו(?=כל\s+מילה|אסור\s)", question.strip()) if p.strip()]
+    parts = [p.strip() for p in re.split(r"[.!?;,\n]+|\s+ו(?=כל\s+מילה|אסור\s|(?:אורך|אורכ(?:ה|ו|ם|ן))\s|אינה\s|אינו\s|אינם\s|אינן\s|המילה\s)", question.strip()) if p.strip()]
     if not parts:
         raise ValueError("השאלה ריקה.")
     # Also support a constraint attached to the first sentence.
@@ -74,7 +74,69 @@ def _load_model(checkpoint):
     from lexical_csp.transformer import TransformerOperatorModel
     return TransformerOperatorModel.load(Path(checkpoint), device="cpu")
 
-def compare_question(question, code_dir=None, run_name=None):
-    """Compatibility entry point for the current local models."""
-    from demo import ask
-    return ask(question)
+def compare_question(question, code_dir=None, run_name="comparison_seed42"):
+    code_dir = Path(code_dir or CODE_DIR).resolve()
+    db = code_dir.parent / "data" / "lexicon.sqlite"
+    with sqlite3.connect(db.as_uri() + "?mode=ro", uri=True) as conn:
+        categories = dict(conn.execute("SELECT id, label FROM categories"))
+        count, category, clauses = _request(question, categories)
+        candidates = conn.execute(
+            "SELECT DISTINCT w.display, w.normalized FROM words w JOIN evidence e ON w.id=e.word_id "
+            "WHERE e.category=? AND e.relation='project_label' ORDER BY w.normalized",
+            (category,)).fetchall()
+    results = {}
+    for name in ("12l_10h", "18l_16h"):
+        checkpoint = code_dir / "runs" / run_name / name / "transformer_parser.pt"
+        if not checkpoint.is_file():
+            results[name] = {"status": "MISSING_MODEL", "path": str(checkpoint)}
+            continue
+        model = _load_model(str(checkpoint))
+        predictions = []
+        try:
+            for clause in clauses:
+                op, confidence = model.predict(clause)
+                value = _value(clause, op)
+                predictions.append({"clause": clause, "operator": op, "value": value,
+                                    "confidence": round(confidence, 4)})
+            words = [display for display, norm in candidates
+                     if all(_matches(norm, p["operator"], p["value"]) for p in predictions)]
+            results[name] = {"status": "SAT" if len(words) >= count else "UNKNOWN",
+                             "category": categories[category], "interpretation": predictions,
+                             "words": words[:count] if len(words) >= count else [],
+                             "eligible_count": len(words)}
+        except ValueError as exc:
+            results[name] = {"status": "CLARIFICATION", "interpretation": predictions, "reason": str(exc)}
+    return results
+
+def chat(question=None, run_name="comparison_seed42"):
+    """chat() starts a loop; chat('...') compares one question."""
+    def show(q):
+        try:
+            results = compare_question(q, run_name=run_name)
+            for name, result in results.items():
+                print(f"\n=== {name} ===")
+                print("מצב:", result["status"])
+                if "category" in result:
+                    print("קטגוריה:", result["category"])
+                for p in result.get("interpretation", []):
+                    print(f'  {p["clause"]} → {p["operator"]}({p["value"]})  [{p["confidence"]:.3f}]')
+                if "words" in result:
+                    print("תשובה:", ", ".join(result["words"]) or "אין מספיק מילים לפי הפירוש")
+                if "reason" in result: print(result["reason"])
+                if "path" in result: print(result["path"])
+            return results
+        except ValueError as exc:
+            print("בקשת הבהרה:", exc)
+            return None
+    if question is not None:
+        return show(question)
+    print("הקלד שאלת אילוצים. יציאה באמצעות exit.")
+    while True:
+        try:
+            q = input("שאלה: ").strip()
+        except (EOFError, KeyboardInterrupt):
+            break
+        if q.lower() in {"exit", "quit", "יציאה"}:
+            break
+        if q:
+            show(q)

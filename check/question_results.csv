@@ -1,0 +1,25 @@
+﻿model,question,category,constraint_count,requested,returned,words,valid_words,status,exact_solution,satisfied_constraints,possible_constraints,constraint_score,semantic_type_path_words
+without_db,כתוב 3 פירות. כל מילה מתחילה באות א.,domain_food_fruit,1,3,0,,,FAILURE,False,0,3,0.0,0
+without_db,כתוב 3 חיות. כל מילה מכילה את האות נ.,domain_animals,1,3,2,ארנב | נחש,ארנב | נחש,PARTIAL,False,2,3,0.6666666666666666,2
+without_db,כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.,verbal_nouns_professions,2,3,1,מורה,מורה,PARTIAL,False,2,6,0.3333333333333333,1
+without_db,כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.,domain_plants,2,3,3,אורן | אלוורה | תורמוס,אורן | אלוורה | תורמוס,EXACT,True,6,6,1.0,3
+without_db,כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.,domain_food_fruit,2,3,3,נקטרינה | פיטאיה | קלמנטינה,נקטרינה | פיטאיה | קלמנטינה,EXACT,True,6,6,1.0,3
+without_db,"כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",domain_animals,3,3,0,,,FAILURE,False,0,9,0.0,0
+without_db,"כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",verbal_nouns_professions,3,3,0,,,FAILURE,False,0,9,0.0,0
+without_db,"כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",domain_food_fruit,3,3,0,,,FAILURE,False,0,9,0.0,0
+with_db,כתוב 3 פירות. כל מילה מתחילה באות א.,domain_food_fruit,1,3,0,,,FAILURE,False,0,3,0.0,0
+with_db,כתוב 3 חיות. כל מילה מכילה את האות נ.,domain_animals,1,3,2,ארנב | נחש,ארנב | נחש,PARTIAL,False,2,3,0.6666666666666666,2
+with_db,כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.,verbal_nouns_professions,2,3,1,מורה,מורה,PARTIAL,False,2,6,0.3333333333333333,1
+with_db,כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.,domain_plants,2,3,3,אורן | אלוורה | תורמוס,אורן | אלוורה | תורמוס,EXACT,True,6,6,1.0,3
+with_db,כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.,domain_food_fruit,2,3,3,נקטרינה | פיטאיה | קלמנטינה,נקטרינה | פיטאיה | קלמנטינה,EXACT,True,6,6,1.0,3
+with_db,"כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",domain_animals,3,3,0,,,FAILURE,False,0,9,0.0,0
+with_db,"כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",verbal_nouns_professions,3,3,0,,,FAILURE,False,0,9,0.0,0
+with_db,"כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",domain_food_fruit,3,3,0,,,FAILURE,False,0,9,0.0,0
+new_targeted,כתוב 3 פירות. כל מילה מתחילה באות א.,domain_food_fruit,1,3,0,,,FAILURE,False,0,3,0.0,0
+new_targeted,כתוב 3 חיות. כל מילה מכילה את האות נ.,domain_animals,1,3,2,ארנב | נחש,ארנב | נחש,PARTIAL,False,2,3,0.6666666666666666,2
+new_targeted,כתוב 3 מקצועות. כל מילה מתחילה באות מ ואורכה בדיוק 4 אותיות.,verbal_nouns_professions,2,3,1,מורה,מורה,PARTIAL,False,2,6,0.3333333333333333,1
+new_targeted,כתוב 3 צמחים. כל מילה מכילה את האות ר ואינה מכילה את האות י.,domain_plants,2,3,3,אורן | אלוורה | תורמוס,אורן | אלוורה | תורמוס,EXACT,True,6,6,1.0,3
+new_targeted,כתוב 3 פירות. כל מילה מסתיימת באות ה ואורכה לפחות 5 אותיות.,domain_food_fruit,2,3,3,נקטרינה | פיטאיה | קלמנטינה,נקטרינה | פיטאיה | קלמנטינה,EXACT,True,6,6,1.0,3
+new_targeted,"כתוב 3 חיות. כל מילה מתחילה באות ז, אינה מכילה את האות י ואורכה לכל היותר 4 אותיות.",domain_animals,3,3,0,,,FAILURE,False,0,9,0.0,0
+new_targeted,"כתוב 3 מקצועות. כל מילה מכילה את האות ד, מסתיימת באות ר ואורכה לפחות 5 אותיות.",verbal_nouns_professions,3,3,0,,,FAILURE,False,0,9,0.0,0
+new_targeted,"כתוב 3 פירות. כל מילה מכילה את האות מ, אינה מכילה את האות נ ואורכה בדיוק 5 אותיות.",domain_food_fruit,3,3,0,,,FAILURE,False,0,9,0.0,0

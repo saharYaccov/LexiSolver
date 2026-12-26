@@ -2,6 +2,7 @@
 import argparse,json,time,urllib.parse,urllib.request,urllib.error,re
 from pathlib import Path
 from datetime import datetime,timezone
+from tqdm.auto import tqdm
 CATS={
 "domain_animals":["יונקים","עופות","דגים","חרקים","זוחלים","דו-חיים"],
 "domain_food":["מאכלים","מזון"],"domain_food_cakes":["עוגות"],
@@ -51,8 +52,8 @@ def collect(out,limit):
  rawpath=out/"wiki_raw.json"; statepath=out/"collect_state.json"
  raw=json.loads(rawpath.read_text()) if rawpath.exists() else {}
  state=json.loads(statepath.read_text()) if statepath.exists() else {}
- for cid,categories in CATS.items():
-  for category in categories:
+ tasks=[(cid,category) for cid,categories in CATS.items() for category in categories]
+ for cid,category in tqdm(tasks,desc="Collecting Hebrew Wikipedia categories",unit="category"):
    sk=cid+"|"+category
    if sk in state:continue
    rows=[];cont={}
@@ -82,7 +83,7 @@ def verify(out,raw):
  cache=json.loads(cachepath.read_text()) if cachepath.exists() else {}
  def get(ids):
   missing=sorted(set(ids)-cache.keys())
-  for i in range(0,len(missing),50):
+  for i in tqdm(range(0,len(missing),50),desc="Caching Wikidata entities",unit="batch",leave=False):
    batch=missing[i:i+50]
    d=query("https://www.wikidata.org/w/api.php",action="wbgetentities",ids="|".join(batch),props="claims")
    for q,e in d.get("entities",{}).items():
@@ -96,7 +97,7 @@ def verify(out,raw):
  paths={pair:{pair[0]:[pair[0]]} for pair in pairs}
  frontier={pair:[(pair[0],"start",[pair[0]])] for pair in pairs}
  solved={pair for pair in pairs if pair[0] in TARGETS[pair[1]]}
- for depth in range(22):
+ for depth in tqdm(range(22),desc="Following Wikidata type paths",unit="level"):
   nxt={}
   for pair,nodes in frontier.items():
    if pair in solved:continue
