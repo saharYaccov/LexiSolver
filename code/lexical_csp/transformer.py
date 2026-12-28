@@ -12,7 +12,7 @@ from torch.nn import functional as F
 OPS = ("length_eq", "length_ge", "length_le", "starts_with", "ends_with", "contains", "not_contains")
 from .paths import ROOT, REPORTS, sources, checksum
 
-TRANSFORMER_PATH = ROOT / "models" / "base" / "transformer_parser.pt"
+TRANSFORMER_PATH = ROOT / "MODLE file" / "transformer_parser.pt"
 PAD, UNK, BOS, EOS = range(4)
 
 
@@ -27,6 +27,14 @@ class CharacterCodec:
         # Normalize variable values and common Hebrew surface variants.
         # These mappings are linguistic preprocessing and are documented.
         text = re.sub(r"\d+", "7", text)
+        # Do not collapse a length comparison into the lexical "include" operator.
+        # In Hebrew, "תכלול מספר אותיות השווה ל..." means an exact length.
+        text = re.sub(
+            r"(?:תכלול|יכלול)\s+(?:את\s+)?(?:מספר|כמות)\s+(?:ה)?אותיות\s+(?:ה)?שווה\s+ל",
+            "אורך בדיוק", text)
+        text = re.sub(
+            r"מספר\s+(?:ה)?אותיות.*?(?:ה)?שווה\s+ל",
+            "אורך בדיוק", text)
         text = re.sub(r"(?<![א-ת])[א-ת](?![א-ת])", "ז", text)
         mappings = [
             (r"לא\s+(?:תכילנה|תכיל|יכילו|יכיל|תכלול|יכללו|תופיע|יופיע)|אינ(?:ה|ו|ם|ן)\s+(?:מכילה|מכיל|כוללת|כולל)", "אסור להכיל"),

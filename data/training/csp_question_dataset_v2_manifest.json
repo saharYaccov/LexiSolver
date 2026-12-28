@@ -1,0 +1,52 @@
+{
+  "seed": 20261228,
+  "question_counts": {
+    "train": 1000,
+    "validation": 100,
+    "test": 100
+  },
+  "category_counts": {
+    "train": {
+      "domain_food_fruit": 145,
+      "domain_plants": 131,
+      "domain_vegetables": 158,
+      "verbal_nouns_professions": 142,
+      "domain_colors": 131,
+      "domain_animals": 150,
+      "domain_countries": 143
+    },
+    "validation": {
+      "domain_vegetables": 20,
+      "domain_colors": 14,
+      "domain_countries": 15,
+      "verbal_nouns_professions": 16,
+      "domain_animals": 14,
+      "domain_food_fruit": 12,
+      "domain_plants": 9
+    },
+    "test": {
+      "domain_plants": 16,
+      "domain_colors": 18,
+      "domain_animals": 7,
+      "verbal_nouns_professions": 17,
+      "domain_countries": 14,
+      "domain_food_fruit": 11,
+      "domain_vegetables": 17
+    }
+  },
+  "question_file": "csp_question_dataset_v2.jsonl",
+  "clause_file": "csp_question_constraints_v2.csv",
+  "question_sha256": "3d02bf64613d6383fcbf030de5d5dddf435783e0ad2f004f2334f7a3acdac109",
+  "clause_sha256": "775675992901b61118cd77c9319bdfe8a4dbe432c5e208aa9d9e7a8941da0ae2",
+  "constraint_clause_counts": {
+    "starts_with": 248,
+    "length_le": 468,
+    "not_contains": 454,
+    "length_ge": 440,
+    "length_eq": 381,
+    "contains": 387,
+    "ends_with": 277
+  },
+  "question_level_split": true,
+  "important_limit": "Generated from the same accepted lexicon used by the solver; this tests compositional parsing/retrieval, not independent human semantic accuracy."
+}

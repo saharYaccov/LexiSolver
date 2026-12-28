@@ -1,0 +1,57 @@
+{
+  "status": "assistant-curated candidate seeds; semantic membership is not independently verified",
+  "candidates": {
+    "נמלה": {
+      "category": "domain_animals",
+      "reason": "common animal name; user regression Q2"
+    },
+    "מלצר": {
+      "category": "verbal_nouns_professions",
+      "reason": "common profession; user regression Q3"
+    },
+    "מנהל": {
+      "category": "verbal_nouns_professions",
+      "reason": "common profession; user regression Q3"
+    },
+    "זאב": {
+      "category": "domain_animals",
+      "reason": "common animal name; user regression Q6"
+    },
+    "זברה": {
+      "category": "domain_animals",
+      "reason": "common animal name; user regression Q6"
+    },
+    "זבוב": {
+      "category": "domain_animals",
+      "reason": "common animal name; user regression Q6"
+    },
+    "מדביר": {
+      "category": "verbal_nouns_professions",
+      "reason": "profession; user regression Q7"
+    },
+    "סנדלר": {
+      "category": "verbal_nouns_professions",
+      "reason": "profession; user regression Q7"
+    },
+    "דוקטור": {
+      "category": "verbal_nouns_professions",
+      "reason": "profession/title; user regression Q7"
+    },
+    "פומלה": {
+      "category": "domain_food_fruit",
+      "reason": "fruit; user regression Q8"
+    },
+    "תמרים": {
+      "category": "domain_food_fruit",
+      "reason": "plural fruit name; user regression Q8"
+    },
+    "מרולה": {
+      "category": "domain_food_fruit",
+      "reason": "marula fruit; user regression Q8"
+    },
+    "מישמש": {
+      "category": "domain_food_fruit",
+      "reason": "spelling variant candidate for apricot; user regression Q8"
+    }
+  }
+}

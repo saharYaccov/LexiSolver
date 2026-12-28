@@ -1,0 +1,1733 @@
+{
+  "אודיולוגיה": [
+    {
+      "category": "domain_medicine",
+      "wiki_title": "אודיולוגיה",
+      "page_id": 1157942,
+      "revision_id": 42353295,
+      "qid": "Q569965",
+      "url": "https://he.wikipedia.org/?curid=1157942",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q569965",
+        "P31",
+        "Q930752"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "אומנת": [
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_title": "אומנת",
+      "page_id": 966991,
+      "revision_id": 44204645,
+      "qid": "Q936969",
+      "url": "https://he.wikipedia.org/?curid=966991",
+      "type_path": [
+        "Q936969",
+        "P31",
+        "Q12737077"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "אימובילייזר": [
+    {
+      "category": "domain_tech",
+      "wiki_title": "אימובילייזר",
+      "page_id": 1396736,
+      "revision_id": 43670597,
+      "qid": "Q1571429",
+      "url": "https://he.wikipedia.org/?curid=1396736",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1571429",
+        "P279",
+        "Q95722120",
+        "P279",
+        "Q115156392",
+        "P279",
+        "Q11016"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "אלקטרוכימיה": [
+    {
+      "category": "domain_science",
+      "wiki_title": "אלקטרוכימיה",
+      "page_id": 130184,
+      "revision_id": 39971490,
+      "qid": "Q7877",
+      "url": "https://he.wikipedia.org/?curid=130184",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q7877",
+        "P31",
+        "Q11790203",
+        "P279",
+        "Q2465832"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "אמבריולוגיה": [
+    {
+      "category": "domain_science",
+      "wiki_title": "אמבריולוגיה",
+      "page_id": 411538,
+      "revision_id": 43607450,
+      "qid": "Q131683",
+      "url": "https://he.wikipedia.org/?curid=411538",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q131683",
+        "P31",
+        "Q28598684",
+        "P279",
+        "Q2465832"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "אנונה": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "אנונה",
+      "page_id": 295625,
+      "revision_id": 43451742,
+      "qid": "Q275737",
+      "url": "https://he.wikipedia.org/?curid=295625",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q275737",
+        "P171",
+        "Q220025",
+        "P171",
+        "Q14848818",
+        "P171",
+        "Q11659496",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "ארכיונאי": [
+    {
+      "category": "verbal_nouns_professions",
+      "page_id": 1277174,
+      "revision_id": 43642514,
+      "qid": "Q635734",
+      "url": "https://he.wikipedia.org/?curid=1277174",
+      "type_path": [
+        "Q635734",
+        "P31",
+        "Q28640"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "אשחר": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "אשחר",
+      "page_id": 554397,
+      "revision_id": 44323447,
+      "qid": "Q79190",
+      "url": "https://he.wikipedia.org/?curid=554397",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q79190",
+        "P171",
+        "Q156083",
+        "P171",
+        "Q2118512",
+        "P171",
+        "Q11659496",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "בהרט": [
+    {
+      "category": "domain_food_spices",
+      "page_id": 693766,
+      "revision_id": 43906624,
+      "qid": "Q538656",
+      "url": "https://he.wikipedia.org/?curid=693766",
+      "type_path": [
+        "Q538656",
+        "P279",
+        "Q1521067",
+        "P279",
+        "Q42527"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "ברייקדאנס": [
+    {
+      "category": "domain_mil_sport_arts",
+      "wiki_title": "ברייקדאנס",
+      "page_id": 29034,
+      "revision_id": 41219219,
+      "qid": "Q169737",
+      "url": "https://he.wikipedia.org/?curid=29034",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q169737",
+        "P279",
+        "Q738622",
+        "P279",
+        "Q349"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "גנאש": [
+    {
+      "category": "domain_food",
+      "wiki_title": "גנאש",
+      "page_id": 339211,
+      "revision_id": 43929508,
+      "qid": "Q1242466",
+      "url": "https://he.wikipedia.org/?curid=339211",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1242466",
+        "P279",
+        "Q195",
+        "P279",
+        "Q185583",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "גרניטה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "גרניטה",
+      "page_id": 211969,
+      "revision_id": 42965409,
+      "qid": "Q70612",
+      "url": "https://he.wikipedia.org/?curid=211969",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q70612",
+        "P31",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "דגניים": [
+    {
+      "category": "domain_plants",
+      "page_id": 59692,
+      "revision_id": 43753779,
+      "qid": "Q43238",
+      "url": "https://he.wikipedia.org/?curid=59692",
+      "type_path": [
+        "Q43238",
+        "P279",
+        "Q643352",
+        "P279",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "דורום": [
+    {
+      "page_id": 362860,
+      "revision_id": 43169621,
+      "qid": "Q618324",
+      "url": "https://he.wikipedia.org/?curid=362860",
+      "wiki_title": "דורום",
+      "category": "domain_plants",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q618324",
+        "P31",
+        "Q113976623",
+        "P279",
+        "Q235352",
+        "P279",
+        "Q11992872",
+        "P279",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "דלועיים": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "דלועיים",
+      "page_id": 585396,
+      "revision_id": 43775436,
+      "qid": "Q8314",
+      "url": "https://he.wikipedia.org/?curid=585396",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q8314",
+        "P171",
+        "Q21875",
+        "P171",
+        "Q649332",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "דמומית": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "דמומית",
+      "page_id": 1845052,
+      "revision_id": 43447589,
+      "qid": "Q147534",
+      "url": "https://he.wikipedia.org/?curid=1845052",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q147534",
+        "P171",
+        "Q6272069",
+        "P171",
+        "Q145869",
+        "P171",
+        "Q14848818",
+        "P171",
+        "Q11659496",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "וולקנולוגיה": [
+    {
+      "category": "domain_science",
+      "wiki_title": "וולקנולוגיה",
+      "page_id": 339606,
+      "revision_id": 43144100,
+      "qid": "Q102904",
+      "url": "https://he.wikipedia.org/?curid=339606",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q102904",
+        "P31",
+        "Q87058424",
+        "P279",
+        "Q2465832"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "ויסטריה": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "ויסטריה",
+      "page_id": 1596141,
+      "revision_id": 41276533,
+      "qid": "Q261903",
+      "url": "https://he.wikipedia.org/?curid=1596141",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q261903",
+        "P279",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "זלאביה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "זלאביה",
+      "page_id": 1127572,
+      "revision_id": 44406758,
+      "qid": "Q59139",
+      "url": "https://he.wikipedia.org/?curid=1127572",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q59139",
+        "P279",
+        "Q477248",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "חינקלי": [
+    {
+      "category": "domain_food",
+      "wiki_title": "חינקלי",
+      "page_id": 259107,
+      "revision_id": 39038357,
+      "qid": "Q971820",
+      "url": "https://he.wikipedia.org/?curid=259107",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q971820",
+        "P279",
+        "Q1854639",
+        "P279",
+        "Q16266745",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "טופו": [
+    {
+      "category": "domain_food",
+      "page_id": 261903,
+      "revision_id": 43798588,
+      "qid": "Q177378",
+      "url": "https://he.wikipedia.org/?curid=261903",
+      "type_path": [
+        "Q177378",
+        "P31",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "טופי": [
+    {
+      "category": "domain_food",
+      "wiki_title": "טופי",
+      "page_id": 338321,
+      "revision_id": 44409323,
+      "qid": "Q927904",
+      "url": "https://he.wikipedia.org/?curid=338321",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q927904",
+        "P279",
+        "Q185583",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "טורשי": [
+    {
+      "category": "domain_food",
+      "wiki_title": "טורשי",
+      "page_id": 850152,
+      "revision_id": 43308003,
+      "qid": "Q12012266",
+      "url": "https://he.wikipedia.org/?curid=850152",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q12012266",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "טמפורה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "טמפורה",
+      "page_id": 598507,
+      "revision_id": 44363140,
+      "qid": "Q328709",
+      "url": "https://he.wikipedia.org/?curid=598507",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q328709",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "טניס": [
+    {
+      "category": "domain_mil_sport_arts",
+      "wiki_title": "טניס",
+      "page_id": 6559,
+      "revision_id": 43764527,
+      "qid": "Q847",
+      "url": "https://he.wikipedia.org/?curid=6559",
+      "type_path": [
+        "Q847",
+        "P279",
+        "Q2426135",
+        "P279",
+        "Q349"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "טראפל": [
+    {
+      "category": "domain_food",
+      "wiki_title": "טראפל",
+      "page_id": 57425,
+      "revision_id": 38161569,
+      "qid": "Q1063560",
+      "url": "https://he.wikipedia.org/?curid=57425",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1063560",
+        "P279",
+        "Q5159627",
+        "P279",
+        "Q2382369",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "כימאי": [
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_title": "כימאי",
+      "page_id": 707,
+      "revision_id": 40994301,
+      "qid": "Q593644",
+      "url": "https://he.wikipedia.org/?curid=707",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q593644",
+        "P31",
+        "Q28640"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "לואיזה": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "לואיזה",
+      "page_id": 534302,
+      "revision_id": 32076003,
+      "qid": "Q1946965",
+      "url": "https://he.wikipedia.org/?curid=534302",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1946965",
+        "P171",
+        "Q14917126",
+        "P171",
+        "Q156960",
+        "P171",
+        "Q2031798",
+        "P171",
+        "Q649332",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "לינגוויני": [
+    {
+      "category": "domain_food",
+      "wiki_title": "לינגוויני",
+      "page_id": 947599,
+      "revision_id": 35907793,
+      "qid": "Q20035",
+      "url": "https://he.wikipedia.org/?curid=947599",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q20035",
+        "P279",
+        "Q178",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מגנוליה": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "מגנוליה",
+      "page_id": 994633,
+      "revision_id": 41293541,
+      "qid": "Q157017",
+      "url": "https://he.wikipedia.org/?curid=994633",
+      "type_path": [
+        "Q157017",
+        "P279",
+        "Q10884",
+        "P279",
+        "Q757163",
+        "P279",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מוס": [
+    {
+      "category": "domain_food",
+      "wiki_title": "מוס",
+      "page_id": 332971,
+      "revision_id": 43917295,
+      "qid": "Q624004",
+      "url": "https://he.wikipedia.org/?curid=332971",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q624004",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מחטניים": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "מחטניים",
+      "page_id": 20136,
+      "revision_id": 43951032,
+      "qid": "Q1329304",
+      "url": "https://he.wikipedia.org/?curid=20136",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1329304",
+        "P171",
+        "Q132825",
+        "P171",
+        "Q98522415",
+        "P171",
+        "Q98520229",
+        "P171",
+        "Q27133",
+        "P171",
+        "Q192154",
+        "P171",
+        "Q133527",
+        "P171",
+        "Q11973077",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מיונז": [
+    {
+      "category": "domain_food",
+      "wiki_title": "מיונז",
+      "page_id": 294240,
+      "revision_id": 44327171,
+      "qid": "Q167893",
+      "url": "https://he.wikipedia.org/?curid=294240",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q167893",
+        "P31",
+        "Q2596997",
+        "P279",
+        "Q189567",
+        "P279",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מיקרוביולוגיה": [
+    {
+      "category": "domain_science",
+      "wiki_title": "מיקרוביולוגיה",
+      "page_id": 18494,
+      "revision_id": 44173431,
+      "qid": "Q7193",
+      "url": "https://he.wikipedia.org/?curid=18494",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q7193",
+        "P31",
+        "Q28598684",
+        "P279",
+        "Q2465832"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מכונאי": [
+    {
+      "category": "verbal_nouns_professions",
+      "page_id": 1710771,
+      "revision_id": 44281888,
+      "qid": "Q327029",
+      "url": "https://he.wikipedia.org/?curid=1710771",
+      "type_path": [
+        "Q327029",
+        "P31",
+        "Q28640"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מכטרוניקה": [
+    {
+      "category": "domain_tech",
+      "wiki_title": "מכטרוניקה",
+      "page_id": 76448,
+      "revision_id": 44209735,
+      "qid": "Q180165",
+      "url": "https://he.wikipedia.org/?curid=76448",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q180165",
+        "P279",
+        "Q11016"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מנאקיש": [
+    {
+      "category": "domain_food",
+      "wiki_title": "מנאקיש",
+      "page_id": 2043626,
+      "revision_id": 44282029,
+      "qid": "Q2636022",
+      "url": "https://he.wikipedia.org/?curid=2043626",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q2636022",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מנגו": [
+    {
+      "category": "domain_food_fruit",
+      "wiki_title": "מנגו",
+      "page_id": 398128,
+      "revision_id": 44233163,
+      "qid": "Q169",
+      "url": "https://he.wikipedia.org/?curid=398128",
+      "type_path": [
+        "Q169",
+        "P279",
+        "Q3314483"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מסבחה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "מסבחה",
+      "page_id": 272975,
+      "revision_id": 44394411,
+      "qid": "Q6930115",
+      "url": "https://he.wikipedia.org/?curid=272975",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q6930115",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מסקרפונה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "מסקרפונה",
+      "page_id": 364109,
+      "revision_id": 40979618,
+      "qid": "Q209889",
+      "url": "https://he.wikipedia.org/?curid=364109",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q209889",
+        "P279",
+        "Q185217",
+        "P279",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "מרלוזה": [
+    {
+      "category": "domain_animals",
+      "wiki_title": "מרלוזה",
+      "page_id": 2035000,
+      "revision_id": 38105092,
+      "qid": "Q1289807",
+      "url": "https://he.wikipedia.org/?curid=2035000",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1289807",
+        "P279",
+        "Q152",
+        "P279",
+        "Q1756633",
+        "P279",
+        "Q729"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "משורר": [
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_title": "משורר",
+      "page_id": 966,
+      "revision_id": 43220261,
+      "qid": "Q49757",
+      "url": "https://he.wikipedia.org/?curid=966",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q49757",
+        "P31",
+        "Q12737077"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "נאן": [
+    {
+      "category": "domain_food",
+      "wiki_title": "נאן",
+      "page_id": 333807,
+      "revision_id": 43418541,
+      "qid": "Q689950",
+      "url": "https://he.wikipedia.org/?curid=333807",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q689950",
+        "P279",
+        "Q666242",
+        "P279",
+        "Q2444108",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "נורי": [
+    {
+      "category": "domain_food",
+      "wiki_title": "נורי",
+      "page_id": 390538,
+      "revision_id": 43380385,
+      "qid": "Q201565",
+      "url": "https://he.wikipedia.org/?curid=390538",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q201565",
+        "P279",
+        "Q796185",
+        "P279",
+        "Q192935",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "סולניים": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "סולניים",
+      "page_id": 184015,
+      "revision_id": 44363123,
+      "qid": "Q134172",
+      "url": "https://he.wikipedia.org/?curid=184015",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q134172",
+        "P171",
+        "Q2031798",
+        "P171",
+        "Q649332",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "סטרטוס": [
+    {
+      "category": "domain_nature",
+      "wiki_title": "סטרטוס",
+      "page_id": 1495722,
+      "revision_id": 40269760,
+      "qid": "Q40526",
+      "url": "https://he.wikipedia.org/?curid=1495722",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q40526",
+        "P279",
+        "Q2784655",
+        "P279",
+        "Q8074",
+        "P279",
+        "Q16332653",
+        "P279",
+        "Q1322005"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "סקי": [
+    {
+      "category": "domain_mil_sport_arts",
+      "wiki_title": "סקי",
+      "page_id": 131948,
+      "revision_id": 43082599,
+      "qid": "Q130949",
+      "url": "https://he.wikipedia.org/?curid=131948",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q130949",
+        "P279",
+        "Q484937",
+        "P279",
+        "Q349"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "עכבישנים": [
+    {
+      "category": "domain_animals",
+      "wiki_title": "עכבישנים",
+      "page_id": 2661,
+      "revision_id": 42559704,
+      "qid": "Q1358",
+      "url": "https://he.wikipedia.org/?curid=2661",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1358",
+        "P171",
+        "Q1359",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "עמילן": [
+    {
+      "category": "domain_food",
+      "page_id": 13295,
+      "revision_id": 43799218,
+      "qid": "Q41534",
+      "url": "https://he.wikipedia.org/?curid=13295",
+      "type_path": [
+        "Q41534",
+        "P31",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "ערמון": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "ערמון",
+      "page_id": 195227,
+      "revision_id": 44263786,
+      "qid": "Q22699",
+      "url": "https://he.wikipedia.org/?curid=195227",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q22699",
+        "P279",
+        "Q11992872",
+        "P279",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פאייה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "פאייה",
+      "page_id": 23883,
+      "revision_id": 41907234,
+      "qid": "Q212121",
+      "url": "https://he.wikipedia.org/?curid=23883",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q212121",
+        "P31",
+        "Q1391582",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פוזילי": [
+    {
+      "category": "domain_food",
+      "wiki_title": "פוזילי",
+      "page_id": 2078462,
+      "revision_id": 43082269,
+      "qid": "Q19966",
+      "url": "https://he.wikipedia.org/?curid=2078462",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q19966",
+        "P279",
+        "Q178",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פולנטה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "פולנטה",
+      "page_id": 1751331,
+      "revision_id": 44407661,
+      "qid": "Q131607",
+      "url": "https://he.wikipedia.org/?curid=1751331",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q131607",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פטה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "פטה",
+      "page_id": 367310,
+      "revision_id": 43790785,
+      "qid": "Q182760",
+      "url": "https://he.wikipedia.org/?curid=367310",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q182760",
+        "P279",
+        "Q185217",
+        "P279",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פיטאיה": [
+    {
+      "category": "domain_food_fruit",
+      "wiki_title": "פיטאיה",
+      "page_id": 233870,
+      "revision_id": 44264148,
+      "qid": "Q232755",
+      "url": "https://he.wikipedia.org/?curid=233870",
+      "type_path": [
+        "Q232755",
+        "P279",
+        "Q3314483"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פילודנדרון": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "פילודנדרון",
+      "page_id": 724422,
+      "revision_id": 36627824,
+      "qid": "Q131880",
+      "url": "https://he.wikipedia.org/?curid=724422",
+      "type_path": [
+        "Q131880",
+        "P171",
+        "Q133666",
+        "P171",
+        "Q48227",
+        "P171",
+        "Q14861284",
+        "P171",
+        "Q14847257",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פסטו": [
+    {
+      "category": "domain_food",
+      "wiki_title": "פסטו",
+      "page_id": 341291,
+      "revision_id": 42949130,
+      "qid": "Q9896",
+      "url": "https://he.wikipedia.org/?curid=341291",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q9896",
+        "P279",
+        "Q134999560",
+        "P279",
+        "Q5726634",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פרזיה": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "פרזיה",
+      "page_id": 171283,
+      "revision_id": 39594677,
+      "qid": "Q157392",
+      "url": "https://he.wikipedia.org/?curid=171283",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q157392",
+        "P171",
+        "Q155941",
+        "P171",
+        "Q14858646",
+        "P171",
+        "Q14847257",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פרמזן": [
+    {
+      "category": "domain_food",
+      "wiki_title": "פרמזן",
+      "page_id": 362382,
+      "revision_id": 43597627,
+      "qid": "Q155922",
+      "url": "https://he.wikipedia.org/?curid=362382",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q155922",
+        "P279",
+        "Q185217",
+        "P279",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "פרסתנים": [
+    {
+      "category": "domain_animals",
+      "wiki_title": "פרסתנים",
+      "page_id": 22810,
+      "revision_id": 40789715,
+      "qid": "Q1231177",
+      "url": "https://he.wikipedia.org/?curid=22810",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q1231177",
+        "P279",
+        "Q19159",
+        "P279",
+        "Q777371",
+        "P279",
+        "Q729"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קאפקייק": [
+    {
+      "category": "domain_food_cakes",
+      "wiki_title": "קאפקייק",
+      "page_id": 1236404,
+      "revision_id": 43500947,
+      "qid": "Q816851",
+      "url": "https://he.wikipedia.org/?curid=1236404",
+      "type_path": [
+        "Q816851",
+        "P279",
+        "Q13276"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קדאיף": [
+    {
+      "category": "domain_food",
+      "page_id": 302263,
+      "revision_id": 43594777,
+      "qid": "Q14552200",
+      "url": "https://he.wikipedia.org/?curid=302263",
+      "type_path": [
+        "Q14552200",
+        "P31",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קומולונימבוס": [
+    {
+      "category": "domain_nature",
+      "wiki_title": "קומולונימבוס",
+      "page_id": 779,
+      "revision_id": 43670854,
+      "qid": "Q182311",
+      "url": "https://he.wikipedia.org/?curid=779",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q182311",
+        "P279",
+        "Q2278627",
+        "P279",
+        "Q8074",
+        "P279",
+        "Q16332653",
+        "P279",
+        "Q1322005"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קומקוואט": [
+    {
+      "category": "domain_food_fruit",
+      "wiki_title": "קומקוואט",
+      "page_id": 944670,
+      "revision_id": 40939155,
+      "qid": "Q5122903",
+      "url": "https://he.wikipedia.org/?curid=944670",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q5122903",
+        "P279",
+        "Q81513",
+        "P279",
+        "Q3314483"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קוסקוס": [
+    {
+      "category": "domain_food",
+      "wiki_title": "קוסקוס",
+      "page_id": 124428,
+      "revision_id": 44291873,
+      "qid": "Q76605",
+      "url": "https://he.wikipedia.org/?curid=124428",
+      "type_path": [
+        "Q76605",
+        "P279",
+        "Q16266745",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קינואה": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "קינואה",
+      "page_id": 276645,
+      "revision_id": 44302977,
+      "qid": "Q139925",
+      "url": "https://he.wikipedia.org/?curid=276645",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q139925",
+        "P279",
+        "Q11992872",
+        "P279",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קנלוני": [
+    {
+      "category": "domain_food",
+      "wiki_title": "קנלוני",
+      "page_id": 1917652,
+      "revision_id": 43992834,
+      "qid": "Q20010",
+      "url": "https://he.wikipedia.org/?curid=1917652",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q20010",
+        "P279",
+        "Q178",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קסדייה": [
+    {
+      "category": "domain_food",
+      "wiki_title": "קסדייה",
+      "page_id": 1894991,
+      "revision_id": 44361837,
+      "qid": "Q865325",
+      "url": "https://he.wikipedia.org/?curid=1894991",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q865325",
+        "P31",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קריקט": [
+    {
+      "category": "domain_mil_sport_arts",
+      "wiki_title": "קריקט",
+      "page_id": 75100,
+      "revision_id": 40432123,
+      "qid": "Q5375",
+      "url": "https://he.wikipedia.org/?curid=75100",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q5375",
+        "P279",
+        "Q216048",
+        "P279",
+        "Q349"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קרמבל": [
+    {
+      "category": "domain_food",
+      "wiki_title": "קרמבל",
+      "page_id": 852753,
+      "revision_id": 42069397,
+      "qid": "Q2006073",
+      "url": "https://he.wikipedia.org/?curid=852753",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q2006073",
+        "P279",
+        "Q182940",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "קרפדות": [
+    {
+      "category": "domain_animals",
+      "wiki_title": "קרפדות",
+      "page_id": 212878,
+      "revision_id": 44075081,
+      "qid": "Q6453151",
+      "url": "https://he.wikipedia.org/?curid=212878",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q6453151",
+        "P279",
+        "Q10908",
+        "P279",
+        "Q19159",
+        "P279",
+        "Q777371",
+        "P279",
+        "Q729"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "רדיותרפיה": [
+    {
+      "category": "domain_medicine",
+      "wiki_title": "רדיותרפיה",
+      "page_id": 106342,
+      "revision_id": 44239882,
+      "qid": "Q180507",
+      "url": "https://he.wikipedia.org/?curid=106342",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q180507",
+        "P31",
+        "Q930752"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "רוקפור": [
+    {
+      "category": "domain_food",
+      "wiki_title": "רוקפור",
+      "page_id": 180247,
+      "revision_id": 37585375,
+      "qid": "Q189221",
+      "url": "https://he.wikipedia.org/?curid=180247",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q189221",
+        "P31",
+        "Q10943",
+        "P279",
+        "Q185217",
+        "P279",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "ריזוטו": [
+    {
+      "category": "domain_food",
+      "wiki_title": "ריזוטו",
+      "page_id": 23876,
+      "revision_id": 44428796,
+      "qid": "Q208105",
+      "url": "https://he.wikipedia.org/?curid=23876",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q208105",
+        "P31",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "רמבוטן": [
+    {
+      "page_id": 389663,
+      "revision_id": 40197148,
+      "qid": "Q476864",
+      "url": "https://he.wikipedia.org/?curid=389663",
+      "wiki_title": "רמבוטן",
+      "category": "domain_plants",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q476864",
+        "P279",
+        "Q3314483",
+        "P279",
+        "Q235352",
+        "P279",
+        "Q11992872",
+        "P279",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "שחמטאי": [
+    {
+      "category": "verbal_nouns_professions",
+      "page_id": 461205,
+      "revision_id": 41929875,
+      "qid": "Q10873124",
+      "url": "https://he.wikipedia.org/?curid=461205",
+      "type_path": [
+        "Q10873124",
+        "P31",
+        "Q28640"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ],
+  "שפתניים": [
+    {
+      "category": "domain_plants",
+      "wiki_title": "שפתניים",
+      "page_id": 13570,
+      "revision_id": 43103263,
+      "qid": "Q53476",
+      "url": "https://he.wikipedia.org/?curid=13570",
+      "relation": "exact_title_and_project_category_candidate",
+      "type_path": [
+        "Q53476",
+        "P171",
+        "Q21742",
+        "P171",
+        "Q4903540",
+        "P171",
+        "Q4006723",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "verification": "type_path",
+      "accepted_for_use": true,
+      "source": "project_database_plus_wikidata"
+    }
+  ]
+}

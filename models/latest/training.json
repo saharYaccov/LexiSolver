@@ -1,0 +1,216 @@
+{
+  "model_name": "12l_10h",
+  "architecture": {
+    "width": 160,
+    "heads": 10,
+    "layers": 12,
+    "ff": 320,
+    "dropout": 0.055146123573950614,
+    "max_len": 64
+  },
+  "parameters": 2496531,
+  "seed": 42,
+  "threads": 4,
+  "device": "cpu",
+  "best_epoch": 3,
+  "best_trial": 1,
+  "best_params": {
+    "lr": 0.0003027182927734624,
+    "weight_decay": 0.0006796578090758161,
+    "dropout": 0.055146123573950614,
+    "batch_size": 32,
+    "balance": "none"
+  },
+  "selection_metric": "validation macro F1 with validation cross-entropy as a 0.001 tie-break",
+  "classes": [
+    "length_eq",
+    "length_ge",
+    "length_le",
+    "starts_with",
+    "ends_with",
+    "contains",
+    "not_contains"
+  ],
+  "best_validation_loss": 0.0025962612126022577,
+  "best_objective_score": 0.9999974037387874,
+  "target_score": null,
+  "patience": 3,
+  "timeout_seconds": null,
+  "best_validation_macro_f1": 1.0,
+  "train_class_counts": {
+    "length_eq": 408,
+    "length_ge": 408,
+    "length_le": 410,
+    "starts_with": 421,
+    "ends_with": 417,
+    "contains": 424,
+    "not_contains": 422
+  },
+  "metrics": {
+    "validation": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "loss": 0.0025962612126022577,
+      "confusion_matrix": [
+        [
+          31,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          34,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          36,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          37
+        ]
+      ]
+    },
+    "test": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "loss": 0.0028970048297196627,
+      "confusion_matrix": [
+        [
+          28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          37,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          42,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          21,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          35
+        ]
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "val_macro_f1": 0.7918871641159058,
+      "val_loss": 0.24317610263824463,
+      "objective_score": 0.7916439880132675
+    },
+    {
+      "epoch": 2,
+      "val_macro_f1": 1.0,
+      "val_loss": 0.005064795725047588,
+      "objective_score": 0.999994935204275
+    },
+    {
+      "epoch": 3,
+      "val_macro_f1": 1.0,
+      "val_loss": 0.0025962612126022577,
+      "objective_score": 0.9999974037387874
+    }
+  ],
+  "original_sha256": "775675992901b61118cd77c9319bdfe8a4dbe432c5e208aa9d9e7a8941da0ae2",
+  "question_dataset_sha256": "3d02bf64613d6383fcbf030de5d5dddf435783e0ad2f004f2334f7a3acdac109",
+  "augmentation_sha256": "3eb0cab0405e0550c0eb3deba42c2a8295a0665e82f37f18c9b9962d946d0f49",
+  "elapsed_seconds": 209.16896933398675,
+  "training": "supervised from scratch; no next-character pretraining"
+}

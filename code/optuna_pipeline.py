@@ -75,8 +75,15 @@ def get_hf_words(data_dir):
     return dest
 
 def read_original(data_dir):
-    with (Path(data_dir) / "clauses.csv").open(encoding="utf-8-sig", newline="") as f:
-        rows = list(csv.DictReader(f))
+    data_dir = Path(data_dir)
+    question_clauses = data_dir / "csp_question_constraints_v2.csv"
+    source = question_clauses if question_clauses.is_file() else data_dir / "clauses.csv"
+    with source.open(encoding="utf-8-sig", newline="") as f:
+        raw = list(csv.DictReader(f))
+    if source == question_clauses:
+        rows = [{**r, "text": r.get("model_text") or r["text"]} for r in raw]
+    else:
+        rows = raw
     return {s: [(r["text"], OPS.index(r["operator"])) for r in rows
                 if r["split"] == s and r["operator"] in OPS]
             for s in ("train", "validation", "test")}
@@ -119,6 +126,8 @@ def prepare(data_dir, per_class=400, seed=42):
             rng.shuffle(variants)
             for template in variants:
                 text = template.format(w=w, n=n, c=c)
+                if (data_dir / "csp_question_constraints_v2.csv").is_file():
+                    text = f"<c_start> {text} <c_stop>"
                 key = norm(text)
                 if key in seen: continue
                 seen.add(key)
@@ -159,15 +168,19 @@ def metrics(logits, labels):
             "loss": float(F.cross_entropy(logits, labels)), "confusion_matrix": matrix.tolist()}
 
 ARCH = {
+    "8l_6h": dict(width=96, heads=6, layers=8, ff=192),
     "12l_10h": dict(width=160, heads=10, layers=12, ff=320),
     "18l_16h": dict(width=256, heads=16, layers=18, ff=512),
 }
 
 def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
-               seed=42, threads=6, device="cpu", timeout=None, target_score=1.0, patience=3):
+               seed=42, threads=6, device="cpu", timeout=None, target_score=None, patience=3,
+               sampler_name="tpe"):
     if trials < 1 or epochs < 1: raise ValueError("trials and epochs must be positive")
-    if not 0 < target_score <= 1 or patience < 1:
-        raise ValueError("target_score must be in (0, 1] and patience must be positive")
+    if (target_score is not None and not 0 < target_score <= 1) or patience < 1:
+        raise ValueError("target_score must be None or in (0, 1], and patience must be positive")
+    if sampler_name not in {"tpe", "random"}:
+        raise ValueError("sampler_name must be 'tpe' or 'random'")
     data_dir, out_dir = Path(data_dir), Path(out_dir)
     if out_dir.exists(): raise FileExistsError(f"Choose a new output directory: {out_dir}")
     out_dir.mkdir(parents=True)
@@ -183,7 +196,7 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
     counts = torch.bincount(y, minlength=len(OPS)).float()
     if (counts == 0).any(): raise ValueError("Every class needs training examples")
     inv = counts.sum() / (len(OPS) * counts)
-    best = {"score": -1.0}
+    best = {"score": -1.0, "objective": float("-inf"), "validation_loss": float("inf")}
     started = time.monotonic()
 
     def evaluate(net, split, batch_size):
@@ -212,7 +225,7 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
         loader = DataLoader(tensors["train"], batch_size=batch, sampler=sampler,
                             shuffle=sampler is None, generator=gen)
         weight = inv.to(device) if balance == "weighted_loss" else None
-        top, state, hist, stale, best_epoch = -1.0, None, [], 0, 0
+        top, state, hist, stale, best_epoch = float("-inf"), None, [], 0, 0
         for epoch in range(1, epochs+1):
             net.train()
             for x, target in tqdm(loader, desc=f"trial {trial.number} epoch {epoch}/{epochs}", leave=False):
@@ -223,12 +236,17 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
                 opt.step()
             val = evaluate(net, "validation", batch)
             score = val["macro_f1"]
-            hist.append({"epoch": epoch, "val_macro_f1": score, "val_loss": val["loss"]})
-            if score > top:
-                top, best_epoch, stale = score, epoch, 0
+            objective_score = score - 0.001 * val["loss"]
+            hist.append({"epoch": epoch, "val_macro_f1": score, "val_loss": val["loss"],
+                         "objective_score": objective_score})
+            if objective_score > top:
+                top, best_epoch, stale = objective_score, epoch, 0
                 state = {k: v.detach().cpu().clone() for k, v in net.state_dict().items()}
-                if top > best["score"]:
-                    best.update(score=top, state=state, config=config, history=list(hist),
+                better_global = (score > best["score"] or
+                                 (score == best["score"] and val["loss"] < best["validation_loss"]))
+                if better_global:
+                    best.update(score=score, objective=objective_score, validation_loss=val["loss"],
+                                state=state, config=config, history=list(hist),
                                 epoch=best_epoch, trial=trial.number, params=dict(trial.params))
                     # Save immediately so an interrupted search retains its best weights.
                     checkpoint = {"state_dict": state, "config": config, "chars": chars,
@@ -244,18 +262,20 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
                     tmp_meta.replace(out_dir / "best_so_far.json")
             else:
                 stale += 1
-            trial.report(score, epoch)
-            if top >= target_score:
+            trial.report(top, epoch)
+            if target_score is not None and score >= target_score:
                 break
             if trial.should_prune(): raise optuna.TrialPruned()
             if stale >= patience: break
         trial.set_user_attr("best_epoch", best_epoch)
-        if top >= target_score:
+        if target_score is not None and best["score"] >= target_score:
             trial.study.stop()
         return top
 
+    sampler = (optuna.samplers.TPESampler(seed=seed) if sampler_name == "tpe"
+               else optuna.samplers.RandomSampler(seed=seed))
     study = optuna.create_study(direction="maximize",
-        sampler=optuna.samplers.TPESampler(seed=seed),
+        sampler=sampler,
         pruner=optuna.pruners.MedianPruner(n_startup_trials=2, n_warmup_steps=2),
         storage="sqlite:///" + str((out_dir / "study.sqlite3").resolve()))
     study.optimize(objective, n_trials=trials, timeout=timeout, show_progress_bar=True)
@@ -269,12 +289,14 @@ def tune_model(data_dir, out_dir, model_name="12l_10h", trials=4, epochs=8,
         "parameters": sum(p.numel() for p in net.parameters()), "seed": seed,
         "threads": threads, "device": device, "best_epoch": best["epoch"],
         "best_trial": best["trial"], "best_params": best["params"],
-        "selection_metric": "validation macro F1", "classes": list(OPS),
+        "selection_metric": "validation macro F1 with validation cross-entropy as a 0.001 tie-break", "classes": list(OPS),
+        "best_validation_loss": best["validation_loss"], "best_objective_score": best["objective"],
         "target_score": target_score, "patience": patience, "timeout_seconds": timeout,
         "best_validation_macro_f1": best["score"],
         "train_class_counts": {op: int(counts[i]) for i, op in enumerate(OPS)},
         "metrics": final_metrics, "history": best["history"],
-        "original_sha256": digest(data_dir / "clauses.csv"),
+        "original_sha256": digest(data_dir / ("csp_question_constraints_v2.csv" if (data_dir / "csp_question_constraints_v2.csv").is_file() else "clauses.csv")),
+        "question_dataset_sha256": digest(data_dir / "csp_question_dataset_v2.jsonl") if (data_dir / "csp_question_dataset_v2.jsonl").is_file() else None,
         "augmentation_sha256": digest(data_dir / "hf_generated_train.csv"),
         "elapsed_seconds": time.monotonic() - started,
         "training": "supervised from scratch; no next-character pretraining"}
@@ -294,9 +316,10 @@ if __name__ == "__main__":
     parser.add_argument("--threads", type=int, default=6)
     parser.add_argument("--device", choices=("cpu", "mps"), default="cpu")
     parser.add_argument("--timeout", type=int, default=None)
+    parser.add_argument("--sampler", choices=("tpe", "random"), default="tpe")
     args = parser.parse_args()
     report = tune_model(args.data_dir, args.out_dir, model_name=args.model, trials=args.trials,
                         epochs=args.epochs, seed=args.seed, threads=args.threads, device=args.device,
-                        timeout=args.timeout)
+                        timeout=args.timeout, sampler_name=args.sampler)
     print(json.dumps({k: report[k] for k in ("best_params", "best_validation_macro_f1", "metrics")},
                      ensure_ascii=False, indent=2))

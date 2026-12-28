@@ -1,53 +1,113 @@
 # LexiSolver
 
-LexiSolver is a Hebrew lexical constraint-solving project. Given a category, requested count, and spelling rules, the system searches a local word index and checks each candidate against the formal constraints. A character-level Transformer classifies constraint operators; the explicit search and validation pipeline determines candidate words.
+> **A Hebrew constraint-solving research project** built around a character-level operator classifier and a transparent lexical retrieval solver.
 
-## Current models and results
+## 🧭 Contents
 
-| Checkpoint | Operator test accuracy | Macro F1 | Test loss | Eight-question end-to-end exact accuracy |
-|---|---:|---:|---:|---:|
-| [without_db](models/without_db/README.md) | 85.71% | 0.8571 | 1.0416 | 25% |
-| [with_db](models/with_db/README.md) | 85.71% | 0.8571 | 0.4724 | 25% |
-| [targeted](models/targeted/README.md) | 85.71% | 0.8571 | 0.7660 | 25% |
+- [Project at a glance](#project-at-a-glance)
+- [Research result](#research-result)
+- [Selected model and architecture](#selected-model-and-architecture)
+- [Dataset and data preparation](#dataset-and-data-preparation)
+- [Repository map](#repository-map)
+- [Reproduce the benchmark](#reproduce-the-benchmark)
+- [Academic project requirements](#academic-project-requirements)
+- [Sources, evidence, and licensing](#sources-evidence-and-licensing)
+- [AI use](#ai-use)
 
-The operator test has 112 clauses. End-to-end results use eight diagnostic questions: CSS 31.37%, partial rate 25%, and failure rate 50% for each checkpoint. These measures assess different stages of the system. The separate explicit rule-based solver returned formally valid complete answers for 8/8 questions; a complete Wikidata type-path category evidence check was available for 3/8. Formal spelling validity and category correctness are reported separately.
+## Project at a glance
 
-A separate manual benchmark evaluates four external model labels on five prompts each. The user marked 17/20 responses correct (85%): Gemini 2/5, Qwen 5/5, DeepSeek 5/5, and Meta AI 5/5. Provider versions and generation settings were not recorded. The labels are the user's judgments, not an independently annotated gold set. The records are in [`data/annotations/large_model_manual_review.csv`](data/annotations/large_model_manual_review.csv).
+LexiSolver studies Hebrew constraint-satisfaction prompts such as “return three fruits, each exactly five letters long and containing ר.” The task combines semantic category membership with exact character-level rules and a requested answer count.
 
-## Run the project
+The package includes the latest selected checkpoint, its runtime and training inputs, the fixed 20-question benchmark, outputs from the dedicated system and nine external model runs, reproducible scoring tables, a green/red heatmap, evidence photos for six uncommon lexical items, and Hebrew and English academic reports.
 
-From the repository root, install the dependencies and start the local demonstration:
+**Project information**
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python code/demo.py
-```
+| Item | Information |
+|---|---|
+| Course | NLP Final Project (official course number not present in the supplied guideline) |
+| Lecturer | Dr. Rotem Dror — confirm full official course listing before submission |
+| Students | Sahar and Lior — full legal names to confirm |
+| Institution | [TO BE CONFIRMED] |
+| Academic year | 2026–2027 |
 
-The active training/ comparison notebook is [`code/train_and_compare.ipynb`](code/train_and_compare.ipynb). The diagnostic notebook is [`check/check_models.ipynb`](check/check_models.ipynb). Saved checkpoints can be used without retraining. To reproduce training, see [`code/README.md`](code/README.md).
+## Research result
 
-## Data and sources
+The primary benchmark score is **formal exact-solution accuracy**: a question earns 1 only when the response contains exactly the requested number of unique words and every returned word satisfies the written length and letter constraints. All other responses earn 0. The benchmark has 20 questions, so each item changes the score by five percentage points.
 
-The repository includes the project lexicon and clause dataset, a snapshot of [`roni5604/hebrew-words`](https://huggingface.co/datasets/roni5604/hebrew-words), Hebrew Wikipedia/Wikidata evidence, and the Hebrew component from [Open Multilingual Wordnet](https://github.com/omwn/omw-data). The local manifests and caveats are documented in [`docs/data_sources.md`](docs/data_sources.md). Literature context is summarized in [`docs/literature_review.md`](docs/literature_review.md).
+| System | Complete formal solutions | Score | Transcript coverage |
+|---|---:|---:|---:|
+| Claude Sonnet 5.6 | 18/20 | 90% | 20/20 |
+| Meta AI Muse Spark 1.3 — run 1 | 17/20 | 85% | 20/20 |
+| Meta AI Muse Spark 1.3 — run 2 | 16/20 | 80% | 20/20 |
+| GLM 5.3 Flash (Vibe) | 16/20 | 80% | 20/20 |
+| DeepSeek (DeepThink) | 15/20 | 75% | 20/20 |
+| LexiSolver | 13/20 | 65% | 20/20 |
+| Perplexity | 13/20 | 65% | 20/20 |
+| Gemini | 8/20 | 40% | 20/20 |
+| DeepSeek without thinking | 6/20 | 30% | **9/20** |
+| Grok | 6/20 | 30% | 20/20 |
 
-## Reports and metrics
+These are **formal** scores, not a claim that every word belongs to its semantic category. Category membership was not independently adjudicated for every response. The DeepSeek without-thinking transcript is incomplete after Q09; its 30% is a lower-bound score with missing questions counted as failures and must not be compared as a full run.
 
-The final bilingual Word reports and figures are in [`reports/`](reports/). Metric definitions for the manual and dedicated-model evaluations are in [`check/evaluation_metrics.md`](check/evaluation_metrics.md). Reported metrics are tied to their stated datasets and should not be treated as interchangeable.
+![Green cells are complete formal solutions; red cells are incomplete or invalid responses.](results/figures/heatmap_exact_solutions.png)
 
-## AI tools
+## Selected model and architecture
 
-OpenAI Codex (GPT-6) assisted with code review and organization, analysis of local data and evaluation outputs, documentation and report drafting, and chart generation. OpenAI web search was used to locate and check literature sources and data-resource documentation. Gemini, Qwen, DeepSeek, and Meta AI responses were benchmarked outputs, not automatic training labels. User labels are preserved in the included CSV.
+The selected artifact is `models/latest/transformer_parser.pt`, copied from `retrained_csp_v2_full_12l_tpe`. It is a **12-layer character-level causal Transformer operator classifier**, trained from scratch. It has width 160, 10 attention heads, feed-forward width 320, maximum input length 64, dropout 0.0551, and 2,496,531 parameters. It predicts seven constraint operators; it does not generate answer words.
+
+At inference time, the explicit Hebrew parser extracts the requested category, quantity, and constraints. Candidate words come from the local evidence-bearing lexical index; deterministic set operations and formal checks control retrieval. The Transformer operator prediction is diagnostic in this solver path and does not independently produce the returned words. See [the model card](docs/model_card.md).
+
+Optuna used a seeded TPE search with four trials (two completed and two pruned in the saved study), selecting trial 1 and epoch 3 by validation macro-F1 with cross-entropy as a small tie-break. The operator classifier reached 100% accuracy and macro-F1 on 214 generated held-out clauses. This is not 100% end-to-end answer accuracy: the separate 20-question result is 13/20 (65%) for the solver output under the formal benchmark rubric.
+
+## Dataset and data preparation
+
+The training inputs contain 1,000 generated constraint questions for training, 100 for validation, and 100 for testing; an additional 2,800 synthetic clause examples were generated from the local Hebrew word snapshot, 400 for each of seven operator classes. The word snapshot `roni5604/hebrew-words` has 67,008 rows in this copy. It contributes Hebrew word contexts, not semantic labels. The operator examples are separated from the fixed 20-question answer benchmark.
+
+Runtime lexical resources include the project SQLite lexicon (16,820 words and 19 labels), accepted Hebrew Wikipedia/Wikidata records, and a 1,236-record semantic lexicon containing selected Academy terminology and other documented entries. Academy article text is **not** the Transformer’s pretraining corpus: the Transformer is trained on labeled operator clauses. The selected terminology supports lexical retrieval. This package does not contain a controlled ablation proving that a particular source caused an answer-score gain.
+
+Detailed counts, source links, collection methods, normalization, split rules, provenance caveats, and the distinction between training, retrieval, and benchmark data are in [Dataset Documentation](docs/dataset_documentation.md).
 
 ## Repository map
 
-| Path | Contents |
+| Folder | Contents |
 |---|---|
-| [`code/`](code/README.md) | Source, training and semantic-retrieval code, saved Optuna runs |
-| [`data/`](data/README.md) | Project lexicon, clause data, augmentation resources, manual labels |
-| [`wiki_word/`](wiki_word/README.md) | Hebrew Wikipedia and Wikidata word index and evidence |
-| [`verified_db/`](verified_db/README.md) | Evidence-filtered project lexicon candidates |
-| [`models/`](models/README.md) | Three selected checkpoints |
-| [`check/`](check/README.md) | Model evaluation, answer review notebook, and reports |
-| [`docs/`](docs/data_sources.md) | Data provenance and literature review |
-| [`reports/`](reports/README.md) | Current English and Hebrew reports and charts |
+| [`data/`](data/README.md) | Fixed questions, all model answers, training inputs, lexical resources, and sanitized source transcript |
+| [`models/`](models/README.md) | Selected TPE checkpoint and verified model metadata |
+| [`code/`](code/README.md) | Inference/training modules, benchmark scorer, figure builder, and source comparison notebook |
+| [`results/`](results/README.md) | Per-question scores, aggregate metrics, CSV heatmap matrix, and charts |
+| [`reports/`](reports/README.md) | Independent Hebrew and English reports in Markdown, Word, and PDF |
+| [`docs/`](docs/README.md) | Architecture, evaluation protocol, data provenance, and project requirement mapping |
+| [`assets/`](assets/README.md) | Attributed local evidence photos for uncommon words |
+| [`references/`](references/README.md) | Peer-reviewed and preprint literature references |
+| [`reproducibility/`](reproducibility/README.md) | Source manifest, checksums, and final QA record |
+
+Every folder has a local README with its contents and use.
+
+## Reproduce the benchmark
+
+From the repository root, in a Python environment with the dependencies listed in `code/requirements.txt`:
+
+```bash
+python code/evaluate_benchmark.py
+python code/make_figures.py
+```
+
+The first command regenerates the normalized questions, all-model answer files, per-question scores, and aggregate metrics. The second writes the model-by-question green/red heatmap and summary charts. No internet access is needed for these evaluation artifacts.
+
+To run the selected solver against the same 20 questions, use the documented wrapper in `code/run_selected_model.py`. Runtime paths are relative to this repository. Training again is not needed to inspect the checked-in checkpoint or reports.
+
+## Academic project requirements
+
+The report maps the task, LLM failures, dedicated model, results, discussion, and literature review to the supplied project guideline. **Part 3 (an empirically improved general-purpose LLM with an ablation) is not demonstrated by the current code or results.** LexiSolver is a dedicated hybrid retrieval system; it does not wrap or improve Gemini, DeepSeek, Claude, or another LLM. The reports describe a proposed retrieval-plus-validator experiment and mark its results as pending rather than claiming compliance.
+
+The reports include a 13-paper thematic related-work section, satisfying the guideline’s alternative literature-review route. The 20-question benchmark is not presented as a large annotated gold dataset.
+
+## Sources, evidence, and licensing
+
+The package retains the source locations and hashes in [`reproducibility/source_manifest.json`](reproducibility/source_manifest.json). The checkpoint is about 9.6 MB and below GitHub’s standard 100 MB per-file limit. Wikimedia Commons photo credits and license links are in [`assets/evidence/README.md`](assets/evidence/README.md). Wikipedia and Wikidata records retain their source links; their existence is not a human semantic gold label.
+
+No GitHub upload has been performed. The source project remains unchanged.
+
+## AI use
+
+OpenAI Codex (GPT‑6) was used to inspect and organize project files, build deterministic scoring/visualization utilities, and draft/edit documentation. OpenAI web search was used to locate and verify research references and public lexical/image sources. Gemini, Meta AI, Claude, DeepSeek, Perplexity, GLM 5.3 Flash (Vibe), and Grok are evaluated systems; their outputs are preserved as submitted and are not treated as automatic gold labels. All numbers are generated from the packaged answer transcript and rubric.

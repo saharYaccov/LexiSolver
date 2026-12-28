@@ -1,3 +1,3 @@
 # Code
 
-The active training notebook is `train_and_compare.ipynb`. Core implementation modules include `training.py`, `wiki_constraint.py`, `semantic_retrieval.py`, and `ranked_chat.py`. Training/evaluation scripts and the three selected checkpoints are in `runs/`. Checkpoints `wiki_optuna_v3`, `wiki_optuna_v4`, and `targeted_optuna_20261226_020900` are retained with reports and best weights; intermediate trial weight files were excluded to keep the package focused. Install dependencies using `python -m pip install -r code/requirements.txt`; Optuna workflows may also need `requirements_optuna.txt`.
+Core solver, model, training and Optuna modules are in this folder. `evaluate_benchmark.py` regenerates scores and answer tables; `make_figures.py` regenerates heatmaps and summary charts; `run_selected_model.py` runs the selected solver on fixed questions. The comparison notebook is source material, not the authoritative ten-system score table.

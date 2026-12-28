@@ -1,0 +1,243 @@
+LEXISOLVER SHARED BENCHMARK — RAW RESPONSE TRANSCRIPTION
+
+Source: user-supplied final-answer transcript. Password-like demo strings were removed. Separate model runs remain separate.
+
+Q01 | כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.
+  MODEL=LexiSolver | ANSWER=אגס ענב שסק | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=תות ענב לוז | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=אגס תות תמר | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=תות אגס תמר | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=תות אגס ענב | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=תאן אגס תמר | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=תות תמר אגס | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=אגס תמר תות | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=אגס ענב תמר | SUBMITTED=yes
+  MODEL=Grok | ANSWER=אגס תות תמר | SUBMITTED=yes
+
+Q02 | כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.
+  MODEL=LexiSolver | ANSWER=אגוטי אגמיה | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=נמרים ינשוף | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=ארנבת צפרדע | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=ארנבת צפרדע | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=ארנבת חתולה | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=אריה צבוע | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=ציפור צפרדע | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=חרגול ברווז | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=ברווז יגואר | SUBMITTED=yes
+  MODEL=Grok | ANSWER=ארנבת לביאה | SUBMITTED=yes
+
+Q03 | כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.
+  MODEL=LexiSolver | ANSWER=אדום אפור ורוד | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=אדום כתום ורוד | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=אדום ירוק צהוב | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=אדום ירוק כחול | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=אדום ירוק צהוב | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=כחול ירוק אדום | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=אדום כחול ירוק | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=כחול ירוק אדום | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=כחול אדום סגול | SUBMITTED=yes
+  MODEL=Grok | ANSWER=אדום כחול ירוק | SUBMITTED=yes
+
+Q04 | כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.
+  MODEL=LexiSolver | ANSWER=כרובית עגבניה | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=מלפפון צנונית | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=מלפפון עגבניה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=מלפפון כרובית | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=מלפפון כרובית | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=מלפפון עגבניה | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=מלפפון עגבניה | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=מלפפון עגבניה | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=עגבניה מלפפון | SUBMITTED=yes
+  MODEL=Grok | ANSWER=עגבניה מלפפון | SUBMITTED=yes
+
+Q05 | כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.
+  MODEL=LexiSolver | ANSWER=בלגיה בלרוס ברזיל | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=צרפת ברזיל מצרים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=ישראל פולין מצרים | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=ישראל מצרים לבנון | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=ישראל פולין דנמרק | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=צרפת ספרד סוריה | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=מצרים לבנון רוסיה | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=צרפת ספרד סוריה | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=מצרים עיראק לבנון | SUBMITTED=yes
+  MODEL=Grok | ANSWER=ישראל צרפת ספרד | SUBMITTED=yes
+
+Q06 | כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.
+  MODEL=LexiSolver | ANSWER=תאנה תפוז | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=תפוח תאנה | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=תפוח תאנה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=תאנה תפוז | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=תפוח תאנה | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=תאנה תפוח | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=תאנה תפוז | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=תאנה תפוח | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=תאנה תפוח | SUBMITTED=yes
+  MODEL=Grok | ANSWER=תפוח תפוז | SUBMITTED=yes
+
+Q07 | כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.
+  MODEL=LexiSolver | ANSWER=אדריה אפרור ארגוס | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=נמרים ארנבת עורבים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=ארנבת ברווז קרפדה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=ארנבת צפרדע חרגול | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=ארנבת ציפור ברווז | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=ברווז ארנבת חרגול | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=ציפור צפרדע ארנבת | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=חרגול ברווז ארנבת | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=יגואר לוטרה ברווז | SUBMITTED=yes
+  MODEL=Grok | ANSWER=ארנבת ברדלס רקון | SUBMITTED=yes
+
+Q08 | כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.
+  MODEL=LexiSolver | ANSWER=בטטה דלעת | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=כרוב תירס | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=כרוב פלפל | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=כרוב דלעת | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=כרוב פלפל | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=כרוב תירס | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=בצל פלפל | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=כרוב תירס | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=כרוב סלרי | SUBMITTED=yes
+  MODEL=Grok | ANSWER=גזר סלק | SUBMITTED=yes
+
+Q09 | כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.
+  MODEL=LexiSolver | ANSWER=לא נמצאו מועמדים | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=חומים אפורים כסופים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=לבנים חומים קרמים | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=אדמדם כתמתם כרכום | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=לבנים חומים זהבים | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=אדמדם כתמתם | SUBMITTED=yes
+  MODEL=Perplexity | ANSWER=אדמדם לבנים חומים | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=חומים לבנים זהבים | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=אדמדם חומים לבנים | SUBMITTED=yes
+  MODEL=Grok | ANSWER=אדומים כחולים ירוקים | SUBMITTED=yes
+
+Q10 | כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.
+  MODEL=LexiSolver | ANSWER=שופרית שלהבית | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=שושנים שקדיות | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=שושנים שיבולת | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=שומשום שיבולת | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=שיבולת שעועית | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=שיבולת שומשום | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=שיבולת שושנים | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=שעועית שומשון | SUBMITTED=yes
+  MODEL=Grok | ANSWER=שושנה שיבולת | SUBMITTED=yes
+
+Q11 | כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.
+  MODEL=LexiSolver | ANSWER=לא נמצאו מועמדים | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=כרישים כרכרים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=כנרית כרישה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=כרכדן כרוון | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=כנרית כרישה | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=כנרית | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=כנרית כרוון | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=כנרית כנריות | SUBMITTED=yes
+  MODEL=Grok | ANSWER=כרכדן כרמל | SUBMITTED=yes
+
+Q12 | כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.
+  MODEL=LexiSolver | ANSWER=חבוש מנגו תפוז | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=תפוח תותי אנונה | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=תפוח חבוש מנגו | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=תפוז תפוח חרוב | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=תפוח אגוז מנגו | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=תפוז תפוח קיוי | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=תפוח אגוז מנגו | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=תפוז מנגו קיוי | SUBMITTED=yes
+  MODEL=Grok | ANSWER=תפוז תות אגוז | SUBMITTED=yes
+
+Q13 | כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.
+  MODEL=LexiSolver | ANSWER=לא נמצאו מועמדים | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=בטטה בצלים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=בטטות בולבוס | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=בצלצל בטטות | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=בטטות בצלכם | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=בטטות | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=בטטות בצלצל | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=בצלות בטטות | SUBMITTED=yes
+  MODEL=Grok | ANSWER=בצל בטטה | SUBMITTED=yes
+
+Q14 | כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.
+  MODEL=LexiSolver | ANSWER=גרמניה טורקיה ניגריה | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=רומניה אלבניה סרביה | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=גרמניה רומניה ארמניה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=גרמניה רומניה קוריאה | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=גרמניה רומניה טורקיה | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=גרמניה רומניה תורכיה | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=גרמניה טורקיה רומניה | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=גרמניה טורקיה רומניה | SUBMITTED=yes
+  MODEL=Grok | ANSWER=גרמניה ארגנטינה | SUBMITTED=yes
+
+Q15 | כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.
+  MODEL=LexiSolver | ANSWER=כחול כתום | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=כחול כתום | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=כחול כתום | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=כחול כתום | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=כחול כתום | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=כחול כתום | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=כחול כתום | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=כתום כסוף | SUBMITTED=yes
+  MODEL=Grok | ANSWER=כחול כתום | SUBMITTED=yes
+
+Q16 | כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.
+  MODEL=LexiSolver | ANSWER=לא נמצאו מועמדים | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=צבאים צפרדע | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=צבועים ציפורה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=צפעוני צרצרים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=צדפיות צבועית | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=צבועים צרצרים | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=צבועים צפירים | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=צבועים צרצרים | SUBMITTED=yes
+  MODEL=Grok | ANSWER=ציפור ציפורן | SUBMITTED=yes
+
+Q17 | כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.
+  MODEL=LexiSolver | ANSWER=אפרסק | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=אגסים אפרסמון אננסים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=אפרסק ארזים אורזים | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=אפרסק | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=אפרסק ארזים אורזים | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=לא נמצא פתרון מלא | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=אפרסק ארבוז | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=אפרסק | SUBMITTED=yes
+  MODEL=Grok | ANSWER=אגס אפרסק אתרוג | SUBMITTED=yes
+
+Q18 | כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.
+  MODEL=LexiSolver | ANSWER=אלוורה ארנריה | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=רקפות דרדרות | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=גרבריה נוריתה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=כוסברה ערברבה | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=כוסברה גרברה | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=לא נמצא פתרון מלא | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=כוסברה אשכריה | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=כוסברה שרכייה | SUBMITTED=yes
+  MODEL=Grok | ANSWER=שושנה שרפה | SUBMITTED=yes
+
+Q19 | כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.
+  MODEL=LexiSolver | ANSWER=לא נמצאו מועמדים | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=נמרים נמלים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=נמייה נמורה | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=נמייה נימפה | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=נמייה נמרתה | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=לא נמצא פתרון | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=אין פתרון תקף | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=yes
+  MODEL=Grok | ANSWER=נמרה נמלה | SUBMITTED=yes
+
+Q20 | כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.
+  MODEL=LexiSolver | ANSWER=לא נמצאו מועמדים | SUBMITTED=yes
+  MODEL=Gemini | ANSWER=תותים תפוזים | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 1) | ANSWER=תפוחית תפוזית | SUBMITTED=yes
+  MODEL=Claude Sonnet 5.6 | ANSWER=לא נמצא פתרון | SUBMITTED=yes
+  MODEL=Meta AI Muse Spark 1.3 (run 2) | ANSWER=תפוחית תפוזית | SUBMITTED=yes
+  MODEL=DeepSeek (no thinking; partial transcript) | ANSWER=[NO RESPONSE IN SOURCE] | SUBMITTED=no
+  MODEL=Perplexity | ANSWER=תפוזות תפוחות | SUBMITTED=yes
+  MODEL=DeepSeek (DeepThink) | ANSWER=תפוחית תותיות | SUBMITTED=yes
+  MODEL=GLM 5.3 Flash (Vibe) | ANSWER=תפוחות תפוזות | SUBMITTED=yes
+  MODEL=Grok | ANSWER=תפוח תפוז | SUBMITTED=yes

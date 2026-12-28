@@ -1,0 +1,20 @@
+{
+  "validation_macro_f1": 0.9999974037387874,
+  "trial": 1,
+  "epoch": 3,
+  "params": {
+    "lr": 0.0003027182927734624,
+    "weight_decay": 0.0006796578090758161,
+    "dropout": 0.055146123573950614,
+    "batch_size": 32,
+    "balance": "none"
+  },
+  "architecture": {
+    "width": 160,
+    "heads": 10,
+    "layers": 12,
+    "ff": 320,
+    "dropout": 0.055146123573950614,
+    "max_len": 64
+  }
+}

@@ -1,8 +1,8 @@
 from pathlib import Path
 import hashlib
-from project_paths import ROOT
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
-REPORTS = ROOT / "experiments"
+REPORTS = ROOT / "code" / "runs"
 MODEL = REPORTS / "unused.npz"
 def sources():
     return {"clause_examples": DATA / "clauses.csv", "lexicon": DATA / "words_categories.csv",

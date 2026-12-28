@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "LexiSolver",
+    "answer_he": "אגס ענב שסק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "Gemini",
+    "answer_he": "תות ענב לוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "אגס תות תמר",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "תות אגס תמר",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "תות אגס ענב",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "תאן אגס תמר",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "Perplexity",
+    "answer_he": "תות תמר אגס",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "אגס תמר תות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "אגס ענב תמר",
+    "response_supplied": true
+  },
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "model": "Grok",
+    "answer_he": "אגס תות תמר",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "LexiSolver",
+    "answer_he": "אגוטי אגמיה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Gemini",
+    "answer_he": "נמרים ינשוף",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "ארנבת צפרדע",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "ארנבת צפרדע",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "ארנבת חתולה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "אריה צבוע",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Perplexity",
+    "answer_he": "ציפור צפרדע",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "חרגול ברווז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "ברווז יגואר",
+    "response_supplied": true
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Grok",
+    "answer_he": "ארנבת לביאה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "LexiSolver",
+    "answer_he": "אדום אפור ורוד",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "Gemini",
+    "answer_he": "אדום כתום ורוד",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "אדום ירוק צהוב",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "אדום ירוק כחול",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "אדום ירוק צהוב",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "כחול ירוק אדום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "Perplexity",
+    "answer_he": "אדום כחול ירוק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "כחול ירוק אדום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "כחול אדום סגול",
+    "response_supplied": true
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "model": "Grok",
+    "answer_he": "אדום כחול ירוק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "LexiSolver",
+    "answer_he": "כרובית עגבניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "Gemini",
+    "answer_he": "מלפפון צנונית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "מלפפון עגבניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "מלפפון כרובית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "מלפפון כרובית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "מלפפון עגבניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "Perplexity",
+    "answer_he": "מלפפון עגבניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "מלפפון עגבניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "עגבניה מלפפון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "model": "Grok",
+    "answer_he": "עגבניה מלפפון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "LexiSolver",
+    "answer_he": "בלגיה בלרוס ברזיל",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Gemini",
+    "answer_he": "צרפת ברזיל מצרים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "ישראל פולין מצרים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "ישראל מצרים לבנון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "ישראל פולין דנמרק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "צרפת ספרד סוריה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Perplexity",
+    "answer_he": "מצרים לבנון רוסיה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "צרפת ספרד סוריה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "מצרים עיראק לבנון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "model": "Grok",
+    "answer_he": "ישראל צרפת ספרד",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "LexiSolver",
+    "answer_he": "תאנה תפוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "Gemini",
+    "answer_he": "תפוח תאנה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "תפוח תאנה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "תאנה תפוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "תפוח תאנה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "תאנה תפוח",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "Perplexity",
+    "answer_he": "תאנה תפוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "תאנה תפוח",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "תאנה תפוח",
+    "response_supplied": true
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "model": "Grok",
+    "answer_he": "תפוח תפוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "LexiSolver",
+    "answer_he": "אדריה אפרור ארגוס",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "Gemini",
+    "answer_he": "נמרים ארנבת עורבים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "ארנבת ברווז קרפדה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "ארנבת צפרדע חרגול",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "ארנבת ציפור ברווז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "ברווז ארנבת חרגול",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "Perplexity",
+    "answer_he": "ציפור צפרדע ארנבת",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "חרגול ברווז ארנבת",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "יגואר לוטרה ברווז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "model": "Grok",
+    "answer_he": "ארנבת ברדלס רקון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "LexiSolver",
+    "answer_he": "בטטה דלעת",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "Gemini",
+    "answer_he": "כרוב תירס",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "כרוב פלפל",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "כרוב דלעת",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "כרוב פלפל",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "כרוב תירס",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "Perplexity",
+    "answer_he": "בצל פלפל",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "כרוב תירס",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "כרוב סלרי",
+    "response_supplied": true
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "model": "Grok",
+    "answer_he": "גזר סלק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "LexiSolver",
+    "answer_he": "לא נמצאו מועמדים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "Gemini",
+    "answer_he": "חומים אפורים כסופים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "לבנים חומים קרמים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "אדמדם כתמתם כרכום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "לבנים חומים זהבים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "אדמדם כתמתם",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "Perplexity",
+    "answer_he": "אדמדם לבנים חומים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "חומים לבנים זהבים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "אדמדם חומים לבנים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "model": "Grok",
+    "answer_he": "אדומים כחולים ירוקים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "LexiSolver",
+    "answer_he": "שופרית שלהבית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "Gemini",
+    "answer_he": "שושנים שקדיות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "שושנים שיבולת",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "שומשום שיבולת",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "שיבולת שעועית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "Perplexity",
+    "answer_he": "שיבולת שומשום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "שיבולת שושנים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "שעועית שומשון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "model": "Grok",
+    "answer_he": "שושנה שיבולת",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "LexiSolver",
+    "answer_he": "לא נמצאו מועמדים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "Gemini",
+    "answer_he": "כרישים כרכרים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "כנרית כרישה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "כרכדן כרוון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "כנרית כרישה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "Perplexity",
+    "answer_he": "כנרית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "כנרית כרוון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "כנרית כנריות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "model": "Grok",
+    "answer_he": "כרכדן כרמל",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "LexiSolver",
+    "answer_he": "חבוש מנגו תפוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "Gemini",
+    "answer_he": "תפוח תותי אנונה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "תפוח חבוש מנגו",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "תפוז תפוח חרוב",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "תפוח אגוז מנגו",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "Perplexity",
+    "answer_he": "תפוז תפוח קיוי",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "תפוח אגוז מנגו",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "תפוז מנגו קיוי",
+    "response_supplied": true
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "model": "Grok",
+    "answer_he": "תפוז תות אגוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "LexiSolver",
+    "answer_he": "לא נמצאו מועמדים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "Gemini",
+    "answer_he": "בטטה בצלים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "בטטות בולבוס",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "בצלצל בטטות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "בטטות בצלכם",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "Perplexity",
+    "answer_he": "בטטות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "בטטות בצלצל",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "בצלות בטטות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "model": "Grok",
+    "answer_he": "בצל בטטה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "LexiSolver",
+    "answer_he": "גרמניה טורקיה ניגריה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "Gemini",
+    "answer_he": "רומניה אלבניה סרביה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "גרמניה רומניה ארמניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "גרמניה רומניה קוריאה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "גרמניה רומניה טורקיה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "Perplexity",
+    "answer_he": "גרמניה רומניה תורכיה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "גרמניה טורקיה רומניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "גרמניה טורקיה רומניה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "model": "Grok",
+    "answer_he": "גרמניה ארגנטינה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "LexiSolver",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "Gemini",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "Perplexity",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "כתום כסוף",
+    "response_supplied": true
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "model": "Grok",
+    "answer_he": "כחול כתום",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "LexiSolver",
+    "answer_he": "לא נמצאו מועמדים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "Gemini",
+    "answer_he": "צבאים צפרדע",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "צבועים ציפורה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "צפעוני צרצרים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "צדפיות צבועית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "Perplexity",
+    "answer_he": "צבועים צרצרים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "צבועים צפירים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "צבועים צרצרים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "model": "Grok",
+    "answer_he": "ציפור ציפורן",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "LexiSolver",
+    "answer_he": "אפרסק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "Gemini",
+    "answer_he": "אגסים אפרסמון אננסים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "אפרסק ארזים אורזים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "אפרסק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "אפרסק ארזים אורזים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "Perplexity",
+    "answer_he": "לא נמצא פתרון מלא",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "אפרסק ארבוז",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "אפרסק",
+    "response_supplied": true
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "model": "Grok",
+    "answer_he": "אגס אפרסק אתרוג",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "LexiSolver",
+    "answer_he": "אלוורה ארנריה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "Gemini",
+    "answer_he": "רקפות דרדרות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "גרבריה נוריתה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "כוסברה ערברבה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "כוסברה גרברה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "Perplexity",
+    "answer_he": "לא נמצא פתרון מלא",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "כוסברה אשכריה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "כוסברה שרכייה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "model": "Grok",
+    "answer_he": "שושנה שרפה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "LexiSolver",
+    "answer_he": "לא נמצאו מועמדים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "Gemini",
+    "answer_he": "נמרים נמלים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "נמייה נמורה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "נמייה נימפה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "נמייה נמרתה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "Perplexity",
+    "answer_he": "לא נמצא פתרון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "אין פתרון תקף",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "-",
+    "response_supplied": true
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "model": "Grok",
+    "answer_he": "נמרה נמלה",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "LexiSolver",
+    "answer_he": "לא נמצאו מועמדים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "Gemini",
+    "answer_he": "תותים תפוזים",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "Meta AI Muse Spark 1.3 (run 1)",
+    "answer_he": "תפוחית תפוזית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "Claude Sonnet 5.6",
+    "answer_he": "לא נמצא פתרון",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "Meta AI Muse Spark 1.3 (run 2)",
+    "answer_he": "תפוחית תפוזית",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "DeepSeek (no thinking; partial transcript)",
+    "answer_he": "-",
+    "response_supplied": false
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "Perplexity",
+    "answer_he": "תפוזות תפוחות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "DeepSeek (DeepThink)",
+    "answer_he": "תפוחית תותיות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "GLM 5.3 Flash (Vibe)",
+    "answer_he": "תפוחות תפוזות",
+    "response_supplied": true
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "model": "Grok",
+    "answer_he": "תפוח תפוז",
+    "response_supplied": true
+  }
+]

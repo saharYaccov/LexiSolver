@@ -1,3 +1,3 @@
 # Data
 
-All dataset files and lexical resources used in the package are stored here. Start with the root README for row counts and `../docs/data_sources.md` for provenance, transformations, licensing and unresolved discrepancies. The manual response CSV is in `annotations/`; the raw prompt and answer archive is in `raw/llm_responses/`. `clauses.csv` is the operator-classification corpus; `hf_generated_train.csv` is synthetic training augmentation; `lexicon.sqlite` and the Wikipedia/Wikidata data support retrieval and semantic evidence. These resources serve different purposes and their scores must not be pooled.
+Contains the fixed benchmark, source transcripts, training datasets, and lexical resources. Training, retrieval, and benchmark artifacts are documented separately; benchmark responses are not training labels. See each subfolder README.

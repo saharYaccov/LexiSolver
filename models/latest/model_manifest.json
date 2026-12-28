@@ -1,0 +1,10 @@
+{
+  "selected_model": "retrained_csp_v2_full_12l_tpe",
+  "selected_checkpoint": "models/latest/transformer_parser.pt",
+  "source_checkpoint": "/Users/shryqb/PycharmProjects/Msc/y1_semester_2/rotem/project/final_model/code/runs/retrained_csp_v2_full_12l_tpe/transformer_parser.pt",
+  "selected_sha256": "64e9fa77e607a6622ba656ca3b884c7e425ccbe095e4117a8cea4cf1ed6e4074",
+  "random_run_source_checkpoint": "/Users/shryqb/PycharmProjects/Msc/y1_semester_2/rotem/project/final_model/code/runs/retrained_csp_v2_full_12l_random/transformer_parser.pt",
+  "random_sha256": "64e9fa77e607a6622ba656ca3b884c7e425ccbe095e4117a8cea4cf1ed6e4074",
+  "checkpoint_bytes": 10075827,
+  "note": "The random-named checkpoint has the same SHA-256 as the selected TPE checkpoint. Only the selected file is included; training metadata for both should not be interpreted as independent model weights."
+}

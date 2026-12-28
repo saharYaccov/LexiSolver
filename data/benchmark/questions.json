@@ -1,0 +1,222 @@
+[
+  {
+    "id": "Q01",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 3 אותיות.",
+    "category_he": "פירות",
+    "requested": 3,
+    "length": 3,
+    "starts": null,
+    "ends": null,
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q02",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות.",
+    "category_he": "חיות",
+    "requested": 2,
+    "length": 5,
+    "starts": null,
+    "ends": null,
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q03",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 4 אותיות.",
+    "category_he": "צבעים",
+    "requested": 3,
+    "length": 4,
+    "starts": null,
+    "ends": null,
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q04",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 6 אותיות.",
+    "category_he": "ירקות",
+    "requested": 2,
+    "length": 6,
+    "starts": null,
+    "ends": null,
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q05",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 5 אותיות.",
+    "category_he": "מדינות",
+    "requested": 3,
+    "length": 5,
+    "starts": null,
+    "ends": null,
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q06",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות ת.",
+    "category_he": "פירות",
+    "requested": 2,
+    "length": 4,
+    "starts": "ת",
+    "ends": null,
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q07",
+    "question_he": "כתוב 3 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מכילה את האות ר.",
+    "category_he": "חיות",
+    "requested": 3,
+    "length": 5,
+    "starts": null,
+    "ends": null,
+    "contains": "ר",
+    "excludes": null
+  },
+  {
+    "id": "Q08",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 4 אותיות. כל מילה אינה מכילה את האות א.",
+    "category_he": "ירקות",
+    "requested": 2,
+    "length": 4,
+    "starts": null,
+    "ends": null,
+    "contains": null,
+    "excludes": "א"
+  },
+  {
+    "id": "Q09",
+    "question_he": "כתוב 3 צבעים. כל מילה באורך בדיוק 5 אותיות ומסתיימת באות ם.",
+    "category_he": "צבעים",
+    "requested": 3,
+    "length": 5,
+    "starts": null,
+    "ends": "ם",
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q10",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות ומתחילה באות ש.",
+    "category_he": "צמחים",
+    "requested": 2,
+    "length": 6,
+    "starts": "ש",
+    "ends": null,
+    "contains": null,
+    "excludes": null
+  },
+  {
+    "id": "Q11",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות כ. כל מילה מכילה את האות ר.",
+    "category_he": "חיות",
+    "requested": 2,
+    "length": 5,
+    "starts": "כ",
+    "ends": null,
+    "contains": "ר",
+    "excludes": null
+  },
+  {
+    "id": "Q12",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 4 אותיות. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל.",
+    "category_he": "פירות",
+    "requested": 3,
+    "length": 4,
+    "starts": null,
+    "ends": null,
+    "contains": "ו",
+    "excludes": "ל"
+  },
+  {
+    "id": "Q13",
+    "question_he": "כתוב 2 ירקות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות ב. כל מילה אינה מכילה את האות י.",
+    "category_he": "ירקות",
+    "requested": 2,
+    "length": 5,
+    "starts": "ב",
+    "ends": null,
+    "contains": null,
+    "excludes": "י"
+  },
+  {
+    "id": "Q14",
+    "question_he": "כתוב 3 מדינות. כל מילה באורך בדיוק 6 אותיות. כל מילה מכילה את האות ר. כל מילה מסתיימת באות ה.",
+    "category_he": "מדינות",
+    "requested": 3,
+    "length": 6,
+    "starts": null,
+    "ends": "ה",
+    "contains": "ר",
+    "excludes": null
+  },
+  {
+    "id": "Q15",
+    "question_he": "כתוב 2 צבעים. כל מילה באורך בדיוק 4 אותיות. כל מילה מתחילה באות כ. כל מילה אינה מכילה את האות א.",
+    "category_he": "צבעים",
+    "requested": 2,
+    "length": 4,
+    "starts": "כ",
+    "ends": null,
+    "contains": null,
+    "excludes": "א"
+  },
+  {
+    "id": "Q16",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות צ. כל מילה מכילה את האות י. כל מילה אינה מכילה את האות ל.",
+    "category_he": "חיות",
+    "requested": 2,
+    "length": 6,
+    "starts": "צ",
+    "ends": null,
+    "contains": "י",
+    "excludes": "ל"
+  },
+  {
+    "id": "Q17",
+    "question_he": "כתוב 3 פירות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות א. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות ת.",
+    "category_he": "פירות",
+    "requested": 3,
+    "length": 5,
+    "starts": "א",
+    "ends": null,
+    "contains": "ר",
+    "excludes": "ת"
+  },
+  {
+    "id": "Q18",
+    "question_he": "כתוב 2 צמחים. כל מילה באורך בדיוק 6 אותיות. כל מילה מסתיימת באות ה. כל מילה מכילה את האות ר. כל מילה אינה מכילה את האות מ.",
+    "category_he": "צמחים",
+    "requested": 2,
+    "length": 6,
+    "starts": null,
+    "ends": "ה",
+    "contains": "ר",
+    "excludes": "מ"
+  },
+  {
+    "id": "Q19",
+    "question_he": "כתוב 2 חיות. כל מילה באורך בדיוק 5 אותיות. כל מילה מתחילה באות נ. כל מילה מכילה את האות מ. כל מילה אינה מכילה את האות א. כל מילה מסתיימת באות ה.",
+    "category_he": "חיות",
+    "requested": 2,
+    "length": 5,
+    "starts": "נ",
+    "ends": "ה",
+    "contains": "מ",
+    "excludes": "א"
+  },
+  {
+    "id": "Q20",
+    "question_he": "כתוב 2 פירות. כל מילה באורך בדיוק 6 אותיות. כל מילה מתחילה באות ת. כל מילה מכילה את האות ו. כל מילה אינה מכילה את האות ל. כל מילה מסתיימת באות ת.",
+    "category_he": "פירות",
+    "requested": 2,
+    "length": 6,
+    "starts": "ת",
+    "ends": "ת",
+    "contains": "ו",
+    "excludes": "ל"
+  }
+]

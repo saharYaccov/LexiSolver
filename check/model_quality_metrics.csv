@@ -1,7 +1,0 @@
-﻿model,test,n,accuracy,macro_f1,loss,questions,exact_solution_accuracy,constraint_satisfaction_score,partial_solution_rate,failure_rate,completion_rate,semantic_type_path_accuracy,semantic_type_path_words,returned_words,requested_words,supported_operator_clause_count,unsupported_operator_clause_count,supported_operator_accuracy,operator_macro_f1
-without_db,original_operator_test,112,0.8571428656578064,0.8571428656578064,1.041590690612793,,,,,,,,,,,,,,
-without_db,20_user_questions,,,,,8,0.25,0.3137254901960784,0.25,0.5,0.25,1.0,9,9,24,17,0,1.0,1.0
-with_db,original_operator_test,112,0.8571428656578064,0.8571428656578064,0.472381055355072,,,,,,,,,,,,,,
-with_db,20_user_questions,,,,,8,0.25,0.3137254901960784,0.25,0.5,0.25,1.0,9,9,24,17,0,1.0,1.0
-new_targeted,original_operator_test,112,0.8571428656578064,0.8571428656578064,0.7659845948219299,,,,,,,,,,,,,,
-new_targeted,20_user_questions,,,,,8,0.25,0.3137254901960784,0.25,0.5,0.25,1.0,9,9,24,17,0,1.0,1.0

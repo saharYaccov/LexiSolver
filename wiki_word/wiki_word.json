@@ -103,6 +103,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 298730,
+      "revision_id": 43666771,
+      "qid": "Q1781198",
+      "url": "https://he.wikipedia.org/?curid=298730",
+      "verification": "type_path",
+      "type_path": [
+        "Q1781198",
+        "P31",
+        "Q12737077"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "אדם": [
@@ -202,6 +218,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food_fruit",
+      "wiki_category": "פירות",
+      "page_id": 2542870,
+      "revision_id": 44376569,
+      "qid": "Q1045417",
+      "url": "https://he.wikipedia.org/?curid=2542870",
+      "verification": "type_path",
+      "type_path": [
+        "Q1045417",
+        "P279",
+        "Q22907764",
+        "P279",
+        "Q3314483"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "אומן": [
@@ -221,6 +255,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 50863,
+      "revision_id": 43203341,
+      "qid": "Q1294787",
+      "url": "https://he.wikipedia.org/?curid=50863",
+      "verification": "type_path",
+      "type_path": [
+        "Q1294787",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "אומנות": [
@@ -242,6 +292,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 2515,
+      "revision_id": 43525889,
+      "qid": "Q877729",
+      "url": "https://he.wikipedia.org/?curid=2515",
+      "verification": "type_path",
+      "type_path": [
+        "Q877729",
+        "P279",
+        "Q57260825",
+        "P279",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "אומנת": [
@@ -501,6 +569,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 355968,
+      "revision_id": 44124658,
+      "qid": "Q192874",
+      "url": "https://he.wikipedia.org/?curid=355968",
+      "verification": "type_path",
+      "type_path": [
+        "Q192874",
+        "P31",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "אידיולקט": [
@@ -756,6 +840,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1182041,
+      "revision_id": 34805319,
+      "qid": "Q1187287",
+      "url": "https://he.wikipedia.org/?curid=1182041",
+      "verification": "type_path",
+      "type_path": [
+        "Q1187287",
+        "P31",
+        "Q16631188",
+        "P279",
+        "Q12737077"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "אמבאים": [
@@ -802,6 +904,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 2522462,
+      "revision_id": 44347629,
+      "qid": "Q467392",
+      "url": "https://he.wikipedia.org/?curid=2522462",
+      "verification": "type_path",
+      "type_path": [
+        "Q467392",
+        "P171",
+        "Q822890",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "אמיבו": [
@@ -1137,6 +1283,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 972799,
+      "revision_id": 43830178,
+      "qid": "Q217516",
+      "url": "https://he.wikipedia.org/?curid=972799",
+      "verification": "type_path",
+      "type_path": [
+        "Q217516",
+        "P171",
+        "Q37140800",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ארינמליים": [
@@ -1185,6 +1375,52 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 81283,
+      "revision_id": 43273639,
+      "qid": "Q231439",
+      "url": "https://he.wikipedia.org/?curid=81283",
+      "verification": "type_path",
+      "type_path": [
+        "Q231439",
+        "P171",
+        "Q156438",
+        "P171",
+        "Q730799",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ארכיונאי": [
@@ -1204,6 +1440,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1277174,
+      "revision_id": 43642514,
+      "qid": "Q635734",
+      "url": "https://he.wikipedia.org/?curid=1277174",
+      "verification": "type_path",
+      "type_path": [
+        "Q635734",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ארנב": [
@@ -1305,6 +1557,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1879591,
+      "revision_id": 43847577,
+      "qid": "Q16915158",
+      "url": "https://he.wikipedia.org/?curid=1879591",
+      "verification": "type_path",
+      "type_path": [
+        "Q16915158",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "באביק": [
@@ -1329,6 +1597,28 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 2322230,
+      "revision_id": 38518715,
+      "qid": "Q2877843",
+      "url": "https://he.wikipedia.org/?curid=2322230",
+      "verification": "type_path",
+      "type_path": [
+        "Q2877843",
+        "P279",
+        "Q1427887",
+        "P279",
+        "Q951964",
+        "P279",
+        "Q141446024",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "באבקה": [
@@ -1347,6 +1637,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food_cakes",
+      "wiki_category": "עוגות",
+      "page_id": 1236370,
+      "revision_id": 43931632,
+      "qid": "Q797734",
+      "url": "https://he.wikipedia.org/?curid=1236370",
+      "verification": "type_path",
+      "type_path": [
+        "Q797734",
+        "P279",
+        "Q13276"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "באזוורד": [
@@ -1430,6 +1736,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 28849,
+      "revision_id": 44322501,
+      "qid": "Q250432",
+      "url": "https://he.wikipedia.org/?curid=28849",
+      "verification": "type_path",
+      "type_path": [
+        "Q250432",
+        "P279",
+        "Q15645384",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "בזיליקום": [
@@ -1470,6 +1794,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_tech",
+      "wiki_category": "טכנולוגיה",
+      "page_id": 146,
+      "revision_id": 41796689,
+      "qid": "Q7108",
+      "url": "https://he.wikipedia.org/?curid=146",
+      "verification": "type_path",
+      "type_path": [
+        "Q7108",
+        "P279",
+        "Q11016"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ביולוגיה": [
@@ -1645,6 +1985,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 32990,
+      "revision_id": 44442612,
+      "qid": "Q10990",
+      "url": "https://he.wikipedia.org/?curid=32990",
+      "verification": "type_path",
+      "type_path": [
+        "Q10990",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "גאוקשינג": [
@@ -1734,6 +2090,26 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 2254545,
+      "revision_id": 43256402,
+      "qid": "Q1281188",
+      "url": "https://he.wikipedia.org/?curid=2254545",
+      "verification": "type_path",
+      "type_path": [
+        "Q1281188",
+        "P31",
+        "Q877729",
+        "P279",
+        "Q57260825",
+        "P279",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "גבעה": [
@@ -1782,6 +2158,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 32993,
+      "revision_id": 43200782,
+      "qid": "Q82723",
+      "url": "https://he.wikipedia.org/?curid=32993",
+      "verification": "type_path",
+      "type_path": [
+        "Q82723",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "גינקומסטיה": [
@@ -1833,6 +2225,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_mil_sport_arts",
+      "wiki_category": "ענפי ספורט",
+      "page_id": 1011,
+      "revision_id": 44437875,
+      "qid": "Q1707432",
+      "url": "https://he.wikipedia.org/?curid=1011",
+      "verification": "type_path",
+      "type_path": [
+        "Q1707432",
+        "P279",
+        "Q2164355",
+        "P279",
+        "Q349"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "גלנגל": [
@@ -1948,6 +2358,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מזון",
+      "page_id": 366148,
+      "revision_id": 36703302,
+      "qid": "Q171141",
+      "url": "https://he.wikipedia.org/?curid=366148",
+      "verification": "type_path",
+      "type_path": [
+        "Q171141",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "גסטרופיזיקה": [
@@ -2060,6 +2486,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 263458,
+      "revision_id": 39447173,
+      "qid": "Q1436715",
+      "url": "https://he.wikipedia.org/?curid=263458",
+      "verification": "type_path",
+      "type_path": [
+        "Q1436715",
+        "P31",
+        "Q8195619",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "גרמני": [
@@ -2109,6 +2553,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 14818,
+      "revision_id": 39585221,
+      "qid": "Q12405001",
+      "url": "https://he.wikipedia.org/?curid=14818",
+      "verification": "type_path",
+      "type_path": [
+        "Q12405001",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "גשם": [
@@ -2145,6 +2605,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_mil_sport_arts",
+      "wiki_category": "ענפי ספורט",
+      "page_id": 65931,
+      "revision_id": 43343636,
+      "qid": "Q624161",
+      "url": "https://he.wikipedia.org/?curid=65931",
+      "verification": "type_path",
+      "type_path": [
+        "Q624161",
+        "P279",
+        "Q644628",
+        "P279",
+        "Q349"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דבוראים": [
@@ -2169,6 +2647,28 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 28569,
+      "revision_id": 43715529,
+      "qid": "Q22651",
+      "url": "https://he.wikipedia.org/?curid=28569",
+      "verification": "type_path",
+      "type_path": [
+        "Q22651",
+        "P279",
+        "Q1390",
+        "P279",
+        "Q1360",
+        "P279",
+        "Q43806",
+        "P279",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דג": [
@@ -2201,6 +2701,24 @@
       "type_path": null,
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "דגים",
+      "page_id": 10707,
+      "revision_id": 43790630,
+      "qid": "Q152",
+      "url": "https://he.wikipedia.org/?curid=10707",
+      "verification": "type_path",
+      "type_path": [
+        "Q152",
+        "P279",
+        "Q1756633",
+        "P279",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דגניים": [
@@ -2222,6 +2740,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_plants",
+      "wiki_category": "צמחים",
+      "page_id": 59692,
+      "revision_id": 43753779,
+      "qid": "Q43238",
+      "url": "https://he.wikipedia.org/?curid=59692",
+      "verification": "type_path",
+      "type_path": [
+        "Q43238",
+        "P279",
+        "Q643352",
+        "P279",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דגנים": [
@@ -2242,6 +2778,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 60032,
+      "revision_id": 44166155,
+      "qid": "Q12117",
+      "url": "https://he.wikipedia.org/?curid=60032",
+      "verification": "type_path",
+      "type_path": [
+        "Q12117",
+        "P279",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דואק": [
@@ -2278,6 +2832,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_mil_sport_arts",
+      "wiki_category": "ענפי ספורט",
+      "page_id": 644145,
+      "revision_id": 37720903,
+      "qid": "Q429006",
+      "url": "https://he.wikipedia.org/?curid=644145",
+      "verification": "type_path",
+      "type_path": [
+        "Q429006",
+        "P279",
+        "Q43767805",
+        "P279",
+        "Q349"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דוב": [
@@ -2376,6 +2948,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1138378,
+      "revision_id": 42219747,
+      "qid": "Q2180295",
+      "url": "https://he.wikipedia.org/?curid=1138378",
+      "verification": "type_path",
+      "type_path": [
+        "Q2180295",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דולפין": [
@@ -2426,6 +3014,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 362860,
+      "revision_id": 43169621,
+      "qid": "Q618324",
+      "url": "https://he.wikipedia.org/?curid=362860",
+      "verification": "type_path",
+      "type_path": [
+        "Q618324",
+        "P279",
+        "Q15645384",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דיג": [
@@ -2472,6 +3078,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 337641,
+      "revision_id": 44264879,
+      "qid": "Q186817",
+      "url": "https://he.wikipedia.org/?curid=337641",
+      "verification": "type_path",
+      "type_path": [
+        "Q186817",
+        "P279",
+        "Q10379618",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "דיספנסר": [
@@ -2644,6 +3268,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 25693,
+      "revision_id": 41367943,
+      "qid": "Q201788",
+      "url": "https://he.wikipedia.org/?curid=25693",
+      "verification": "type_path",
+      "type_path": [
+        "Q201788",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "הל": [
@@ -2894,6 +3534,32 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_plants",
+      "wiki_category": "צמחים",
+      "page_id": 185108,
+      "revision_id": 43113286,
+      "qid": "Q46299",
+      "url": "https://he.wikipedia.org/?curid=185108",
+      "verification": "type_path",
+      "type_path": [
+        "Q46299",
+        "P171",
+        "Q21895",
+        "P171",
+        "Q11659496",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "זאב": [
@@ -2963,6 +3629,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1150750,
+      "revision_id": 42178151,
+      "qid": "Q664283",
+      "url": "https://he.wikipedia.org/?curid=1150750",
+      "verification": "type_path",
+      "type_path": [
+        "Q664283",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "זוחלים": [
@@ -2985,6 +3667,26 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "זוחלים",
+      "page_id": 2916,
+      "revision_id": 43846928,
+      "qid": "Q10811",
+      "url": "https://he.wikipedia.org/?curid=2916",
+      "verification": "type_path",
+      "type_path": [
+        "Q10811",
+        "P279",
+        "Q19159",
+        "P279",
+        "Q777371",
+        "P279",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "זיכרון": [
@@ -3135,6 +3837,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1036137,
+      "revision_id": 44051972,
+      "qid": "Q38883",
+      "url": "https://he.wikipedia.org/?curid=1036137",
+      "verification": "type_path",
+      "type_path": [
+        "Q38883",
+        "P31",
+        "Q16335296",
+        "P279",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "חדר": [
@@ -3257,6 +3977,28 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 54228,
+      "revision_id": 42340414,
+      "qid": "Q41354",
+      "url": "https://he.wikipedia.org/?curid=54228",
+      "verification": "type_path",
+      "type_path": [
+        "Q41354",
+        "P279",
+        "Q2596997",
+        "P279",
+        "Q189567",
+        "P279",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "חומרה": [
@@ -3344,6 +4086,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 16781,
+      "revision_id": 44344626,
+      "qid": "Q15645384",
+      "url": "https://he.wikipedia.org/?curid=16781",
+      "verification": "type_path",
+      "type_path": [
+        "Q15645384",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "חיישן": [
@@ -3411,6 +4169,28 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 4208,
+      "revision_id": 43994512,
+      "qid": "Q22671",
+      "url": "https://he.wikipedia.org/?curid=4208",
+      "verification": "type_path",
+      "type_path": [
+        "Q22671",
+        "P279",
+        "Q1390",
+        "P279",
+        "Q1360",
+        "P279",
+        "Q43806",
+        "P279",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "חלב": [
@@ -3632,6 +4412,26 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 1958,
+      "revision_id": 44413833,
+      "qid": "Q1390",
+      "url": "https://he.wikipedia.org/?curid=1958",
+      "verification": "type_path",
+      "type_path": [
+        "Q1390",
+        "P279",
+        "Q1360",
+        "P279",
+        "Q43806",
+        "P279",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "חתול": [
@@ -3679,6 +4479,26 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 56238,
+      "revision_id": 42273666,
+      "qid": "Q1642148",
+      "url": "https://he.wikipedia.org/?curid=56238",
+      "verification": "type_path",
+      "type_path": [
+        "Q1642148",
+        "P279",
+        "Q16902896",
+        "P279",
+        "Q746549",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "טארט": [
@@ -3783,6 +4603,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מאכלים",
+      "page_id": 261903,
+      "revision_id": 43798588,
+      "qid": "Q177378",
+      "url": "https://he.wikipedia.org/?curid=261903",
+      "verification": "type_path",
+      "type_path": [
+        "Q177378",
+        "P31",
+        "Q25403900",
+        "P279",
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "טחינה": [
@@ -3896,6 +4734,20 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_tech",
+      "wiki_category": "טכנולוגיה",
+      "page_id": 535,
+      "revision_id": 44445309,
+      "qid": "Q11016",
+      "url": "https://he.wikipedia.org/?curid=535",
+      "verification": "type_path",
+      "type_path": [
+        "Q11016"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "טכנוספירה": [
@@ -4081,6 +4933,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1823203,
+      "revision_id": 41771367,
+      "qid": "Q1208613",
+      "url": "https://he.wikipedia.org/?curid=1823203",
+      "verification": "type_path",
+      "type_path": [
+        "Q1208613",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "יוגורט": [
@@ -4167,6 +5035,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 284695,
+      "revision_id": 43829636,
+      "qid": "Q131524",
+      "url": "https://he.wikipedia.org/?curid=284695",
+      "verification": "type_path",
+      "type_path": [
+        "Q131524",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ילד": [
@@ -4308,6 +5192,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_plants",
+      "wiki_category": "צמחים",
+      "page_id": 20165,
+      "revision_id": 40786761,
+      "qid": "Q264543",
+      "url": "https://he.wikipedia.org/?curid=20165",
+      "verification": "type_path",
+      "type_path": [
+        "Q264543",
+        "P171",
+        "Q11973077",
+        "P171",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ירק": [
@@ -4351,6 +5253,28 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_plants",
+      "wiki_category": "צמחים",
+      "page_id": 508757,
+      "revision_id": 43611300,
+      "qid": "Q11004",
+      "url": "https://he.wikipedia.org/?curid=508757",
+      "verification": "type_path",
+      "type_path": [
+        "Q11004",
+        "P279",
+        "Q1086824",
+        "P279",
+        "Q9323487",
+        "P279",
+        "Q11992872",
+        "P279",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ישראלי": [
@@ -4484,6 +5408,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1277574,
+      "revision_id": 39883089,
+      "qid": "Q1639239",
+      "url": "https://he.wikipedia.org/?curid=1277574",
+      "verification": "type_path",
+      "type_path": [
+        "Q1639239",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "כוסברה": [
@@ -4619,6 +5559,54 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 29560,
+      "revision_id": 44061331,
+      "qid": "Q6481228",
+      "url": "https://he.wikipedia.org/?curid=29560",
+      "verification": "type_path",
+      "type_path": [
+        "Q6481228",
+        "P171",
+        "Q4051791",
+        "P171",
+        "Q3409994",
+        "P171",
+        "Q641145",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "כיסא": [
@@ -5020,6 +6008,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1402362,
+      "revision_id": 43984985,
+      "qid": "Q589897",
+      "url": "https://he.wikipedia.org/?curid=1402362",
+      "verification": "type_path",
+      "type_path": [
+        "Q589897",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מאכער": [
@@ -5083,6 +6087,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 15832,
+      "revision_id": 41474685,
+      "qid": "Q356139",
+      "url": "https://he.wikipedia.org/?curid=15832",
+      "verification": "type_path",
+      "type_path": [
+        "Q356139",
+        "P31",
+        "Q12737077"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מגנוליה": [
@@ -5344,6 +6364,20 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food",
+      "wiki_category": "מזון",
+      "page_id": 4931,
+      "revision_id": 44318965,
+      "qid": "Q2095",
+      "url": "https://he.wikipedia.org/?curid=4931",
+      "verification": "type_path",
+      "type_path": [
+        "Q2095"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מזכיר": [
@@ -5363,6 +6397,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 300894,
+      "revision_id": 43314719,
+      "qid": "Q80687",
+      "url": "https://he.wikipedia.org/?curid=300894",
+      "verification": "type_path",
+      "type_path": [
+        "Q80687",
+        "P31",
+        "Q12737077"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מזעור": [
@@ -5600,6 +6650,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1991296,
+      "revision_id": 42503372,
+      "qid": "Q472898",
+      "url": "https://he.wikipedia.org/?curid=1991296",
+      "verification": "type_path",
+      "type_path": [
+        "Q472898",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מיקרוטכנולוגיה": [
@@ -5638,6 +6704,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1710771,
+      "revision_id": 44281888,
+      "qid": "Q327029",
+      "url": "https://he.wikipedia.org/?curid=1710771",
+      "verification": "type_path",
+      "type_path": [
+        "Q327029",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מלאכותי": [
@@ -5672,6 +6754,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1232821,
+      "revision_id": 41310977,
+      "qid": "Q1631120",
+      "url": "https://he.wikipedia.org/?curid=1232821",
+      "verification": "type_path",
+      "type_path": [
+        "Q1631120",
+        "P31",
+        "Q12737077"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ממרח": [
@@ -5826,6 +6924,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 1756691,
+      "revision_id": 43994523,
+      "qid": "Q327144",
+      "url": "https://he.wikipedia.org/?curid=1756691",
+      "verification": "type_path",
+      "type_path": [
+        "Q327144",
+        "P171",
+        "Q37140800",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מסה": [
@@ -5994,6 +7136,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 87113,
+      "revision_id": 43273606,
+      "qid": "Q188029",
+      "url": "https://he.wikipedia.org/?curid=87113",
+      "verification": "type_path",
+      "type_path": [
+        "Q188029",
+        "P171",
+        "Q822890",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מקצוע": [
@@ -6011,6 +7197,20 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 84159,
+      "revision_id": 44344687,
+      "qid": "Q28640",
+      "url": "https://he.wikipedia.org/?curid=84159",
+      "verification": "type_path",
+      "type_path": [
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מקרוביוטיקה": [
@@ -6059,6 +7259,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 5638,
+      "revision_id": 43274972,
+      "qid": "Q9352089",
+      "url": "https://he.wikipedia.org/?curid=5638",
+      "verification": "type_path",
+      "type_path": [
+        "Q9352089",
+        "P31",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "מרפאה": [
@@ -6216,6 +7432,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_plants",
+      "wiki_category": "צמחים",
+      "page_id": 752462,
+      "revision_id": 44334375,
+      "qid": "Q1385709",
+      "url": "https://he.wikipedia.org/?curid=752462",
+      "verification": "type_path",
+      "type_path": [
+        "Q1385709",
+        "P31",
+        "Q142856742",
+        "P279",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "נגרות": [
@@ -6594,6 +7828,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 534883,
+      "revision_id": 41985187,
+      "qid": "Q2919189",
+      "url": "https://he.wikipedia.org/?curid=534883",
+      "verification": "type_path",
+      "type_path": [
+        "Q2919189",
+        "P31",
+        "Q15839299",
+        "P279",
+        "Q28640"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "סוור": [
@@ -6613,6 +7865,22 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "verbal_nouns_professions",
+      "wiki_category": "מקצועות",
+      "page_id": 1238183,
+      "revision_id": 44443001,
+      "qid": "Q1537445",
+      "url": "https://he.wikipedia.org/?curid=1238183",
+      "verification": "type_path",
+      "type_path": [
+        "Q1537445",
+        "P31",
+        "Q12737077"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "סויה": [
@@ -6800,6 +8068,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_plants",
+      "wiki_category": "צמחים",
+      "page_id": 1397154,
+      "revision_id": 40787809,
+      "qid": "Q133527",
+      "url": "https://he.wikipedia.org/?curid=1397154",
+      "verification": "type_path",
+      "type_path": [
+        "Q133527",
+        "P171",
+        "Q11973077",
+        "P171",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "סיבוך": [
@@ -7263,6 +8549,20 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food_cakes",
+      "wiki_category": "עוגות",
+      "page_id": 176066,
+      "revision_id": 44113162,
+      "qid": "Q13276",
+      "url": "https://he.wikipedia.org/?curid=176066",
+      "verification": "type_path",
+      "type_path": [
+        "Q13276"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "עופות": [
@@ -8147,6 +9447,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "עופות",
+      "page_id": 592115,
+      "revision_id": 38148348,
+      "qid": "Q2914884",
+      "url": "https://he.wikipedia.org/?curid=592115",
+      "verification": "type_path",
+      "type_path": [
+        "Q2914884",
+        "P31",
+        "Q142856388",
+        "P279",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "פרי": [
@@ -8176,6 +9494,20 @@
       "type_path": null,
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food_fruit",
+      "wiki_category": "פירות",
+      "page_id": 6850,
+      "revision_id": 44194020,
+      "qid": "Q1364",
+      "url": "https://he.wikipedia.org/?curid=6850",
+      "verification": "type_path",
+      "type_path": [
+        "Q1364"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "פריטר": [
@@ -8255,6 +9587,48 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 2088920,
+      "revision_id": 43576616,
+      "qid": "Q641145",
+      "url": "https://he.wikipedia.org/?curid=2088920",
+      "verification": "type_path",
+      "type_path": [
+        "Q641145",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "פרעושים": [
@@ -8301,6 +9675,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 1171,
+      "revision_id": 43750539,
+      "qid": "Q388162",
+      "url": "https://he.wikipedia.org/?curid=1171",
+      "verification": "type_path",
+      "type_path": [
+        "Q388162",
+        "P171",
+        "Q37140800",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "פרפר": [
@@ -8424,6 +9842,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 28703,
+      "revision_id": 40196925,
+      "qid": "Q26371",
+      "url": "https://he.wikipedia.org/?curid=28703",
+      "verification": "type_path",
+      "type_path": [
+        "Q26371",
+        "P171",
+        "Q641145",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "פתוגניות": [
@@ -8539,6 +10001,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 119596,
+      "revision_id": 43849593,
+      "qid": "Q13676",
+      "url": "https://he.wikipedia.org/?curid=119596",
+      "verification": "type_path",
+      "type_path": [
+        "Q13676",
+        "P171",
+        "Q822890",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "צומח": [
@@ -8556,6 +10062,20 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_plants",
+      "wiki_category": "צמחים",
+      "page_id": 1166,
+      "revision_id": 43578923,
+      "qid": "Q756",
+      "url": "https://he.wikipedia.org/?curid=1166",
+      "verification": "type_path",
+      "type_path": [
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "ציד": [
@@ -9760,6 +11280,20 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_medicine",
+      "wiki_category": "רפואה",
+      "page_id": 724,
+      "revision_id": 44313159,
+      "qid": "Q11190",
+      "url": "https://he.wikipedia.org/?curid=724",
+      "verification": "type_path",
+      "type_path": [
+        "Q11190"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "רפטינג": [
@@ -10154,6 +11688,26 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "דגים",
+      "page_id": 278694,
+      "revision_id": 43874969,
+      "qid": "Q136480440",
+      "url": "https://he.wikipedia.org/?curid=278694",
+      "verification": "type_path",
+      "type_path": [
+        "Q136480440",
+        "P31",
+        "Q152",
+        "P279",
+        "Q1756633",
+        "P279",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "שיט": [
@@ -10363,6 +11917,24 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_home",
+      "wiki_category": "כלי בית",
+      "page_id": 1028062,
+      "revision_id": 42560803,
+      "qid": "Q33163",
+      "url": "https://he.wikipedia.org/?curid=1028062",
+      "verification": "type_path",
+      "type_path": [
+        "Q33163",
+        "P279",
+        "Q129006002",
+        "P279",
+        "Q14745"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "תא": [
@@ -10424,6 +11996,20 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_food_spices",
+      "wiki_category": "תבלינים",
+      "page_id": 19158,
+      "revision_id": 43536717,
+      "qid": "Q42527",
+      "url": "https://he.wikipedia.org/?curid=19158",
+      "verification": "type_path",
+      "type_path": [
+        "Q42527"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "תוכנה": [
@@ -10809,6 +12395,50 @@
       ],
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    },
+    {
+      "category": "domain_animals",
+      "wiki_category": "חרקים",
+      "page_id": 1226792,
+      "revision_id": 43273631,
+      "qid": "Q185628",
+      "url": "https://he.wikipedia.org/?curid=1226792",
+      "verification": "type_path",
+      "type_path": [
+        "Q185628",
+        "P171",
+        "Q641145",
+        "P171",
+        "Q23005",
+        "P171",
+        "Q22708",
+        "P171",
+        "Q1210274",
+        "P171",
+        "Q1390",
+        "P171",
+        "Q105146",
+        "P171",
+        "Q671280",
+        "P171",
+        "Q1633496",
+        "P171",
+        "Q1360",
+        "P171",
+        "Q5176",
+        "P171",
+        "Q5171",
+        "P171",
+        "Q5173",
+        "P171",
+        "Q16976127",
+        "P171",
+        "Q120488301",
+        "P171",
+        "Q729"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ],
   "תרכיז": [
@@ -10823,6 +12453,56 @@
       "type_path": null,
       "candidate_review": "unreviewed",
       "accepted_for_use": false
+    }
+  ],
+  "עץ": [
+    {
+      "category": "domain_plants",
+      "wiki_category": "עצים",
+      "page_id": 19156,
+      "revision_id": 44259168,
+      "qid": "Q10884",
+      "url": "https://he.wikipedia.org/?curid=19156",
+      "verification": "type_path",
+      "type_path": [
+        "Q10884",
+        "P279",
+        "Q757163",
+        "P279",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
+    }
+  ],
+  "פרוטיאה": [
+    {
+      "category": "domain_plants",
+      "wiki_category": "פרחים",
+      "page_id": 1451078,
+      "revision_id": 40196893,
+      "qid": "Q227822",
+      "url": "https://he.wikipedia.org/?curid=1451078",
+      "verification": "type_path",
+      "type_path": [
+        "Q227822",
+        "P171",
+        "Q157228",
+        "P171",
+        "Q14858032",
+        "P171",
+        "Q2617204",
+        "P171",
+        "Q8316",
+        "P171",
+        "Q14832431",
+        "P171",
+        "Q14899727",
+        "P171",
+        "Q756"
+      ],
+      "accepted_for_use": true,
+      "source_note": "bounded Hebrew Wikipedia category sample; Wikidata type-path evidence; no human audit"
     }
   ]
 }

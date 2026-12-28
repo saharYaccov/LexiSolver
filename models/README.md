@@ -1,5 +1,3 @@
-# Saved models
+# Models
 
-The selected checkpoints are `without_db/best.pt`, `with_db/best.pt`, and `targeted/best.pt`. All use the 12-layer, 10-head character Transformer architecture with width 160, feed-forward width 320, and a maximum of 64 character positions. Dropout differs between checkpoints.
-
-Training details, selected parameters, and reports are kept beside each run in `code/runs/`. Use `python code/demo.py` for the local demonstration.
+Only the latest selected TPE checkpoint is included. See `latest/README.md` and `latest/model_manifest.json` for architecture, source run, and SHA-256.

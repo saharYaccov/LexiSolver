@@ -1,3 +1,3 @@
-# Final reports
+# Reports
 
-This directory contains the current English and Hebrew Word reports and their figures. Both reports use the same results and explain the different units used for the manual external-model benchmark, Transformer operator classification, neural end-to-end solver evaluation, and explicit rule-based solver.
+Independent Hebrew and English reports, each with Markdown source, editable DOCX, and PDF. Both report the same ten-system benchmark, all 20 prompts, the green/red heatmap, method, data, model architecture, limitations, and project-requirement status.

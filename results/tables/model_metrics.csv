@@ -1,0 +1,11 @@
+﻿model,questions,exact_formal_solutions,response_coverage_questions,response_coverage_percent,exact_solution_accuracy_percent,wilson_95_ci_low_percent,wilson_95_ci_high_percent,weighted_constraint_count_percent,strict_unverified_word_adjusted_solutions,strict_unverified_word_adjusted_percent,formally_valid_returned_words,returned_words,word_form_precision_percent,metric_caveat
+LexiSolver,20,13,20,100.0,65.0,43.285427668523624,81.88081758989179,50.0,12,60.0,33,33,100.0,Semantic category membership is not independently adjudicated.
+Gemini,20,8,20,100.0,40.0,21.880653237281706,61.341849923774696,25.0,8,40.0,26,48,54.166666666666664,Semantic category membership is not independently adjudicated.
+Meta AI Muse Spark 1.3 (run 1),20,17,20,100.0,85.0,63.95811352592431,94.76312541037835,76.92307692307692,17,85.0,45,48,93.75,Semantic category membership is not independently adjudicated.
+Claude Sonnet 5.6,20,18,20,100.0,90.0,69.89663547715128,97.21335187862319,82.6923076923077,18,90.0,44,44,100.0,Semantic category membership is not independently adjudicated.
+Meta AI Muse Spark 1.3 (run 2),20,16,20,100.0,80.0,58.39825677481064,91.9342337420202,71.15384615384616,16,80.0,44,48,91.66666666666667,Semantic category membership is not independently adjudicated.
+DeepSeek (no thinking; partial transcript),20,6,9,45.0,30.0,14.54772448676043,51.89728183535235,17.307692307692307,6,30.0,18,22,81.81818181818181,Semantic category membership is not independently adjudicated.
+Perplexity,20,13,20,100.0,65.0,43.285427668523624,81.88081758989179,50.0,13,65.0,36,39,92.3076923076923,Semantic category membership is not independently adjudicated.
+DeepSeek (DeepThink),20,15,20,100.0,75.0,53.1299122381256,88.81382985923342,67.3076923076923,15,75.0,39,45,86.66666666666667,Semantic category membership is not independently adjudicated.
+GLM 5.3 Flash (Vibe),20,16,20,100.0,80.0,58.39825677481064,91.9342337420202,67.3076923076923,16,80.0,41,44,93.18181818181819,Semantic category membership is not independently adjudicated.
+Grok,20,6,20,100.0,30.0,14.54772448676043,51.89728183535235,17.307692307692307,6,30.0,23,47,48.93617021276596,Semantic category membership is not independently adjudicated.
