@@ -24,9 +24,9 @@ The package includes the latest selected checkpoint, its runtime and training in
 
 | Item | Information |
 |---|---|
-| Course | NLP Final Project (official course number not present in the supplied guideline) |
-| Lecturer | Dr. Rotem Dror — confirm full official course listing before submission |
-| Students | Sahar and Lior — full legal names to confirm |
+| Course | Language Processing |
+| Lecturer | Dr. Rotem Darom |
+| Students | Lior and Sahar |
 | Institution | [TO BE CONFIRMED] |
 | Academic year | 2026–2027 |
 
