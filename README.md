@@ -27,7 +27,6 @@ The package includes the latest selected checkpoint, its runtime and training in
 | Course | Language Processing |
 | Lecturer | Dr. Rotem Darom |
 | Students | Lior and Sahar |
-| Institution | [TO BE CONFIRMED] |
 | Academic year | 2026–2027 |
 
 ## Research result
